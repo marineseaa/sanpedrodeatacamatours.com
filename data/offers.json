@@ -617,5 +617,34 @@
         "tour": "Calama Airport Transfer"
       }
     ]
+  },
+  {
+    "id": 435858,
+    "title": "San Pedro de Atacama: Rainbow Valley Tour and Petroglyphs",
+    "shortTitle": "Rainbow Valley and Yerbas Buenas",
+    "category": "Half-day landscapes",
+    "pitch": "A morning half-day to the mineral-striped ridges of Rainbow Valley and the Yerbas Buenas petroglyphs, with breakfast.",
+    "duration": "5 hours",
+    "includes": [
+      "Breakfast",
+      "Guide in Spanish, English and Portuguese",
+      "Transport by car, minibus or bus"
+    ],
+    "excludes": [
+      "Site tickets",
+      "Meals and drinks not listed",
+      "Tips"
+    ],
+    "pickup": "Hotel pickup in San Pedro de Atacama from about 07:00.",
+    "restrictions": "Not suitable for children under 6.",
+    "caution": "Site tickets are extra. Rainbow Valley sits at about 3,200-3,500 m.",
+    "url": "https://www.getyourguide.com/san-pedro-de-atacama-l1862/rainbow-valley-t435858/",
+    "sourceChecked": "2026-11-29",
+    "startingPrice": 53,
+    "currency": "USD",
+    "rating": 4.8,
+    "reviewCount": 88,
+    "freeCancellation": true,
+    "reviews": []
   }
 ]
