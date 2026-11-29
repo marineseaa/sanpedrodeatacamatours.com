@@ -257,6 +257,8 @@ Accommodation, meals and tips come on top.
 | El Tatio on your arrival day or day two | ❌ No | Too high too soon |
 | Piedras Rojas and El Tatio on consecutive days | ✅ Yes, late in the trip | Both are high, but you are better adapted by then |
 
+Our guide to [same-day tour combinations](/combine-atacama-tours-same-day/) gives typical start and return times for each tour and the buffer to leave between them.
+
 **Moon phase:** the darkest skies come in the week around the new moon. Around the full moon, many operators switch to moon-and-planets sessions, and some suspend standard tours on the brightest nights. If stargazing is a priority, check the lunar calendar before you fix your dates and put it on the darkest night of your stay. Our [stargazing guide](/stargazing-tours/) compares the operators.
 
 **Closures to check:**

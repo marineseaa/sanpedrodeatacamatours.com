@@ -117,4 +117,4 @@ Budget for your accommodation, airport transfers, separately charged park ticket
 
 ## What an extra day buys you
 
-The [three-day itinerary](/3-day-itinerary/) adds flexibility for one major highland excursion. Four full days make it easier to separate the highest trips and leave a spare evening for astronomy. If both El Tatio and Piedras Rojas are essential, consider changing the length of the stay instead of compressing them into your first 48 hours.
+The [three-day itinerary](/3-day-itinerary/) adds flexibility for one major highland excursion. Four full days make it easier to separate the highest trips and leave a spare evening for astronomy. If both El Tatio and Piedras Rojas are essential, consider changing the length of the stay instead of compressing them into your first 48 hours. Our guide to [which tours can share a day](/combine-atacama-tours-same-day/) gives typical start and return times for each pairing.

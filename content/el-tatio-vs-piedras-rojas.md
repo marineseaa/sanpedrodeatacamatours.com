@@ -234,7 +234,7 @@ The confusing term **"Altiplanic winter"** refers to the *summer* wet season in 
 
 ## Can you do El Tatio and Piedras Rojas on the same day?
 
-**Not on standard shared tours.** El Tatio starts before sunrise and finishes around midday, while a full Piedras Rojas tour leaves at about 06:00–06:30 and returns around 16:00. The departures overlap, and stacking both climbs into one private marathon day would be exhausting.
+**Not on standard shared tours.** El Tatio starts before sunrise and finishes around midday, while a full Piedras Rojas tour leaves at about 06:00–06:30 and returns around 16:00. The departures overlap, and stacking both climbs into one private marathon day would be exhausting. See our [same-day combinations](/combine-atacama-tours-same-day/) guide for the pairings that do work.
 
 With two suitable days, **separate them and acclimatise beforehand**. A three- or four-day stay is more comfortable than arriving at night and doing both back to back. Our [how many days guide](/how-many-days/) sets out how much time each plan needs.
 
