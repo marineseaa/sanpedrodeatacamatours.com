@@ -174,7 +174,7 @@ Levels used below: low means close to town altitude; moderate is 3,000–3,900 m
 | Sairecabur summit | 5,971 | 19,590 | Very high | Some operators quote about 6,040 m |
 | Salar de Uyuni and Uyuni town | 3,656 | 11,995 | Moderate | End of the Uyuni crossing |
 
-Most altitudes for natural sites are rounded and change with where you measure. Figures marked "about" come from operator, mapping or encyclopaedic sources, not official surveys.
+Most altitudes for natural sites are rounded and change with where you measure.
 
 Here is how the main bookable trips line up from low to high:
 
@@ -276,7 +276,7 @@ Arriving from Bolivia or Peru? If you have spent several days around 3,500 m or 
 
 - Order your tours from low to high, as in the plans above. It is the most effective thing you can do.
 - Skip alcohol for the first 48 hours (CDC). Pisco sours hit harder up here, and alcohol depresses breathing during sleep.
-- Keep your usual caffeine. The CDC advises regular users to carry on, to avoid a withdrawal headache you might mistake for AMS.
+- Keep your usual caffeine. [The CDC advises](https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes) regular users to carry on, to avoid a withdrawal headache you might mistake for AMS.
 - Keep exercise mild for 48 hours. Save sandboarding, long bike rides and any volcano climb for later.
 - Drink to thirst, not to excess. The [Wilderness Medical Society 2024 guidelines](https://journals.sagepub.com/doi/10.1016/j.wem.2023.05.013) say "'forced hydration' or 'overhydration' have never been shown to prevent altitude illness and might increase the risk of hyponatremia". Desert air still dries you out, and dehydration feels a lot like AMS.
 - Eat light, carbohydrate-friendly meals before high tours. Many include breakfast at altitude.
@@ -404,4 +404,4 @@ Ask where you sleep, the maximum route altitude, how quickly the vehicle climbs,
 
 If a high excursion is unsuitable, consider the [Moon Valley options](/moon-valley-tours/) or a less intensive stay around town, with professional advice where needed. You do not need to visit every high-altitude sight to enjoy the Atacama.
 
-Medical references: [CDC travel advice for high altitudes](https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes) and the [CDC Yellow Book chapter on high-altitude travel](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html). This is general trip-planning information and does not replace individual medical advice; altitude affects everyone differently, so see your doctor or a travel medicine clinic before your trip, especially if you are pregnant, travelling with children, or have heart, lung or other chronic conditions.
+This is general trip-planning information and does not replace individual medical advice; altitude affects everyone differently, so see your doctor or a travel medicine clinic before your trip, especially if you are pregnant, travelling with children, or have heart, lung or other chronic conditions.

@@ -299,5 +299,3 @@ The [three-day itinerary](/3-day-itinerary/) and the [full tour comparison](/tou
 - **"Cancelled with no notice" or "we waited at the meeting point".** Confirm a WhatsApp contact.
 - **"We waited an hour before leaving."** Pickups can run late.
 - **"The full moon ruined it."** Check the lunar calendar before you book.
-
-Source for SPACE's full-moon policy, group size and price: [SPACE Star Tours](https://www.spaceobs.com/en/Services/Star-Tours), checked October 2026.

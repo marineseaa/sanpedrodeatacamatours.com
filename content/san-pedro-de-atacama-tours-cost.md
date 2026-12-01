@@ -114,7 +114,7 @@ The "With entry" column adds the fee for a foreign adult when the listing leaves
 
 Prices checked November 18, 2026, for the cheapest date and option on GetYourGuide. Operators change prices by date, so these figures are a guide; check the booking page for the current price. Pesos are converted at about CLP 1,000 to the US dollar (US$1 = CLP 998.56 on November 18, 2026) and rounded to the nearest dollar.
 
-The fees in the table come from the sites' own pages where they publish one: [valledelaluna.com](https://valledelaluna.com/) for Valle de la Luna, the [El Tatio fee page](https://eltatio.net/tarifas-geysers-del-tatio/), [lagunacejar.com](https://lagunacejar.com/) for Cejar and Piedra, and the [Termas de Puritama shop](https://termasdepuritama.cl/en/shop/). The Piedras Rojas, Chaxa, Tebinquiche, Baltinache and Rainbow Valley fees are the amounts the operators quote in their listings, because the communities that run those sites do not publish a current price list online. Baltinache charges a reduced CLP 6,000 while swimming there is suspended, and its usual fee is CLP 12,000.
+Check the current fee before you go on [valledelaluna.com](https://valledelaluna.com/) for Valle de la Luna, the [El Tatio fee page](https://eltatio.net/tarifas-geysers-del-tatio/), [lagunacejar.com](https://lagunacejar.com/) for Cejar and Piedra, or the [Termas de Puritama shop](https://termasdepuritama.cl/en/shop/). The Piedras Rojas, Chaxa, Tebinquiche, Baltinache and Rainbow Valley fees are the amounts the operators quote in their listings, and they can change. Baltinache charges a reduced CLP 6,000 while swimming there is suspended, and its usual fee is CLP 12,000.
 
 ## What you get as you spend more
 

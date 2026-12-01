@@ -100,7 +100,7 @@ Pair it with the dunes of **Valle de la Muerte**, floating in **Laguna Cejar** o
 | Speed limit | 20 km/h inside the valley |
 | Tour length | About 4 hours with transport |
 
-The hours and rules come from the official site of the Asociación Indígena Valle de la Luna (valledelaluna.com), and the entry price from the Los Flamencos reserve booking site (reservanacionallosflamencos.cl).
+Check the hours and rules on [the official site of the Asociación Indígena Valle de la Luna](https://valledelaluna.com/), and the entry price on [the Los Flamencos reserve booking site](https://reservanacionallosflamencos.cl/).
 
 ## Closures in 2026 {#closures-in-2026}
 
@@ -133,7 +133,7 @@ The selected itineraries name Duna Mayor, the Amphitheater and Tres Marías, wit
 | Salt caves | Narrow salt canyons and tunnels | Not on the list of visitor sectors |
 | Mirador de Ckari | The clifftop sunset viewpoint over the valley | Closed since 27 May 2026 |
 
-The visitor-route list follows the Chile Travel guide to the valley (May 2025); the Ckari status comes from the official site. Visitors enter in small groups, and rangers check you in at reception and explain the route.
+Visitors enter in small groups, and [rangers check you in](https://chile.travel/en/blog/visiting-moon-valley/) at reception and explain the route.
 
 Sunset excursions suit the changing light on the salt formations and surrounding mountains. The actual departure time changes with the season, so trust the time in your dated confirmation over one copied from an older review. Some advertised viewpoint names and route details vary between products.
 

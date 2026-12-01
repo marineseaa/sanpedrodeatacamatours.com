@@ -121,7 +121,7 @@ Whatever month you choose, these are the San Pedro de Atacama tours most visitor
 
 ## Check the conditions for your date {#check-dates}
 
-Pick a day to see the forecast for the high plateau and the town, how dark the evening will be, and the sunrise and sunset times. Inside the next 16 days the checker reads a live weather forecast; further ahead it shows the season and the town's monthly averages, and it always says which one you are looking at.
+Pick a day to see the forecast for the high plateau and the town, how dark the evening will be, and the sunrise and sunset times. Inside the next 16 days the checker reads a [live weather forecast](https://open-meteo.com/); further ahead it shows the season and the town's monthly averages, and it always says which one you are looking at.
 
 <form class="day-checker btv-device cvd" id="date-check" data-device>
 <label for="date-check-input">Your date in San Pedro</label><input type="date" id="date-check-input" required min="2026-01-01" max="2036-12-31"> <button class="btn-primary" type="submit">Check this date</button>
@@ -151,11 +151,11 @@ Keep a spare day for the high trip and choose free cancellation where the listin
 
 ### April and May: dry roads, cooling nights
 
-April is the first month after the storms, with almost no rain in town, average highs around 28 °C and lows around 4 °C. Chile's tourism board recommends the April to June period and describes the skies after the storm season as intensely clear; on the town's own records, though, June is already the coldest month of the year. May is still dry but colder at night, with lows averaging about 1 °C and around 13 nights a month below freezing in town, so a warm jacket matters on every early start.
+April is the first month after the storms, with almost no rain in town, average highs around 28 °C and lows around 4 °C. Chile's tourism board [recommends the April to June period](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) and describes the skies after the storm season as intensely clear; on the town's own records, though, June is already the coldest month of the year. May is still dry but colder at night, with lows averaging about 1 °C and around 13 nights a month below freezing in town, so a warm jacket matters on every early start.
 
 ### June to August: cold nights, snow up high
 
-Afternoons are still sunny and pleasant in town, with average highs around 22 to 25 °C, but the average low is about −2 °C in June and July and there are around 20 to 23 nights a month below freezing. El Tatio at dawn and an evening at the telescopes are the coldest experiences of the trip. Snow is the main risk: on August 11, 2026, Carabineros closed the road to El Tatio at Machuca because of snow, and on August 13 El Tatio, Miscanti and Miñiques, Piedras Rojas and Rainbow Valley were still closed while Laguna Cejar, Chaxa, Tebenquiche, Baltinache and the Pukará de Quitor had reopened. Put the high trip early in your stay so a closure still leaves time for another date, if a later tour has space. SPACE also pauses its Bucket list astronomy tours from June to August, while its other tours continue.
+Afternoons are still sunny and pleasant in town, with average highs around 22 to 25 °C, but the average low is about −2 °C in June and July and there are around 20 to 23 nights a month below freezing. [El Tatio at dawn](https://eltatio.net/tarifas-geysers-del-tatio/) and an evening at the telescopes are the coldest experiences of the trip. Snow is the main risk: on August 11, 2026, [Carabineros closed the road to El Tatio](https://noticias.calamaenlinea.cl/region/san-pedro-de-atacama/video-mantienen-cierre-de-ruta-hacia-geiseres-del-tatio-por-intensa-nieve-en-el-sector/) at Machuca because of snow, and [on August 13](https://g5noticias.cl/2026/08/13/tras-dos-jornadas-de-leves-lluvias-la-gran-mayoria-de-los-atractivos-turisticos-esta-disponible-en-san-pedro-de-atacama/) El Tatio, Miscanti and Miñiques, Piedras Rojas and Rainbow Valley were still closed while Laguna Cejar, Chaxa, Tebenquiche, Baltinache and the Pukará de Quitor had reopened. Put the high trip early in your stay so a closure still leaves time for another date, if a later tour has space. SPACE also pauses its Bucket list astronomy tours from June to August, while its other tours continue.
 
 ### September to November: dry and warming
 
@@ -199,11 +199,11 @@ Rain in town is the total depth for the whole month, not a daily figure, and in 
 
 The night sky changes more with the Moon than with the month. A bright Moon washes out faint stars and the Milky Way even on a cloudless night, and it rises about 50 minutes later each day, so the darkest evenings are the few around the new moon. The date checker above shows how much of the Moon is lit on your date and when it rises and sets.
 
-Astronomy tours usually last two to three hours, mostly standing outdoors at telescopes. SPACE does not run tours on the 7 nights around the full moon and starts at about 7 p.m. in winter and 9 p.m. in summer. The [Llama stargazing session](/tours/llama-stargazing-experience/) offers either stargazing or a Moon-and-planets format, so ask which one runs on your night. Cloud is the other check: operators cancel when the sky is overcast, which is more likely during the summer storm season, so book stargazing for an early night of your stay and keep a later one free.
+Astronomy tours usually last two to three hours, mostly standing outdoors at telescopes. SPACE [does not run tours on the 7 nights around the full moon](https://www.spaceobs.com/en/Services/Star-Tours) and starts at about 7 p.m. in winter and 9 p.m. in summer. The [Llama stargazing session](/tours/llama-stargazing-experience/) offers either stargazing or a Moon-and-planets format, so ask which one runs on your night. Cloud is the other check: operators cancel when the sky is overcast, which is more likely during the summer storm season, so book stargazing for an early night of your stay and keep a later one free.
 
 ## Holidays, festivals and clock changes
 
-San Pedro's festivals mix Catholic feast days with Atacameño tradition. These are the dates the town's tourism corporation publishes; ask locally for the program, and ask before photographing a ceremony.
+San Pedro's festivals mix Catholic feast days with Atacameño tradition. These are the dates [the town's tourism corporation publishes](https://turismosanpedrodeatacama.com/festividades-y-bailes/); ask locally for the program, and ask before photographing a ceremony.
 
 | Date | Event |
 |---|---|
@@ -216,7 +216,7 @@ San Pedro's festivals mix Catholic feast days with Atacameño tradition. These a
 
 National holidays such as Easter (March 28 in 2027), the Fiestas Patrias on September 18 and 19 and the long weekend around October 12 are times when many Chileans travel, as are the summer school holidays in January and February and the two-week winter school break, which the Education Ministry sets region by region in late June or July. Book rooms and tours earlier if your dates overlap.
 
-Mainland Chile, including San Pedro, moved its clocks back one hour on April 4, 2026 and forward one hour on September 5, 2026. The current decree sets the next change back for the night of Saturday, April 3, 2027. If a predawn pickup falls on the morning after a change, confirm the time with your operator.
+Mainland Chile, including San Pedro, moved its clocks back one hour on April 4, 2026 and forward one hour on September 5, 2026. The current decree [sets the next change back](https://www.meganoticias.cl/nacional/529110-cambio-hora-horario-verano-chile-fecha-septiembre-11-08-2026.html) for the night of Saturday, April 3, 2027. If a predawn pickup falls on the morning after a change, confirm the time with your operator.
 
 ## What to pack by season
 
@@ -234,20 +234,3 @@ The [packing list](/what-to-pack/) covers each tour in more detail.
 Every month has a way to make the trip work. In summer, keep a spare day for the high plateau and plan the lower sites around it. In winter, pack proper cold-weather clothing and put El Tatio and the lagoons early in your stay. On bright-Moon dates, compare a Moon-and-planets session with a standard stargazing tour. The [three-day](/3-day-itinerary/) and [four-day](/4-day-itinerary/) plans separate late nights from early starts, and our [altitude guide](/altitude/) explains why the lower sites come first.
 
 If weather closes a site, ask the operator which stops remain and whether you get another date, a refund or a different stop. For the latest closures, ask at the Sernatur tourist office on the plaza or check the municipality's announcements on the morning of the trip.
-
-## How we know: sources and limits
-
-<details class="btv-sources">
-<summary>Where the figures come from, and where they stop</summary>
-
-**Town weather.** The monthly figures come from the daily maximum, minimum and rainfall records of the San Pedro de Atacama INIA station (national code 220024, 2,416 m), published on the [Dirección Meteorológica de Chile climate portal](https://climatologia.meteochile.gob.cl/application/informacion/fichaDeEstacion/220024). We averaged every year from 2011 to 2025 with enough reported days; the station opened in 2010, so this is not a 1991–2020 WMO normal. Rain is a mean monthly total, and February's median is lower than its mean because a few storms carry it. The University of Chile's 2017 agroclimatic atlas shows the same seasonal shape from older records, with summer highs about 3 to 4 °C lower. We found no public monthly series for El Tatio or the lagoons, so the page gives their direction (colder, wetter in summer) rather than figures.
-
-**Seasons up high.** The December to March storm season is described by [Chile Travel](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/), which recommends April to June (article created March 10, 2026, re-read November 3, 2026), and by the University of Chile's climate research center [CR2](https://www.cr2.cl/eng/?p=20780). The 2026 closures come from press reports: [T13 on the January 23 rain](https://www.t13.cl/noticia/nacional/san-pedro-atacama-registra-anegamientos-lluvias-asociadas-invierno-altiplanico-23-1-2026), [Calama en Línea on the August 11 closure of Route B-223](https://noticias.calamaenlinea.cl/region/san-pedro-de-atacama/video-mantienen-cierre-de-ruta-hacia-geiseres-del-tatio-por-intensa-nieve-en-el-sector/) and [G5 Noticias on the Sernatur tourist office's August 13 site list](https://g5noticias.cl/2026/08/13/tras-dos-jornadas-de-leves-lluvias-la-gran-mayoria-de-los-atractivos-turisticos-esta-disponible-en-san-pedro-de-atacama/). A dated search on November 3, 2026 found no current closure of El Tatio, the lagoons, Piedras Rojas or Valle de la Luna.
-
-**Tours and sites.** The El Tatio hours, age rule and cold warning are from the [El Tatio fee page](https://eltatio.net/tarifas-geysers-del-tatio/). The astronomy schedule is from [SPACE's Star Tours page](https://www.spaceobs.com/en/Services/Star-Tours) and the Llama listing, both read November 3, 2026. Festival dates are from the [Corporación de Turismo San Pedro de Atacama](https://turismosanpedrodeatacama.com/festividades-y-bailes/), school holidays from the [Education Ministry](https://www.mineduc.cl/ministerio-de-educacion-recuerda-fechas-de-vacaciones-de-invierno-en-cada-region/), and the clock changes from the Interior Ministry's Decree 98 as reported by [Meganoticias](https://www.meganoticias.cl/nacional/529110-cambio-hora-horario-verano-chile-fecha-septiembre-11-08-2026.html). Daylight is computed for the town's latitude.
-
-**The date checker.** Inside 16 days it reads the [Open-Meteo](https://open-meteo.com/) forecast for the town and two points on the plateau (El Tatio and Miscanti); beyond that it shows the town averages above. Sun and Moon times are computed in your browser with standard astronomical formulas and are accurate to a few minutes. It does not know whether a road is open.
-
-**Limitations.** Chile's statistics institute surveys hotel stays in San Pedro, but we could not reach a monthly series, so the page ranks no month as quieter or cheaper and names holiday dates instead. The town averages cannot tell you how cold or wet it will be at El Tatio or the lagoons, and none of these sources says whether a road is open on your date: closures are announced on the day.
-
-</details>

@@ -99,7 +99,7 @@ We feature the Pukarumi sunrise-and-breakfast listing because it has substantial
 | Managed by | The Atacameño communities of Caspana and Toconce, who have co-administered the site since 2006 |
 | Featured tour | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise, Breakfast & Incredible Landscapes (from US$72, 4.7/5 from 1,150+ reviews){{< /gyg-link >}} |
 
-The figures above come from the El Tatio fee and visitor pages, which the communities run; check them again a few days before you go, because fees and rules can change.
+Check the [El Tatio fee page](https://eltatio.net/tarifas-geysers-del-tatio/), run by the communities, again a few days before you go, because fees and rules can change.
 
 ## Other experiences you might enjoy
 
