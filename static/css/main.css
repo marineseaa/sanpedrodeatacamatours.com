@@ -3824,3 +3824,27 @@ body { line-height: 1.75; }
   color: var(--on-accent);
 }
 .gallery-section .gallery-arrow:disabled { opacity: 0; pointer-events: none; }
+
+/* == Readability rules (Marina 2026-12-02) ================================
+   1. Table top row: neighbouring header cells get a slightly different shade
+      (overlay on the site's own header colour, so text contrast is kept).
+   2. FAQ list: even padding inside every row, and every other row a slightly
+      different background. */
+table thead tr:first-child > th:nth-child(even),
+table > tbody:first-child > tr:first-child > th:nth-child(even) {
+  background-image: linear-gradient(rgba(0,0,0,.08), rgba(0,0,0,.08));
+}
+.faq-section .section-header { margin-bottom: 28px; }
+.faq-list { border: 1px solid #dfe3e2; gap: 0; }
+.faq-item, .faq-item:first-child { border: 0; border-bottom: 1px solid #dfe3e2; border-radius: 0; margin: 0; }
+.faq-item:last-child { border-bottom: 0; }
+.faq-item:nth-child(odd) .faq-question, .faq-item:nth-child(odd) .faq-answer { background: #ffffff; }
+.faq-item:nth-child(even) .faq-question, .faq-item:nth-child(even) .faq-answer { background: #f2f5f4; }
+.faq-question, .faq-question:hover { background-image: none; padding: 18px 22px; margin: 0; line-height: 1.45; }
+.faq-question:hover { filter: brightness(0.98); }
+.faq-answer-inner { padding: 0 22px 20px; }
+.faq-answer-inner p:last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  .faq-question { padding: 16px 16px; }
+  .faq-answer-inner { padding: 0 16px 18px; }
+}
