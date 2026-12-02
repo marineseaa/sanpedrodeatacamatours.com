@@ -16,8 +16,9 @@ deck: How high the town and each tour go, the order to book them in, and what to
 intro: San Pedro is at about 2,400 metres, where most people sleep fine. The high
   day trips climb to between 4,000 and 4,900 metres within a couple of hours and then
   bring you back to town. Book your tours from lowest to highest, spend at least two
-  nights in town before El Tatio or the altiplanic lagoons, and do not go higher while
-  you have symptoms, whatever you have prepaid.
+  nights in town before El Tatio or the altiplanic lagoons (more is better; the two
+  can then go in either order), and do not go higher while you have symptoms,
+  whatever you have prepaid.
 faq:
 - q: How high is San Pedro de Atacama?
   a: About 2,400 metres (7,900 ft). The commonly cited figure is 2,407 m, and sources
@@ -176,7 +177,7 @@ Levels used below: low means close to town altitude; moderate is 3,000–3,900 m
 
 Most altitudes for natural sites are rounded and change with where you measure.
 
-Here is how the main bookable trips line up from low to high:
+Here is how the main bookable trips line up from low to high. Piedras Rojas and El Tatio are close in height and both return you to town for the night, so after two nights in San Pedro either can come first; our [guide to which tours to do first](/atacama-tour-order/) has full tour-order plans for 2 to 5 days:
 
 - Day 1, about 2,500 m: the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.7/5 from 360+ reviews){{< /gyg-link >}} goes out for sunset and returns you to town the same evening.
 - Low and gentle, about 2,300 m: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}} and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons excursion (4.5/5 from 140+ reviews){{< /gyg-link >}} both stay on the salt flat.

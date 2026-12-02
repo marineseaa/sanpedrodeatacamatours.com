@@ -44,9 +44,10 @@ faq:
   a: It is enough for Valle de la Luna, Rainbow Valley, Laguna Cejar and a stargazing
     tour, the low-altitude highlights. It is not enough to add El Tatio safely.
 - q: In what order should I do the Atacama tours?
-  a: Lowest to highest. Valle de la Luna and Cejar (about 2,400–2,500 m), then Rainbow
-    Valley (about 3,500 m), then Piedras Rojas and the highland lagoons (about 4,200
-    m), then El Tatio (about 4,300 m).
+  a: Start low and spend at least two nights in town before going high. Valle de la
+    Luna and Cejar (about 2,400–2,500 m) come first, then Rainbow Valley (about 3,500
+    m), then Piedras Rojas and the highland lagoons (about 4,200 m) and El Tatio (about
+    4,300 m) in either order, chosen by weather and ticket slots.
 - q: Can I do El Tatio and Puritama on the same day?
   a: Yes. El Tatio tours return around 12:30, which leaves time for an afternoon
     entry slot at Puritama. Buy the Puritama ticket online in advance.
@@ -93,9 +94,7 @@ For example, arriving Monday evening and leaving Thursday morning gives Tuesday 
 | Four full days | More space for both Piedras Rojas and El Tatio | Still requires suitability and access checks |
 | Five or more | Slower pace, specialist interests or spare days | More nights and potentially more transport costs |
 
-## Other experiences you might enjoy
-
-The classic order starts low with Valle de la Luna and Laguna Cejar, then climbs to Piedras Rojas and the El Tatio geysers, with stargazing in between.
+The classic order starts low with Valle de la Luna and Laguna Cejar, then, after at least two nights in town, climbs to Piedras Rojas and the El Tatio geysers in either order, with stargazing in between. Our guide to [which Atacama tours to do first](/atacama-tour-order/) gives a day-by-day tour order for two to five days.
 
 {{< gyg-experiences >}}
 

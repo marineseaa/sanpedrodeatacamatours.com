@@ -64,6 +64,8 @@ This itinerary assumes your flights fall outside the four touring days. If they 
 | 3 | Piedras Rojas and lagoons | Continue the full-day circuit | Early dinner and sleep |
 | 4 | El Tatio if suitable | Rest, pack and confirm transfer | Quiet final evening |
 
+Piedras Rojas and El Tatio can swap days if the weather or entry slots suit. For other trip lengths and tour orders, see [which Atacama tours to do first](/atacama-tour-order/).
+
 ## Days 1 and 2: lower desert first
 
 Make [Moon Valley](/moon-valley-tours/) the first major excursion; if you have not booked a bed yet, the [where-to-stay guide](/where-to-stay/) compares the central streets with the quieter ayllus. Its four-hour format leaves the morning free to recover from the journey and sort out the practicalities that tight itineraries squeeze out. Choose either agency departure with entry extra, or the more inclusive ticket-and-pickup option.

@@ -70,7 +70,7 @@ This guide gives typical start and return times for the main tours, the five pai
 | Piedras Rojas + El Tatio on the same date | **No, as standard shared tours** | Both are long early-start trips at high altitude. |
 | Late-night stargazing + El Tatio next morning | **Avoid** | Too little sleep before a cold, exposed 4,300 m trip and a long drive. |
 
-**If you have two or three days,** book one major excursion a day and add a second short activity only when its pickup and return times fit. **With four days,** spread the highlights out and you will enjoy each of them more.
+**If you have two or three days,** book one major excursion a day and add a second short activity only when its pickup and return times fit. **With four days,** spread the highlights out and you will enjoy each of them more. For the order of whole days, see [which Atacama tours to do first](/atacama-tour-order/).
 
 ## Other San Pedro de Atacama experiences to book
 
