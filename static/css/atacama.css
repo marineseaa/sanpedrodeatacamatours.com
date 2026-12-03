@@ -24,3 +24,10 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--marble
 .cvd .cvd-verdict{font-weight:600;margin:4px 0 6px}
 /* Affiliate tour links in body copy: bolder, thicker underline so they read as the booking link (tour-review-article, 2026-11-10). */
 .prose a[data-gyg-href],.page-intro a[data-gyg-href]{font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+/* Prose tables (Marina 2026-12-02): dark header text on a pale header in the same rule (main.css paints thead text white), accent rule under the header, bold first column, soft zebra rows. #28231f on #eadfce = ~13:1. */
+.prose table{border:1px solid #d3c3b0;background:#fffdf8}
+.prose thead,.prose th{color:#28231f}
+.prose thead th{background:#eadfce;color:#28231f;font-size:13px;font-weight:700;letter-spacing:.03em;border-bottom:3px solid #963f26}
+.prose tbody tr:nth-child(even) td{background:#f7f0e6}
+.prose tbody td:first-child{font-weight:600;color:#28231f}
+.offer-title-link{color:inherit;text-decoration:none}.offer-title-link:hover{text-decoration:underline}
