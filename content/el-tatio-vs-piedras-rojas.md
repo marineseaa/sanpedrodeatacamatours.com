@@ -32,7 +32,7 @@ faq:
     If you can face the 04:30 pickup and have only one slot, El Tatio is the more distinctive
     morning; if you want the most landscapes in a single day, choose Piedras Rojas.
 - q: Which tour is cheaper?
-  a: El Tatio, usually. The featured El Tatio tour starts from US$72 with breakfast and,
+  a: El Tatio, usually. The featured El Tatio tour starts from US$79 with breakfast and,
     on the checked listing, the park entry included. The featured Piedras Rojas tour
     starts from US$86 with breakfast and lunch, and the park fees are paid on top, which
     brings the day to roughly US$116 per person. Prices vary by date and option.
@@ -167,7 +167,7 @@ These are the starting prices when we last checked, in November 2026:
 
 | Example | Price | What to check |
 |---|---:|---|
-| {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,150+ reviews){{< /gyg-link >}} | From **US$72** per person | Breakfast, central hotel pickup and the El Tatio entry shown as included; confirm for your option |
+| {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,150+ reviews){{< /gyg-link >}} | From **US$79** per person | Breakfast, central hotel pickup and the El Tatio entry shown as included; confirm for your option |
 | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 850+ reviews){{< /gyg-link >}} | From **US$86** per person | Breakfast and lunch included; park fees paid separately in cash, roughly US$116 per person in total |
 | {{< gyg-link tour="632997" >}}Triple Tour: Red Stones, Highland Lagoons and Chaxa Lagoon (4.7/5 from 340+ reviews){{< /gyg-link >}} | From **US$89** per person | Breakfast and snacks, no lunch; its listing quotes CLP 29,000 entry for foreign adults |
 | El Tatio official general admission | **CLP 15,000** from age 9 | [Official El Tatio fee page](https://eltatio.net/tarifas-geysers-del-tatio/); the fee can change |

@@ -72,7 +72,7 @@ A three-night stay with late arrival and early departure can contain only two fu
 
 ## Admission can change the comparison
 
-For the three-day product, the current listing includes Moon Valley, Chaxa, the Altiplanic Lagoons and Piedras Rojas entry (checked November 2026). El Tatio (CLP 15,000) and Baltinache (CLP 6,000 while bathing is suspended) remain additional. With those fees added, the package costs about US$343 per person, while the same operator's four tours booked one by one, fees included, come to about US$289; see our [San Pedro de Atacama tour prices](/san-pedro-de-atacama-tours-cost/) for the breakdown.
+For the three-day product, the current listing includes Moon Valley, Chaxa, the Altiplanic Lagoons and Piedras Rojas entry (checked November 2026). El Tatio (CLP 15,000) and Baltinache (CLP 6,000 while bathing is suspended) remain additional. With those fees added, the package costs about US$395 per person, while the same operator's four tours booked one by one, fees included, come to about US$296; see our [San Pedro de Atacama tour prices](/san-pedro-de-atacama-tours-cost/) for the breakdown.
 
 The four-day product lists several reserve charges as exclusions. Ask for one current written breakdown, including El Tatio, rather than adding outdated online fee estimates yourself. Accommodation and airport transfers are separate from both selected excursion bundles.
 

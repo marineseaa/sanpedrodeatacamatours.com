@@ -97,7 +97,7 @@ This version swaps the free morning on day two for Rainbow Valley and makes Ceja
 - 07:00–12:30: the {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 35 reviews){{< /viator-link >}} with the Yerbas Buenas petroglyphs (about 3,500 m; easy walking; breakfast in the field).
 - 12:45–13:45: a quick lunch. Put your swimwear on under your clothes, and leave the sunscreen until after you swim.
 - 14:00–19:30: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}: float at Laguna Piedra, flamingos at Cejar, the Ojos del Salar and sunset at Laguna Tebinquiche.
-- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$30, 4.7/5 from 810+ reviews){{< /gyg-link >}}; choose an early slot if you fly out the next morning.
+- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33, 4.7/5 from 810+ reviews){{< /gyg-link >}}; choose an early slot if you fly out the next morning.
 
 **Day 3:** leave after breakfast.
 

@@ -107,7 +107,7 @@ After returning, plan lunch and rest. A spare afternoon is useful for packing, a
 - 07:00–12:30: the {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 35 reviews){{< /viator-link >}} with Yerbas Buenas.
 - 12:45–13:45: lunch.
 - 14:00–19:30: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}: Laguna Piedra, the Ojos del Salar and Tebinquiche.
-- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$30, 4.7/5 from 810+ reviews){{< /gyg-link >}}. The next pickup is around 07:00, not 04:30, so tonight is the right night for it.
+- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33, 4.7/5 from 810+ reviews){{< /gyg-link >}}. The next pickup is around 07:00, not 04:30, so tonight is the right night for it.
 
 **Day 3: Piedras Rojas and the highland lagoons (about 4,200 m)**
 
@@ -117,7 +117,7 @@ After returning, plan lunch and rest. A spare afternoon is useful for packing, a
 
 **Day 4: El Tatio and Puritama (about 4,300 m)**
 
-- 04:30–05:10: pickup for the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from about US$72, 4.7/5 from 1,150+ reviews){{< /gyg-link >}}.
+- 04:30–05:10: pickup for the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from about US$79, 4.7/5 from 1,150+ reviews){{< /gyg-link >}}.
 - 12:30: back in town for lunch.
 - Afternoon: the [Puritama hot springs](/puritama-hot-springs-tours/) on an afternoon slot with the shuttle, the best way we know to recover from a 04:30 start.
 - Evening: a farewell dinner.

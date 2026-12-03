@@ -90,8 +90,8 @@ Start with a short list. [Moon Valley](/moon-valley-tours/) gives you dunes and 
 | # | Experience | Why go | Time to allow | Cost to plan for |
 |---|---|---|---|---|
 | 1 | **Valle de la Luna** | Salt-crusted canyons, the Tres Marías and a huge dune, about 10 minutes from town | Half day (afternoon) | {{< gyg-link tour="466455" >}}Shared tour from US$35 (4.7/5 from 360+ reviews){{< /gyg-link >}} plus the CLP 10,800 online entry ticket |
-| 2 | **Stargazing tour** | One of the clearest night skies on Earth | About 2.5 h after dark | {{< gyg-link tour="542449" >}}Llama stargazing session from US$30 (4.7/5 from 810+ reviews){{< /gyg-link >}} |
-| 3 | **El Tatio geysers at sunrise** | More than 80 geysers steaming at about 4,320 m | About 6 h, pickup 04:30–05:10 | {{< gyg-link tour="345946" >}}Sunrise tour with breakfast from US$72 (4.7/5 from 1,150+ reviews){{< /gyg-link >}}, CLP 15,000 entry included |
+| 2 | **Stargazing tour** | One of the clearest night skies on Earth | About 2.5 h after dark | {{< gyg-link tour="542449" >}}Llama stargazing session from US$33 (4.7/5 from 810+ reviews){{< /gyg-link >}} |
+| 3 | **El Tatio geysers at sunrise** | More than 80 geysers steaming at about 4,320 m | About 6 h, pickup 04:30–05:10 | {{< gyg-link tour="345946" >}}Sunrise tour with breakfast from US$79 (4.7/5 from 1,150+ reviews){{< /gyg-link >}}, CLP 15,000 entry included |
 | 4 | **Altiplanic lagoons + Piedras Rojas** | Deep-blue lagoons under volcanoes, red rocks and vicuñas | Full day, about 10 h | {{< gyg-link tour="190853" >}}Full-day tour from US$86 (4.7/5 from 850+ reviews){{< /gyg-link >}}; entry fees extra |
 | 5 | **Laguna Cejar + Tebinquiche sunset** | Float in very salty water, then watch sunset on the salt flat | About 5 h (afternoon) | {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator from US$86 (5.0/5 from 80 reviews){{< /viator-link >}}; CLP 15,000 Cejar entry |
 
@@ -108,7 +108,7 @@ Around San Pedro you can also compare the flamingos of **Laguna Chaxa**, the **B
 | # | Experience | Type | Time | Entry or price guide | Max altitude | Best for | Our guide |
 |---|---|---|---|---|---|---|---|
 | 1 | Valle de la Luna | Tour or DIY by bike or car | 4–5 h | Entry CLP 10,800, bought online | About 2,600 m | Everyone, first day | [Valle de la Luna tours](/moon-valley-tours/) |
-| 2 | Stargazing | Tour | About 2.5 h | Tours from about US$30 | About 2,400 m | Couples, families | [Stargazing tours](/stargazing-tours/) |
+| 2 | Stargazing | Tour | About 2.5 h | Tours from about US$33 | About 2,400 m | Couples, families | [Stargazing tours](/stargazing-tours/) |
 | 3 | El Tatio geysers | Tour or 4x4 | About 6 h | Entry CLP 15,000 | About 4,320 m | Day 3 or later | [El Tatio tours](/el-tatio-geysers-tours/) |
 | 4 | Altiplanic lagoons + Piedras Rojas | Tour | About 10 h | Tours from about US$86, entries extra | About 4,000–4,200 m | Landscape lovers, day 3 or later | [Piedras Rojas tours](/piedras-rojas-tours/) |
 | 5 | Laguna Cejar, Ojos del Salar, Tebinquiche | Tour or DIY | About 5 h | Cejar entry CLP 15,000, Tebinquiche a small extra fee | About 2,300 m | Floating, sunset | [Laguna Cejar tours](/laguna-cejar-tours/) |
@@ -143,7 +143,7 @@ Tour prices are per person in US dollars from the listings linked on this page; 
 **Why go:** high altitude, very dry air and little light pollution make this one of the world's great places to see the night sky. Through a telescope you can see the core of the Milky Way, the Magellanic Clouds and Saturn's rings.
 
 - **Duration:** about 2.5 h, starting after dark.
-- **Price:** the {{< gyg-link tour="542449" >}}San Pedro de Atacama Stargazing Experience (4.7/5 from 810+ reviews){{< /gyg-link >}} starts at about US$30. The {{< gyg-link tour="209091" >}}Stargazing and Andean Astronomy with Wine (4.7/5 from 790+ reviews){{< /gyg-link >}} costs a little more, from about US$35, and adds an Andean reading of the sky. Both combine a guided explanation, telescope use and a souvenir photo; neither is an ALMA research-observatory visit.
+- **Price:** the {{< gyg-link tour="542449" >}}San Pedro de Atacama Stargazing Experience (4.7/5 from 810+ reviews){{< /gyg-link >}} starts at about US$33. The {{< gyg-link tour="209091" >}}Stargazing and Andean Astronomy with Wine (4.7/5 from 790+ reviews){{< /gyg-link >}} costs a little more, from about US$35, and adds an Andean reading of the sky. Both combine a guided explanation, telescope use and a souvenir photo; neither is an ALMA research-observatory visit.
 - **Best time:** around the new moon. The Moon, cloud and the actual observing time all affect what you see. Nights are cold all year, so dress warmly.
 - **Tip:** do not book your first night if you arrive tired from Calama. Pick a clear, moonless night mid-trip and leave another free evening in case the session is moved. For month-level advice, see our [best-time guide](/best-time-to-visit/); conditions on a particular night can still differ.
 - **Full details:** [Atacama stargazing tours](/stargazing-tours/)
@@ -153,7 +153,7 @@ Tour prices are per person in US dollars from the listings linked on this page; 
 **Why go:** according to geyser researchers Glennon and Pfaff (2003), cited by Oregon State University's Volcano World, "with over 80 active geysers, El Tatio is the largest geyser field in the southern hemisphere and the third largest field in the world." The geysers steam hardest in the freezing dawn. In Kunza, the Lickanantay language, *Tatio* means "the grandfather who cries".
 
 - **Duration:** about 6 h, with pickup between 04:30 and 05:10.
-- **Price:** the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour with breakfast (4.7/5 from 1,150+ reviews){{< /gyg-link >}} starts at about US$72 and adds Andean wildlife scenery on the way back. The CLP 15,000 entry is included in that listing, and children are admitted from age 9 under the park's current rules.
+- **Price:** the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour with breakfast (4.7/5 from 1,150+ reviews){{< /gyg-link >}} starts at about US$79 and adds Andean wildlife scenery on the way back. The CLP 15,000 entry is included in that listing, and children are admitted from age 9 under the park's current rules.
 - **Altitude:** about 4,320 m. Do it on day 3 or later and read the age and health restrictions before you book.
 - **Watch out:** temperatures well below zero at dawn, and snow closures in winter.
 - If the altitude or the departure time rules it out, use the day for a lower desert outing or rest.
@@ -356,7 +356,7 @@ Nights in San Pedro are quiet on purpose: dinner by the fire, live Andean music,
 - **Where to stay:** see [where to stay in San Pedro de Atacama](/where-to-stay/).
 - **Cash:** bring Chilean pesos. Many park and community entries, Rainbow Valley, Tebinquiche, Tulor and Quitor among them, are cash only, and the ATMs in town can run dry in high season, so withdraw in Calama.
 - **Booking in town or online:** in town you can sometimes negotiate multi-tour packs. Online you get a guaranteed place, free cancellation on many listings and verified reviews. In peak season (December to February, July and Easter), book Valle de la Luna tickets, Puritama entry, Laguna Cejar and stargazing in advance.
-- **Several tours at once:** the {{< gyg-link tour="374134" >}}Best of Atacama: 4 tours in 3 days combo (4.7/5 from 340+ reviews){{< /gyg-link >}} starts at about US$322; see [multi-day tours](/multi-day-tours/) for what it leaves out.
+- **Several tours at once:** the {{< gyg-link tour="374134" >}}Best of Atacama: 4 tours in 3 days combo (4.7/5 from 340+ reviews){{< /gyg-link >}} starts at about US$374; see [multi-day tours](/multi-day-tours/) for what it leaves out.
 - **New to the region?** Our [Atacama Desert travel guide](/atacama-desert-travel-guide/) explains the desert itself, the wider region and what a trip costs.
 
 ## Responsible travel in the Atacama

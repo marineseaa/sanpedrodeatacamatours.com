@@ -126,7 +126,7 @@ Select **San Pedro to Calama Airport** for the departure leg. The listing says h
 Send the correct departure flight number and check the date carefully for flights around midnight. A one-way booking does not include the return unless you have explicitly selected and paid for it.
 
 - **Early-morning flights.** For a flight at around 6 a.m., pickup falls in the middle of the night, and some shared services do not cover the earliest departures. Book a private transfer, or spend the last night in Calama.
-- **Holidays.** Some operators run reduced hours on 24, 25 and 31 December and 1 January. Check the cover for your flight time before you book.
+- **Holidays.** Some operators run reduced hours on 24, 25 and 31 December and 1 January. Check the cover for your flight time before you book, and see [San Pedro at Christmas](/san-pedro-de-atacama-christmas/) for the other holiday arrangements.
 - **After El Tatio or Uyuni.** Do not put a geyser tour or a Bolivia return on the same day as an afternoon flight. Leave a buffer day.
 
 ## Cheaper ways to San Pedro

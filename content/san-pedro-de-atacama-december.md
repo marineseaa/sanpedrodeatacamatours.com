@@ -82,7 +82,7 @@ related:
 ogImage: /images/san-pedro-de-atacama-december-og.jpg
 ---
 
-The town sits at about 2,400 metres, and many of the main trips climb past 4,000 metres, where summer storms can affect the roads even when San Pedro itself is dry. If you travel over Christmas, book your room and the departures you care about earlier than usual.
+The town sits at about 2,400 metres, and many of the main trips climb past 4,000 metres, where summer storms can affect the roads even when San Pedro itself is dry. If you [travel over Christmas](/san-pedro-de-atacama-christmas/), book your room and the departures you care about earlier than usual.
 
 You get red rock that glows late into the evening in Valle de la Luna, flamingos feeding in the salt-flat lagoons, and Andean slopes that can turn green after summer rain. The trade-off is that each elevation needs its own plan: a T-shirt for lunch in town will not keep you warm before dawn at El Tatio.
 
