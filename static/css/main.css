@@ -3848,3 +3848,12 @@ table > tbody:first-child > tr:first-child > th:nth-child(even) {
   .faq-question { padding: 16px 16px; }
   .faq-answer-inner { padding: 0 16px 18px; }
 }
+
+/* Prose tables (owner 2026-12-02): white header text on the dark --deep-canal
+   header (#FFFFFF on #0D1B2A ~17:1), a gold rule under the header, a bold
+   label column and soft zebra rows in the warm site palette. */
+.prose table{border:1px solid var(--silver);background:#fff}
+.prose thead th{background:var(--deep-canal);color:#fff;border-bottom:3px solid var(--gold)}
+.prose tbody tr:nth-child(even) td{background:var(--marble-white)}
+.prose tbody td:first-child{font-weight:600;color:var(--charcoal)}
+.prose tbody tr:hover td{background:var(--tint-surface-soft)}
