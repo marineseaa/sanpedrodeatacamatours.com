@@ -223,7 +223,7 @@ For late December, book these first:
 - **Accommodation:** especially a central, walkable room, family space or a hotel with a pool.
 - **The highland trip you most want:** keeping a second possible date matters in a month when weather can cancel a departure.
 - **Stargazing on a dark night:** confirm the operator runs over the holidays.
-- **Christmas Eve and New Year's Eve meals:** don't count on restaurants having normal service or walk-in tables.
+- **Christmas Eve and New Year's Eve meals:** don't count on restaurants having normal service or walk-in tables; our [New Year's Eve guide](/new-years-eve-san-pedro-de-atacama/) covers booking dinner for 31 December.
 - **Airport transfer:** especially for late arrivals, large families and travel between 24 December and 1 January.
 
 Book lower-stakes outings more flexibly where the cancellation terms allow. Check each tour's inclusions: a headline price may exclude reserve entrance fees, and some official tickets are bought separately.
