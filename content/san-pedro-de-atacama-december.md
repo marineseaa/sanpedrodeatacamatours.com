@@ -202,7 +202,7 @@ Moon phases for San Pedro in December 2026 (local time):
 | **23 December** | **Full Moon** | Poor for a dark-sky session, but the Moon itself is a fine telescope target if the operator runs one |
 | **30 December** | Third quarter | The early evening is darker; confirm moonrise for your session |
 
-The Moon phase does not guarantee that a tour runs or that the sky is clear. Some operators suspend astronomy tours on bright nights; others offer a Moon-focused session instead, so ask which kind you are buying. December's late sunsets also mean sessions start later than in winter, at about 21:00.
+The Moon phase does not guarantee that a tour runs or that the sky is clear. Some operators suspend astronomy tours on bright nights; others offer a Moon-focused session instead, so ask which kind you are buying. December's late sunsets also mean sessions start later than in winter, at about 21:00. If you may travel later in the season, our guide to [stargazing in Atacama in summer](/atacama-stargazing-summer/) has the January and February Moon dates.
 
 **What to ask an astronomy operator:**
 

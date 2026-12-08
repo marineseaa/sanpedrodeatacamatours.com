@@ -204,7 +204,7 @@ As a rule of thumb, aim for the week either side of new moon. If you have to go 
 
 | Months | Sky conditions | Night temperature in San Pedro | Verdict |
 |---|---|---|---|
-| December–January | Often clear, though the Altiplanic winter (December–March) can bring cloud; late sunsets, so tours start around 21:00 | Mildest of the year, still cool after dark | Good, in peak tourist season |
+| December–January | Often clear, though the Altiplanic winter (December–March) can bring cloud; late sunsets, so tours start around 21:00 (see our [summer stargazing guide](/atacama-stargazing-summer/)) | Mildest of the year, still cool after dark | Good, in peak tourist season |
 | **February–March** | **The rest of the Altiplanic winter: afternoon storms and cloud, and the highest cancellation risk** | Mild, still cool after dark | Riskiest; keep spare nights |
 | April–May | Drying out and clear; the Milky Way core rises earlier | Cool, and colder each week | Excellent |
 | **June–August** | **Driest and clearest; galactic core high in the early evening** | **The coldest; it can drop below freezing** | **Best skies, coldest nights** |

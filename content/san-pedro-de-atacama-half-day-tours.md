@@ -201,7 +201,7 @@ A short cultural stop combines well with a slow lunch and an afternoon Moon Vall
 
 ## 9. Stargazing: a short night experience, not an afternoon tour
 
-An astronomy tour can feel like a second half-day, because many sessions run for two or three hours after dark. On a clear night the sky is striking even before the telescopes come out, and a good guide explains what you are looking at.
+An astronomy tour can feel like a second half-day, because many sessions run for two or three hours after dark. On a clear night the sky is striking even before the telescopes come out, and a good guide explains what you are looking at. From December to February, check the cloud risk and Moon dates in our guide to [stargazing in summer](/atacama-stargazing-summer/).
 
 **Best for:** visitors with one free evening, photographers and anyone who wants something different after a day of sightseeing.
 
