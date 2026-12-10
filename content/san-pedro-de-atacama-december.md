@@ -60,7 +60,8 @@ faq:
   a: Both are summer months with strong sun and the chance of highland weather disruption.
     January usually sees more storm activity up high and is also the start of Chile's
     summer school holidays. If a particular 4,000-metre route is your main goal, choose
-    the dates that leave more room to reschedule.
+    the dates that leave more room to reschedule. Our [January
+    guide](/san-pedro-de-atacama-january/) covers the storm season and the January 2027 Moon dates.
 - q: Is December suitable for children?
   a: For lower-altitude trips and gentle days, it can be. El Tatio has a minimum age
     of 9 under the park rule, and bathing lagoons have their own limits. Check each

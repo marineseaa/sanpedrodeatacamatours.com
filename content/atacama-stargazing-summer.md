@@ -158,7 +158,7 @@ In 2026 the new Moon is on 8 December and the full Moon on 23 December, so the n
 
 On a clear, moonless January night you get the dark sky that San Pedro is known for. The risk is losing the night you booked. One local agency says summer cloud is [most likely in January](https://www.atacamaexplorer.cl/faq) and sometimes cancels astronomy tours.
 
-The new Moon is on 7 January 2027. Stay several nights around that date if you can, instead of booking one session and leaving town the next morning.
+The new Moon is on 7 January 2027. Stay several nights around that date if you can, instead of booking one session and leaving town the next morning. Our guide to [San Pedro in January](/san-pedro-de-atacama-january/) covers the rest of a January trip.
 
 ### February: book flexible terms
 

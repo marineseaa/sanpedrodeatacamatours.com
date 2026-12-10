@@ -58,7 +58,7 @@ faq:
 
 ## Before you book: the details that change the trip
 
-If you are still deciding whether the desert suits your trip, our [Atacama Desert travel guide](/atacama-desert-travel-guide/) explains what the desert is, how far it reaches beyond San Pedro and what a visit costs.
+If you are still deciding whether the desert suits your trip, our [Atacama Desert travel guide](/atacama-desert-travel-guide/) explains what the desert is, how far it reaches beyond San Pedro and what a visit costs. Travelling in the summer holidays? Read [San Pedro de Atacama in January](/san-pedro-de-atacama-january/) for the storm season and how to plan around it.
 
 San Pedro works best as a base for choosing several distinct experiences, rather than a place where one ticket covers everything. The classic landscape routes travel in different directions and have different departure times. Start with the experience you most want, then build enough space around it for meals, rest and the next meeting point.
 
