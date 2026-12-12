@@ -257,7 +257,7 @@ For medical detail, read our [altitude guide](/altitude/) and [UK TravelHealthPr
 
 ## How tour order changes in the summer rainy season
 
-December to March is summer in Chile, but the high Andes can get thunderstorms and rain in the *invierno altiplánico*, the Altiplanic winter. A blue sky over San Pedro doesn't mean the roads to El Tatio or Piedras Rojas are open.
+December to March is summer in Chile, but the high Andes can get thunderstorms and rain in the *invierno altiplánico*, the Altiplanic winter. A blue sky over San Pedro doesn't mean the roads to El Tatio or Piedras Rojas are open. Our guide to the [best Atacama tours in the rainy season](/atacama-tours-rainy-season/) sorts them by how exposed they are.
 
 The timing gets awkward. A highland trip on day four makes sense for acclimatisation, but leaving it for your last morning gives you no room to reschedule if a road closes.
 

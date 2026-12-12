@@ -178,7 +178,7 @@ Our [Piedras Rojas tours](/piedras-rojas-tours/) guide compares the shared full-
 
 ### Laguna Cejar and the salt lagoons: usually shared
 
-This is a shorter, simpler trip, and a shared tour gives you what you need: transport, the visit and practical advice on floating in the salt water where it is allowed. The {{< gyg-link tour="614772" >}}Cejar Lagoon Tour - Flotation, Cocktail & More! (4.5/5, only 4 reviews so far){{< /gyg-link >}} is one option; with so few reviews, read the inclusions closely. A private trip helps if you want a gentle pace or need help with access and changing. Check the current swimming rules before you go, because they differ between lagoons and can change. Our [Laguna Cejar tours](/laguna-cejar-tours/) guide has the details.
+This is a shorter, simpler trip, and a shared tour gives you what you need: transport, the visit and practical advice on floating in the salt water where it is allowed. The {{< gyg-link tour="614772" >}}Cejar Lagoon Tour - Flotation, Cocktail & More! (4.5/5, only 6 reviews so far){{< /gyg-link >}} is one option; with so few reviews, read the inclusions closely. A private trip helps if you want a gentle pace or need help with access and changing. Check the current swimming rules before you go, because they differ between lagoons and can change. Our [Laguna Cejar tours](/laguna-cejar-tours/) guide has the details.
 
 ### Puritama Hot Springs: secure the pool booking first
 
@@ -236,7 +236,7 @@ When two shared tours are close in price, choose the one that states its group-s
 
 This matters most during the *invierno altiplánico*, the summer highland rainy season from late December to March. Rain and storms can close the roads to the high-altitude sights. A private operator can sometimes suggest another trip that is still open, but cannot override a closure.
 
-For a January or February visit, choose an operator with a clear bad-weather policy and leave a spare day. Our guide to [San Pedro de Atacama in December](/san-pedro-de-atacama-december/) covers the start of the rainy season, and [how many days to spend](/how-many-days/) helps you build in that spare day.
+For a January or February visit, choose an operator with a clear bad-weather policy and leave a spare day; our guide to [rainy-season tour choices](/atacama-tours-rainy-season/) shows which trips to keep flexible. Our guide to [San Pedro de Atacama in December](/san-pedro-de-atacama-december/) covers the start of the rainy season, and [how many days to spend](/how-many-days/) helps you build in that spare day.
 
 ## How to compare two offers fairly
 

@@ -109,7 +109,7 @@ Most afternoon circuits cross the Salar de Atacama to some combination of **Lagu
 
 **Best for:** travellers who want an unusual salt-flat experience, low-altitude sightseeing and a relaxed afternoon.
 
-**Allow:** about 4–5.5 hours, depending on the route and the sunset stop. The tour may finish in town instead of at your accommodation. On GetYourGuide, the {{< gyg-link tour="614772" >}}Cejar Lagoon Tour with flotation and a cocktail{{< /gyg-link >}} has only four reviews so far, so the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80+ reviews){{< /viator-link >}} has the longer track record.
+**Allow:** about 4–5.5 hours, depending on the route and the sunset stop. The tour may finish in town instead of at your accommodation. On GetYourGuide, the {{< gyg-link tour="614772" >}}Cejar Lagoon Tour with flotation and a cocktail{{< /gyg-link >}} has only six reviews so far, so the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80+ reviews){{< /viator-link >}} has the longer track record.
 
 **Before paying, ask:**
 
@@ -283,7 +283,7 @@ You can, but two half-days often add up to a full and tiring day once you count 
 
 ### If highland rain cancels a planned tour
 
-Don't assume an alternative will be open. Check access first, then ask your operator about lower trips such as Moon Valley, Cejar, Chaxa or something in town. Rain, flooding and road damage can close routes well away from the storm itself. Our [best time to visit guide](/best-time-to-visit/) covers the summer rain months.
+Don't assume an alternative will be open. Check access first, then ask your operator about lower trips such as Moon Valley, Cejar, Chaxa or something in town. Rain, flooding and road damage can close routes well away from the storm itself. Our [best time to visit guide](/best-time-to-visit/) covers the summer rain months. For which trips hold up best, see [Atacama tours in the rainy season](/atacama-tours-rainy-season/).
 
 ## How much do half-day tours cost?
 

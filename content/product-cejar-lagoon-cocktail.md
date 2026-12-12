@@ -70,7 +70,7 @@ Use the operator’s final confirmation for the exact time and address. If your 
 
 ## Fit this into your trip
 
-Only four reviews were shown at the source check. That is a much smaller sample than the established Moon Valley or highland products, so do not over-read the average rating. Compare the route and logistics carefully and read the recent operator messages for practical reassurance.
+Only six reviews were listed in December 2026. That is a much smaller sample than the established Moon Valley or highland products, so do not over-read the average rating. Compare the route and logistics carefully and read the recent operator messages for practical reassurance.
 
 ## Eligibility and details to confirm
 
