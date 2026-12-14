@@ -106,7 +106,7 @@ related:
 ogImage: /images/atacama-stargazing-summer-og.jpg
 ---
 
-The Atacama is famous for clear skies, but not every night of the year is clear. Between December and March, moist air brings storms to the high Andes, a season known locally as the *invierno altiplánico* or Altiplanic winter. Cloud can cancel a telescope tour even after a hot, sunny day in town.
+The Atacama is famous for clear skies, but not every night of the year is clear. Between December and March, moist air brings storms to the high Andes, a season known locally as the *invierno altiplánico* or [Altiplanic winter](/atacama-altiplanic-winter/). Cloud can cancel a telescope tour even after a hot, sunny day in town.
 
 What to know before you choose a date:
 

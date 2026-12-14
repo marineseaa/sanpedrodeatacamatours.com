@@ -103,7 +103,7 @@ related:
 ogImage: /images/atacama-tours-rainy-season-og.jpg
 ---
 
-The desert around San Pedro can look dry and sunny while thunderclouds build far above it in the Andes. This summer rain pattern, the *invierno altiplánico* or "Altiplanic winter", matters most on routes that climb to 4,000 metres and higher. [Chile's national tourism board](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) names December to March as the months when rain and storms on the high plateau can close the routes to the main sights.
+The desert around San Pedro can look dry and sunny while thunderclouds build far above it in the Andes. This summer rain pattern, the *invierno altiplánico* or "[Altiplanic winter](/atacama-altiplanic-winter/)", matters most on routes that climb to 4,000 metres and higher. [Chile's national tourism board](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) names December to March as the months when rain and storms on the high plateau can close the routes to the main sights.
 
 No excursion is rain-proof. You protect a summer trip by choosing your mix of tours carefully, asking a few questions before you pay and keeping an itinerary you can rearrange.
 

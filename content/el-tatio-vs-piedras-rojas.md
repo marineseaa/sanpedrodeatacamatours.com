@@ -228,7 +228,7 @@ Both run all year **when access conditions allow**, but high-altitude weather ca
 | June–August (southern winter) | Severe pre-dawn cold, possible snow or ice closures | Snow, ice and strong wind can make highland road access uncertain |
 | September–November (spring) | Still cold early; weather and how visible the steam is vary | Often good for wide views, but conditions stay changeable |
 
-The confusing term **"Altiplanic winter"** refers to the *summer* wet season in the high Andes, not to the June–August winter. Around January and February, highland rain can close roads even while San Pedro is sunny. Our [best time to visit guide](/best-time-to-visit/) covers the months in more detail.
+The confusing term **"[Altiplanic winter](/atacama-altiplanic-winter/)"** refers to the *summer* wet season in the high Andes, not to the June–August winter. Around January and February, highland rain can close roads even while San Pedro is sunny. Our [best time to visit guide](/best-time-to-visit/) covers the months in more detail.
 
 **Scheduling advice:** If these trips are your main reason for coming, do not book both for your last two days with nothing spare. Ask the operator about road access in the 24–48 hours before departure; a fixed itinerary sold months ahead does not guarantee that every viewpoint will be open.
 

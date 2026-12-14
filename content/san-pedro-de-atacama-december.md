@@ -141,7 +141,7 @@ According to the station figures on our [best-time guide](/best-time-to-visit/),
 
 ### What is the Altiplanic winter, and does it start in December?
 
-It can. *Invierno altiplánico* translates as "Altiplanic winter", but the name refers to a summer rainy-season pattern in the high Andes, not Chile's June–August winter. From about late December to March, moist air can reach the plateau and bring cloud, showers or storms. Rain does not fall every day and its effects are uneven: the town can be bright and dry while a higher road is unsafe.
+It can. *Invierno altiplánico* translates as "Altiplanic winter", but the name refers to a summer rainy-season pattern in the high Andes, not Chile's June–August winter. From about late December to March, moist air can reach the plateau and bring cloud, showers or storms. Rain does not fall every day and its effects are uneven: the town can be bright and dry while a higher road is unsafe. Our [Altiplanic winter guide](/atacama-altiplanic-winter/) explains how the storms form and which trips they affect.
 
 Chile's official tourism board warns that highland rain and storms in this period can close routes. Ask yourself whether your booked trip can reach its stops safely, not only whether it will rain in San Pedro.
 
