@@ -154,7 +154,7 @@ December to March is the best shorthand for travellers. January and February bri
 | March | Conditions may settle as summer ends, but storms and route restrictions are still possible |
 | April to October | Usually outside the summer rain season, though cold, snow and wind can still affect individual sites |
 
-The table is a planning aid, **not a probability of cancellation**. One January can be wet and the next fairly calm. Without route-by-route records, there is no reliable percentage you can apply to a future booking. For month-by-month temperatures and rainfall in town, see our [best time to visit guide](/best-time-to-visit/), the [December guide](/san-pedro-de-atacama-december/) and the [January guide](/san-pedro-de-atacama-january/).
+The table is a planning aid, **not a probability of cancellation**. One January can be wet and the next fairly calm. Without route-by-route records, there is no reliable percentage you can apply to a future booking. For month-by-month temperatures and rainfall in town, see our [best time to visit guide](/best-time-to-visit/), the [December guide](/san-pedro-de-atacama-december/), the [January guide](/san-pedro-de-atacama-january/) and the [February guide](/san-pedro-de-atacama-february/).
 
 ## Is San Pedro de Atacama itself rainy? {#town-vs-highlands}
 

@@ -164,7 +164,7 @@ The new Moon is on 7 January 2027. Stay several nights around that date if you c
 
 February is in the middle of the highland rainy season. You can still get outstanding skies, but don't read a claim about "300 clear nights" a year as a forecast for your date.
 
-The new Moon falls on 6 February 2027. Before you book, ask how late the operator decides on cloud cancellations and whether it can move you to another night.
+The new Moon falls on 6 February 2027. Before you book, ask how late the operator decides on cloud cancellations and whether it can move you to another night. Our guide to [San Pedro in February](/san-pedro-de-atacama-february/) covers the rest of a February trip.
 
 ## Best new Moon dates for December 2026–February 2027 {#moon-dates}
 

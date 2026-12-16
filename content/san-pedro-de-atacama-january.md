@@ -373,7 +373,7 @@ For current reserve fees, use the Los Flamencos ticket system for your own date.
 | February | Still summer; suits travellers whose calendar fits | The highland storm season continues, and February is usually the wettest month in town |
 | April–May | Steadier conditions for the highland sights | Colder nights; different holiday schedules |
 
-If you have a fixed January week, there is no need to start again: build the trip around the conditions. If you are free to choose and the high plateau is your priority, April or May is the safer pick. For the month before, see [San Pedro de Atacama in December](/san-pedro-de-atacama-december/); if you arrive before New Year, our [New Year's Eve guide](/new-years-eve-san-pedro-de-atacama/) covers 31 December.
+If you have a fixed January week, there is no need to start again: build the trip around the conditions. If you are free to choose and the high plateau is your priority, April or May is the safer pick. For the month before, see [San Pedro de Atacama in December](/san-pedro-de-atacama-december/); for the month after, [San Pedro in February](/san-pedro-de-atacama-february/); if you arrive before New Year, our [New Year's Eve guide](/new-years-eve-san-pedro-de-atacama/) covers 31 December.
 
 ## January 2027 booking checklist
 
