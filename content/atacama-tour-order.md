@@ -155,7 +155,7 @@ The same features make the day demanding. You spend several hours in a vehicle, 
 Check before you pay:
 
 1. **Every stop and its approximate height.** Operators vary the route and the order.
-2. **Entry tickets.** The Socaire community manages the sites and has its own booking and check-in procedure; don't assume your tour price includes entry.
+2. **Entry tickets.** The Socaire community manages the sites and has its own booking and check-in procedure; don't assume your tour price includes entry. Our guide to [how far ahead to book each tour](/when-to-book-atacama-tours/) covers the Socaire slot.
 3. **Walking.** Ask about distances, terrain and whether each walk is optional.
 4. **Cancellation terms.** Summer storms and road closures can change access.
 5. **Departure and return times.** A full high day can leave you tired, so don't stack another demanding activity afterwards.

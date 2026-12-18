@@ -244,7 +244,7 @@ When the two tours are run by different companies, **neither may be responsible 
 2. **Where the tour ends**: your hotel, the agency, the plaza in San Pedro or another central stop.
 3. **The latest likely return time**, and whether road or weather delays are common.
 4. **The second tour's latest check-in**, and whether you can join at another meeting point.
-5. **Entrance fees and timed reservations**, above all at the Socaire-managed highland sites.
+5. **Entrance fees and timed reservations**, above all at the Socaire-managed highland sites. Our guide to [when to book Atacama tours](/when-to-book-atacama-tours/) says who buys each ticket.
 6. **Meals and clothes**: do you need lunch, swimwear, walking shoes or extra warm layers between trips?
 7. **The minimum number of passengers**, the group size and the language.
 8. **Change and no-show terms** if one booking stops you from taking the next.

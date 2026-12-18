@@ -24,7 +24,8 @@ faq:
     choose tours that fit those arrangements.
 - q: Do I need to book every activity in advance?
   a: There is no universal lead time. Check the chosen date and operator requirements,
-    especially where reserve tickets or advance payment are needed.
+    especially where reserve tickets or advance payment are needed. Our guide to [when to book Atacama tours](/when-to-book-atacama-tours/)
+    gives a suggested lead time for each tour.
 - q: Can the airport transfer and package be booked together here?
   a: The cards are separate products. Do not assume the excursion bundle includes
     the airport journey.
