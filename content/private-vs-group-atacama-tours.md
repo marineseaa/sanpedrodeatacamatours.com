@@ -236,7 +236,7 @@ When two shared tours are close in price, choose the one that states its group-s
 
 This matters most during the *invierno altiplánico*, the summer highland rainy season from late December to March. Rain and storms can close the roads to the high-altitude sights. A private operator can sometimes suggest another trip that is still open, but cannot override a closure.
 
-For a January or February visit, choose an operator with a clear bad-weather policy and leave a spare day; our guide to [rainy-season tour choices](/atacama-tours-rainy-season/) shows which trips to keep flexible. Our guide to [San Pedro de Atacama in December](/san-pedro-de-atacama-december/) covers the start of the rainy season, and [how many days to spend](/how-many-days/) helps you build in that spare day.
+For a January or February visit, choose an operator with a [clear bad-weather refund policy](/atacama-tour-cancellations-weather/) and leave a spare day; our guide to [rainy-season tour choices](/atacama-tours-rainy-season/) shows which trips to keep flexible. Our guide to [San Pedro de Atacama in December](/san-pedro-de-atacama-december/) covers the start of the rainy season, and [how many days to spend](/how-many-days/) helps you build in that spare day.
 
 ## How to compare two offers fairly
 

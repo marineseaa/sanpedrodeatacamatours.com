@@ -265,7 +265,7 @@ A practical compromise:
 
 1. Put the highland trips later in your stay, but not on your final morning.
 2. Keep at least one day or half-day free to rearrange.
-3. Ask what happens if weather cancels the trip before departure or stops it partway.
+3. Ask [what happens if weather cancels the trip](/atacama-tour-cancellations-weather/) before departure or stops it partway.
 4. Check whether entry tickets you bought separately can be moved or refunded.
 5. Check official alerts and road conditions again close to departure.
 

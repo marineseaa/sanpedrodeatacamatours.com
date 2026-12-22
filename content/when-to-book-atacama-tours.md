@@ -168,11 +168,11 @@ At Puritama you soak in thermal pools in a canyon about 28 km from town, in a mo
 
 This day takes you to the rust-red rock of Piedras Rojas and high lagoons below the volcanoes, and it is the hardest tour to improvise. The [Socaire ticket shop](https://cdn1.socairechile.cl/shop/) says visitors to Miscanti and Miñiques and the Aguas Calientes (Piedras Rojas) sector need a confirmed reservation and must check in at the Socaire control office one hour before the visit. Booked times must be kept and can't be changed at the checkpoint.
 
-If this is your top tour, arrange it and its entry before you arrive, and leave a spare day after it. Ask who handles the Socaire check-in and whether the fee is in the price; our featured {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 900+ reviews){{< /gyg-link >}} excludes reserve entry. The drive is long, the route sits around 4,000 metres and weather can close it, so don't save it for your last morning.
+If this is your top tour, arrange it and its entry before you arrive, and leave a spare day after it. Ask who handles the Socaire check-in and whether the fee is in the price; our featured {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 900+ reviews){{< /gyg-link >}} excludes reserve entry. The drive is long, the route sits around 4,000 metres and weather can close it, so don't save it for your last morning.
 
 ### Valle de la Luna: close to town, but not always a walk-up
 
-Valle de la Luna is a short drive from town, so it is easy to leave until the last minute. If you have one fixed sunset, book a tour or buy entry several days ahead, and ask which viewpoint the tour uses: the Mirador de Ckari has been closed since 27 May 2026, and operators sometimes still advertise it. The {{< gyg-link tour="466455" >}}San Pedro de Atacama: Valle de la Luna Shared Sightseeing Tour (4.7/5 from 440+ reviews){{< /gyg-link >}} is one option; our [Valle de la Luna guide](/moon-valley-tours/) compares the rest. Visiting on your own? Buy the ticket online before you set off, and remember the valley cannot be entered on foot.
+Valle de la Luna is a short drive from town, so it is easy to leave until the last minute. If you have one fixed sunset, book a tour or buy entry several days ahead, and ask which viewpoint the tour uses: the Mirador de Ckari has been closed since 27 May 2026, and operators sometimes still advertise it. The {{< gyg-link tour="466455" >}}San Pedro de Atacama: Valle de la Luna Shared Sightseeing Tour (4.6/5 from 440+ reviews){{< /gyg-link >}} is one option; our [Valle de la Luna guide](/moon-valley-tours/) compares the rest. Visiting on your own? Buy the ticket online before you set off, and remember the valley cannot be entered on foot.
 
 ### Laguna Cejar and Laguna Piedra: book the right hour
 
@@ -242,7 +242,7 @@ Not always: weigh a confirmed seat against the chance that your dates change. In
 
 - The exact free-cancellation deadline, in local time, and whether reserve now, pay later is offered for that product.
 - Whether you can move the date, and whether a separate entry ticket can be cancelled or moved.
-- Who refunds you if the operator cancels or the site closes, and what happens if a tour turns back early.
+- Who refunds you if the operator cancels or the site closes, and [what happens when a tour is cancelled](/atacama-tour-cancellations-weather/) or turns back early.
 - Any non-refundable booking fee or private-guide deposit.
 
 A 24-hour free-cancellation label covers your own change of plan; an entry ticket bought from a community or a reserve follows that seller's refund rules. Chile's consumer agency, [SERNAC](https://www.sernac.cl/portal/607/w3-article-58222.html), advises checking the provider and its cancellation terms before you buy.

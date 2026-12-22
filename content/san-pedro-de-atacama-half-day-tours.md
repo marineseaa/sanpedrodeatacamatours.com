@@ -283,7 +283,7 @@ You can, but two half-days often add up to a full and tiring day once you count 
 
 ### If highland rain cancels a planned tour
 
-Don't assume an alternative will be open. Check access first, then ask your operator about lower trips such as Moon Valley, Cejar, Chaxa or something in town. Rain, flooding and road damage can close routes well away from the storm itself. Our [best time to visit guide](/best-time-to-visit/) covers the summer rain months. For which trips hold up best, see [Atacama tours in the rainy season](/atacama-tours-rainy-season/).
+Don't assume an alternative will be open. Check access first, then ask your operator about lower trips such as Moon Valley, Cejar, Chaxa or something in town. Rain, flooding and road damage can close routes well away from the storm itself. Our [best time to visit guide](/best-time-to-visit/) covers the summer rain months. For which trips hold up best, see [Atacama tours in the rainy season](/atacama-tours-rainy-season/). For your money, see [what each seller refunds after a cancellation](/atacama-tour-cancellations-weather/).
 
 ## How much do half-day tours cost?
 

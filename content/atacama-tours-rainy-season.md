@@ -327,7 +327,7 @@ Fourth, protect the rest of your plans. If the highland route is likely to reope
 
 Fifth, don't try to get around the closure in a rental car. An official closure or an unsafe road applies whether or not you have your own vehicle.
 
-Our [January guide](/san-pedro-de-atacama-january/#rain-closures) covers what happens when rain closes a tour in more detail.
+Our [January guide](/san-pedro-de-atacama-january/#rain-closures) covers what happens when rain closes a tour in more detail. For refunds by seller, see [cancelled tours and entry-ticket rules](/atacama-tour-cancellations-weather/).
 
 ## Where to check official access and weather information {#where-to-check}
 

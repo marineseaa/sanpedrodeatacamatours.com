@@ -258,7 +258,7 @@ Weather warnings and official closures come before a tour's sales calendar. **A 
 
 A clear cancellation policy matters more in January or February than a vague promise that everything usually runs. Before you pay, ask whether a road or reserve closure gets you a full refund, a credit or another excursion, when you will find out, whether you can move to another day, and whether entry fees bought separately can be refunded or transferred. Ask too what happens if the tour sets off and turns back, and whether the guide gives updates in English.
 
-Don't assume every weather cancellation produces the same refund: the terms depend on the booking platform, the operator and the circumstances. Our rainy-season guide covers [booking terms to check](/atacama-tours-rainy-season/#booking-terms) in detail.
+Don't assume every weather cancellation produces the same refund: the terms depend on the booking platform, the operator and the circumstances, as our [comparison of refund rules](/atacama-tour-cancellations-weather/) shows. Our rainy-season guide covers [booking terms to check](/atacama-tours-rainy-season/#booking-terms) in detail.
 
 ## Good alternatives when a highland tour is cancelled
 

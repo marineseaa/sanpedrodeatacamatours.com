@@ -181,7 +181,7 @@ Prices vary by date and option, so compare the total for your date, including en
 - **How long do we spend at the main attraction?** A 10-hour tour does not mean 10 hours of sightseeing.
 - **How many passengers share the vehicle?** The featured Piedras Rojas tours take up to 14 people.
 - **Does hotel pickup also mean hotel drop-off?** The featured Piedras Rojas tour finishes in the centre of San Pedro, not at your accommodation.
-- **What happens if Piedras Rojas, the lagoons or El Tatio is closed?** Ask whether you get a replacement route, a new date or a refund, and whether entrance tickets are refundable.
+- **What happens if Piedras Rojas, the lagoons or El Tatio is closed?** Ask whether you get a replacement route, a new date or a refund, and whether entrance tickets are refundable. The answer depends on who sold each one; see [refund rules by seller](/atacama-tour-cancellations-weather/).
 
 **Value verdict:** With enough time, do both, because they give you two quite different days. If your budget covers only one big trip, Piedras Rojas gives more variety per day, while El Tatio is the shorter, cheaper morning that leaves the afternoon free.
 

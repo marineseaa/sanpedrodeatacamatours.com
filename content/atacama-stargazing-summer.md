@@ -257,7 +257,7 @@ Free cancellation on a booking site usually ends 24 hours before the start, whil
 1. **Ask for the reason.** Cloud, wind, a road closure and too few guests may come under different terms.
 2. **Try to reschedule first** if you have another free night.
 3. **Check the refund** if you can't move the date, including any platform or administration fees.
-4. **Keep the written notice and your receipt** in case the booking platform has to step in.
+4. **Keep the written notice and your receipt** in case the booking platform has to step in. Our guide to [refunds when an Atacama tour is cancelled](/atacama-tour-cancellations-weather/) covers who pays what back.
 5. **Don't drive into the desert instead.** Unlit roads, confusing tracks and closed sites are dangerous at night.
 6. **Choose something that doesn't need a clear sky,** such as a long dinner in town.
 
