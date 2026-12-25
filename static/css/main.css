@@ -4076,3 +4076,21 @@ a.trip-pin:hover .trip-name, a.trip-pin:focus-visible .trip-name { text-decorati
 .tour-page .tour-booking-card { border: 1px solid #E5DED3; }
 .tour-gallery-grid img:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .trip-pin--start.trip-pin--above .trip-name { transform: translateX(-85%); } /* keeps "San Pedro" clear of the Puritama pin on phones */
+
+/* best-time page: short answer, decision list, figures and date checker (moved from the old stylesheet 2026-12-25) */
+.answer-box, .day-checker { padding: 24px; background: #F6F3EE; border-radius: 14px; margin: 24px 0; }
+.answer-box p:last-child { margin-bottom: 0; }
+.guide-decide { margin: 20px 0 0; padding: 16px 0 0; border-top: 1px solid #E5DED3; }
+.guide-decide__row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 12px; padding: 8px 0; border-bottom: 1px solid #E5DED3; line-height: 1.55; }
+.guide-decide__label { font-weight: 600; color: var(--deep-canal); }
+.prose .guide-figures { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 0.9375rem; color: var(--slate); }
+.guide-figures li { margin: 0; } .guide-figures strong { display: block; font-size: 1.25rem; color: var(--gold); }
+.day-checker label { display: block; font-weight: 600; margin: 15px 0 5px; }
+.day-checker input, .day-checker select { max-width: 100%; min-height: 44px; padding: 8px 12px; font: inherit; border: 1px solid #9B856E; border-radius: 8px; background: var(--white); color: var(--charcoal); }
+.day-checker button { margin: 20px 0; }
+.checker-result { padding-top: 20px; border-top: 1px solid #E5DED3; } .checker-result h3 { margin-top: 0; }
+.cvd .cvd-rows { margin: 12px 0 0; } .cvd .cvd-row { display: grid; grid-template-columns: minmax(0,9rem) minmax(0,1fr); gap: 12px; padding: 8px 0; border-bottom: 1px solid #E5DED3; }
+.cvd .cvd-row dt { font-weight: 600; } .cvd .cvd-row dd { margin: 0; } .cvd .cvd-source { font-size: 0.875rem; color: var(--slate); margin: 0; } .cvd .cvd-verdict { font-weight: 600; margin: 4px 0 6px; }
+.cvd a.btn-primary, .cvd a.btn-primary:hover { color: var(--on-accent); text-decoration: none; display: inline-block; margin-top: 14px; }
+.fineprint { font-size: 0.875rem; color: var(--slate); }
+@media (max-width: 560px) { .guide-decide__row, .cvd .cvd-row { grid-template-columns: minmax(0,1fr); gap: 2px; } }
