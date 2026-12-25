@@ -145,7 +145,7 @@ If entry is extra, add it to the tour price before you compare. For a foreign ad
 | Valle de la Luna | [valledelaluna.com](https://valledelaluna.com/) | The [Los Flamencos reserve](https://reservanacionallosflamencos.cl/acceso-boletos-entradas/) says you cannot enter on foot: you need a vehicle, a bike or an authorised tour |
 | Piedras Rojas, Miscanti and Miñiques | The [Socaire community ticket shop](https://cdn1.socairechile.cl/shop/) | A confirmed reservation and check-in at the Socaire control office one hour before your visit |
 | Laguna Cejar and Laguna Piedra | The Solor community at [lagunacejar.com](https://lagunacejar.com/en/) | A QR code on your phone; valid for the booked date and time, with one hour on site |
-| Laguna Chaxa | The Toconao community, through [comunidadtoconao.cl](https://comunidadtoconao.cl/) | Check whether a combined tour includes this fee |
+| Laguna Chaxa | The Toconao community, on [Ckapin Ticket](https://www.ckapintickets.com/lagunayvalle.php) | Check whether a combined tour includes this fee |
 | Puritama hot springs | [Termas de Puritama](https://termasdepuritama.cl/en/) | A morning or afternoon session, each with capped places |
 
 Third-party travel sites can show old prices and dead ticket links, so buy from these or through your operator.

@@ -175,7 +175,7 @@ If the wildlife is your favourite part of a desert, Laguna Chaxa is one of the m
 
 **Check the length:** many excursions that list Chaxa are **long combined itineraries** that continue to Miscanti, Miñiques and Piedras Rojas, such as the {{< gyg-link tour="632997" >}}Red Stones, highland lagoons and Chaxa triple tour (4.7/5 from 340+ reviews){{< /gyg-link >}}, a full day. If you only have four to five hours, look for a **dedicated Chaxa and Toconao half-day** with a local agency. There is no well-reviewed half-day listing online, so ask in town; our [things to do guide](/things-to-do/) has more on the area.
 
-The Los Flamencos reserve information lists Laguna Chaxa as a separately ticketed area managed through the Toconao community, with tickets sold at [comunidadtoconao.cl](https://comunidadtoconao.cl/). Check admission and opening hours when you travel. Flamingos are wild birds, so their numbers and distance from the paths change from day to day.
+The Los Flamencos reserve information lists Laguna Chaxa as a separately ticketed area managed through the Toconao community, with tickets sold on [Ckapin Ticket](https://www.ckapintickets.com/lagunayvalle.php). Check admission and opening hours when you travel. Flamingos are wild birds, so their numbers and distance from the paths change from day to day.
 
 Take binoculars if you have them. The best visits leave time to watch the birds feeding instead of hurrying through ten photographs.
 
