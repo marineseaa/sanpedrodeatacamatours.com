@@ -20,7 +20,7 @@ December is a good month for San Pedro de Atacama if you want long, sunny days a
 
 <!--more-->
 
-The town sits at about 2,400 metres, and many of the main trips climb past 4,000 metres, where summer storms can affect the roads even when San Pedro itself is dry. If you [travel over Christmas](/san-pedro-de-atacama-christmas/), book your room and the departures you care about earlier than usual.
+The town sits at about 2,400 meters, and many of the main trips climb past 4,000 meters, where summer storms can affect the roads even when San Pedro itself is dry. If you [travel over Christmas](/san-pedro-de-atacama-christmas/), book your room and the departures you care about earlier than usual.
 
 You get red rock that glows late into the evening in Valle de la Luna, flamingos feeding in the salt-flat lagoons, and Andean slopes that can turn green after summer rain. The trade-off is that each elevation needs its own plan: a T-shirt for lunch in town will not keep you warm before dawn at El Tatio.
 
@@ -30,7 +30,7 @@ The main points for a December trip:
 - **Town weather:** usually hot and dry by day, much cooler after dark. Average highs are about 32 °C and lows about 7 °C.
 - **Highland weather:** cold at dawn and exposed; storms of the Altiplanic winter can begin late in December.
 - **Easiest outing:** Valle de la Luna, if the sector and route you booked are open.
-- **Biggest scenery day:** Piedras Rojas and the Miscanti and Miñiques lagoons, once you have acclimatised and the road is open.
+- **Biggest scenery day:** Piedras Rojas and the Miscanti and Miñiques lagoons, once you have acclimatized and the road is open.
 - **Most memorable early start:** El Tatio geysers at sunrise, also subject to weather and altitude.
 - **Darkest nights in December 2026:** around the new Moon on 8 December; choose the session by moonrise, moonset and the forecast.
 - **Holidays:** more demand towards Christmas and New Year; don't assume normal opening hours on holiday dates.
@@ -50,7 +50,7 @@ Consider another month if you:
 
 - Need the best possible chance of completing a specific highland route on one fixed day.
 - Dislike intense sun, dust and hot afternoons.
-- Are travelling only for faint-object astronomy during Christmas week, when the Moon is bright in 2026.
+- Are traveling only for faint-object astronomy during Christmas week, when the Moon is bright in 2026.
 
 For month-by-month alternatives, see [Best Time to Visit San Pedro de Atacama](/best-time-to-visit/).
 
@@ -88,17 +88,17 @@ These picks are based on the type of experience and how much altitude it involve
 
 | Experience | Our pick on GetYourGuide | Why go | Time | December trade-off | Best moment in your trip |
 |---|---|---|---|---|---|
-| [Valle de la Luna](/moon-valley-tours/) | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.7/5 from 400+ reviews){{< /gyg-link >}} | Sculpted salt and sandstone, huge dunes, sunset colour | About half a day | Strong afternoon sun; some viewpoints or access routes may be restricted | Arrival day or day 2 |
-| [Stargazing](/stargazing-tours/) | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 840+ reviews){{< /gyg-link >}} | Telescope views and astronomy talks under a famous desert sky | About 2.5 hours after dark | Moonlight and cloud matter; late sunsets push sessions later | On a dark night near the new Moon |
-| [Laguna Cejar / Piedra](/laguna-cejar-tours/) | {{< gyg-link tour="614772" >}}Cejar Lagoon Tour - Flotation, Cocktail & More! (4.5/5, only 6 reviews so far){{< /gyg-link >}} | Salt-lagoon scenery and floating where it is authorised | About half a day | Bathing permissions and timed-entry rules can change; extra entry fees | Early, low-altitude day |
-| Rainbow Valley / Yerbas Buenas | <a href="https://www.getyourguide.com/-t435858/" data-gyg-href="https://www.getyourguide.com/-t435858/" target="_blank" rel="sponsored nofollow noopener noreferrer">Rainbow Valley Tour and Petroglyphs (4.9/5 from 80+ reviews)</a> | Coloured mineral hills and rock art | About 5–6 hours | Higher than town; check sun, wind and road conditions | Day 2 |
-| [Puritama Hot Springs](/puritama-hot-springs-tours/) | {{< gyg-link tour="832294" >}}Puritama Hot Springs: Thermal Bath from San Pedro de Atacama (5.0/5, only 1 review so far){{< /gyg-link >}} | A slower day among thermal pools | About half a day | Timed admission and separate entry; sun exposure and steps | Rest afternoon or day 2–3 |
-| [Piedras Rojas + Altiplanic Lagoons](/piedras-rojas-tours/) | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 860+ reviews){{< /gyg-link >}} | Red rock, bright salt flats, blue Andean lakes | Full day, about 10 hours | About 4,000 m or more; highland storms can force changes | After acclimatisation |
-| [El Tatio Geysers](/el-tatio-geysers-tours/) | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,150+ reviews){{< /gyg-link >}} | Steam columns in freezing early light | Early half day, pickup about 04:30 | The coldest outing; about 4,300 m and subject to road conditions | Later in your trip |
+| [Valle de la Luna](/moon-valley-tours/) | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 450+ reviews){{< /gyg-link >}} | Sculpted salt and sandstone, huge dunes, sunset color | About half a day | Strong afternoon sun; some viewpoints or access routes may be restricted | Arrival day or day 2 |
+| [Stargazing](/stargazing-tours/) | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} | Telescope views and astronomy talks under a famous desert sky | About 2.5 hours after dark | Moonlight and cloud matter; late sunsets push sessions later | On a dark night near the new Moon |
+| [Laguna Cejar / Piedra](/laguna-cejar-tours/) | {{< gyg-link tour="472203" >}}Laguna Cejar, Ojos del Salar and Tebinquinche tour (4.4/5 from 92 reviews){{< /gyg-link >}} | Salt-lagoon scenery and floating where it is authorized | About half a day | Bathing permissions and timed-entry rules can change; extra entry fees | Early, low-altitude day |
+| Rainbow Valley / Yerbas Buenas | <a href="https://www.getyourguide.com/-t435858/" data-gyg-href="https://www.getyourguide.com/-t435858/" target="_blank" rel="sponsored nofollow noopener noreferrer">Rainbow Valley Tour and Petroglyphs (4.9/5 from 80+ reviews)</a> | Colored mineral hills and rock art | About 5–6 hours | Higher than town; check sun, wind and road conditions | Day 2 |
+| [Puritama Hot Springs](/puritama-hot-springs-tours/) | {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} | A slower day among thermal pools | About half a day | Timed admission and separate entry; sun exposure and steps | Rest afternoon or day 2–3 |
+| [Piedras Rojas + Altiplanic Lagoons](/piedras-rojas-tours/) | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} | Red rock, bright salt flats, blue Andean lakes | Full day, about 10 hours | About 4,000 m or more; highland storms can force changes | After acclimatization |
+| [El Tatio Geysers](/el-tatio-geysers-tours/) | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,200+ reviews){{< /gyg-link >}} | Steam columns in freezing early light | Early half day, pickup about 04:30 | The coldest outing; about 4,300 m and subject to road conditions | Later in your trip |
 
 The two thin listings (Cejar and Puritama) have very few reviews so far, so read the inclusions closely before booking.
 
-**If you book only one tour:** choose Valle de la Luna if you have just arrived, are short on time or are worried about altitude. Choose Piedras Rojas and the Altiplanic Lagoons if you have acclimatised, have a full day and want the widest range of landscapes. Choose El Tatio if geothermal scenery is your priority and you are fine with the early start and the height.
+**If you book only one tour:** choose Valle de la Luna if you have just arrived, are short on time or are worried about altitude. Choose Piedras Rojas and the Altiplanic Lagoons if you have acclimatized, have a full day and want the widest range of landscapes. Choose El Tatio if geothermal scenery is your priority and you are fine with the early start and the height.
 
 ### Valle de la Luna: a good first afternoon
 
@@ -108,7 +108,7 @@ The rock formations, salt crusts and open horizons are an easy introduction to t
 
 ### Piedras Rojas and the Altiplanic Lagoons: the big landscape day
 
-Red mineral rock, high lakes and volcanoes make this the most varied photo day of many San Pedro trips. The catch is elevation: a short walk above 4,000 metres can feel hard, especially if you flew in the day before. Our featured {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch; the {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 340+ reviews){{< /gyg-link >}} adds the flamingos at Laguna Chaxa.
+Red mineral rock, high lakes and volcanoes make this the most varied photo day of many San Pedro trips. The catch is elevation: a short walk above 4,000 meters can feel hard, especially if you flew in the day before. Our featured {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch; the {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 370+ reviews){{< /gyg-link >}} adds the flamingos at Laguna Chaxa.
 
 **Before paying:** ask whether Piedras Rojas, both Miscanti and Miñiques, and Laguna Chaxa are named stops; whether entrance tickets and meals are included; and what happens if a sector closes. A tour sold as "Altiplanic Lagoons" may not include every place you expect.
 
@@ -120,9 +120,9 @@ El Tatio starts long before your normal breakfast. The geyser field looks its be
 
 ### Swimming lagoons and hot springs: check what "swimming" means
 
-A photo of someone floating in blue salt water does not mean you can swim there on your dates. Each lagoon has its own conservation rules, and bathing at Baltinache has been suspended since 29 September 2026, with an observation-only period through January 2027 and no confirmed reopening date (as of November 2026). Treat access to the reserve, access to the shore and permission to enter the water as three separate questions.
+A photo of someone floating in blue salt water does not mean you can swim there on your dates. Each lagoon has its own conservation rules, and bathing at Baltinache has been suspended since 29 September 2026, with no confirmed reopening date (checked December 2026). Treat access to the reserve, access to the shore and permission to enter the water as three separate questions.
 
-For a swim, check the named bathing lagoon and its current permission: the {{< gyg-link tour="614772" >}}Cejar lagoon tour{{< /gyg-link >}} still advertises floating, and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour (4.5/5 from 150+ reviews){{< /gyg-link >}} depends on the bathing suspension being lifted. For warm water and a slower afternoon, compare the [Puritama hot springs tours](/puritama-hot-springs-tours/) instead.
+For a swim, check the named bathing lagoon and its current permission: the {{< gyg-link tour="472203" >}}Laguna Cejar, Ojos del Salar and Tebinquinche tour (4.4/5 from 92 reviews){{< /gyg-link >}} still advertises floating, and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour (4.6/5 from 160+ reviews){{< /gyg-link >}} depends on the bathing suspension being lifted. For warm water and a slower afternoon, compare the [Puritama hot springs tours](/puritama-hot-springs-tours/) instead.
 
 ## Stargazing in December 2026: choose the Moon, not just the month
 
@@ -148,7 +148,7 @@ The Moon phase does not guarantee that a tour runs or that the sky is clear. Som
 4. Is it a small group or a large shared session?
 5. How cold is the observing site likely to be, and what time will we be back?
 
-If the sky is your main reason to travel, give yourself two possible evenings. The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and the {{< gyg-link tour="209091" >}}Atacama: Stargazing & Andean Astronomy with Wine (4.7/5 from 820+ reviews){{< /gyg-link >}} are both popular in summer; the second adds Andean sky stories and a glass of wine. Our [stargazing tour comparison](/stargazing-tours/) covers the differences.
+If the sky is your main reason to travel, give yourself two possible evenings. The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and the {{< gyg-link tour="209091" >}}Atacama: Stargazing & Andean Astronomy with Wine (4.7/5 from 840+ reviews){{< /gyg-link >}} are both popular in summer; the second adds Andean sky stories and a glass of wine. Our [stargazing tour comparison](/stargazing-tours/) covers the differences.
 
 ## Does San Pedro get busy in December?
 
@@ -166,7 +166,7 @@ Book lower-stakes outings more flexibly where the cancellation terms allow. Chec
 
 ## A four-day December itinerary
 
-This is a sample order of days, not a medical acclimatisation plan; people react to altitude differently. If you develop symptoms, rest and get medical advice before going any higher.
+This is a sample order of days, not a medical acclimatization plan; people react to altitude differently. If you develop symptoms, rest and get medical advice before going any higher.
 
 ### Day 1: Arrive and find your bearings
 
@@ -202,7 +202,7 @@ Pack for two seasons and several elevations, not a single summer temperature.
 
 ## Altitude and health in December
 
-San Pedro is at about 2,400 metres, high enough for some travellers to get headaches or feel short of breath. El Tatio and the Altiplanic Lagoons are above 4,000 metres. A day or two in town does not guarantee you have acclimatised for them.
+San Pedro is at about 2,400 meters, high enough for some travelers to get headaches or feel short of breath. El Tatio and the Altiplanic Lagoons are above 4,000 meters. A day or two in town does not guarantee you have acclimatized for them.
 
 Avoid hard exertion right after arrival, drink water normally, don't rely on alcohol to help you sleep and pay attention to symptoms. If you get a headache with nausea, dizziness or unusual tiredness after going up, don't go any higher and tell your guide. Severe breathlessness at rest, confusion, loss of coordination or quickly worsening symptoms are emergencies: descend promptly and get medical help. If you have heart, lung or pregnancy concerns, get personal medical advice before booking a very high trip.
 
@@ -210,9 +210,9 @@ Choose an operator that takes health restrictions seriously. Our [altitude guide
 
 ## Getting there and getting around in December
 
-Most visitors fly to Calama (CJC, El Loa Airport) and continue by road to San Pedro, usually about 1–1.5 hours depending on pickup and stops. A shared shuttle such as the {{< gyg-link tour="190838" >}}Calama Airport: Transfer to/from San Pedro de Atacama (4.5/5 from 890+ reviews){{< /gyg-link >}} costs less than a private transfer; a private car can be simpler for a group or a late arrival. Confirm pickup times and holiday arrangements; don't assume a shuttle meets every flight.
+Most visitors fly to Calama (CJC, El Loa Airport) and continue by road to San Pedro, usually about 1–1.5 hours depending on pickup and stops. A shared shuttle such as the {{< gyg-link tour="190838" >}}Calama Airport: Transfer to/from San Pedro de Atacama (4.6/5 from 950+ reviews){{< /gyg-link >}} costs less than a private transfer; a private car can be simpler for a group or a late arrival. Confirm pickup times and holiday arrangements; don't assume a shuttle meets every flight.
 
-In San Pedro the centre is walkable. For the big trips, a guided tour saves you remote driving and booking each entrance yourself. If you rent a car, remember that high roads, fuel, weather, access rules and driving back after dark all matter more than the distance on the map. Never use a rental car to get round an official closure.
+In San Pedro the center is walkable. For the big trips, a guided tour saves you remote driving and booking each entrance yourself. If you rent a car, remember that high roads, fuel, weather, access rules and driving back after dark all matter more than the distance on the map. Never use a rental car to get round an official closure.
 
 Leave realistic time before your flight and don't book a long highland trip for your last morning. See our guide to [getting from Calama airport to San Pedro de Atacama](/calama-airport-to-san-pedro-de-atacama/) and our [tour comparison](/tours/).
 

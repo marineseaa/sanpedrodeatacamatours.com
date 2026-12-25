@@ -1,0 +1,47 @@
+title: Uyuni Tours from San Pedro Compared
+subtitle: Both bring you back to San Pedro. Bolivian park entry is extra on both.
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: 4-Day Shared Tour
+  tourId: '774308'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: 3-Day Tour and Back
+  tourId: '669431'
+  highlight: false
+  cta: Check Availability
+rows:
+- label: Price per person
+  values:
+  - From US$352
+  - From US$880
+- label: Length
+  values:
+  - 4 days
+  - 3 days
+- label: Nights
+  values:
+  - Three, in simple lodging
+  - Two, in a hotel with private rooms, heating and hot water
+- label: Meals
+  values:
+  - Breakfast, lunch and dinner
+  - 2 breakfasts, 3 box lunches and 1 dinner
+- label: Guide
+  values:
+  - A driver; ask about the language
+  - English-speaking guide
+- label: Park entry in Bolivia
+  values:
+  - Extra; bring about 300 bolivianos
+  - Extra, US$25 per person
+- label: Start
+  values:
+  - Caracoles 179 D, in the center
+  - Hotel pickup at 06:00
+- label: Ages
+  values:
+  - Ask the company
+  - 10 to 70 years

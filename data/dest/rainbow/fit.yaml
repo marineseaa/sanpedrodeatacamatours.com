@@ -1,0 +1,25 @@
+overline: Is It for You?
+title: Is Rainbow Valley Worth Visiting?
+subtitle: Yes, if you have at least three days, or if you like rock art and quiet places.
+book:
+  label: Rainbow Valley is a good fit if…
+  items:
+  - text: You want a free afternoon after your tour.
+  - text: You are getting used to the height before El Tatio or Piedras Rojas.
+  - text: You are interested in geology or history.
+  - text: You want to avoid crowds.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You have one day only.
+    link:
+      url: /moon-valley-tours/
+      label: See Valle de la Luna
+  - text: You came for lagoons and flamingos.
+    link:
+      url: /piedras-rojas-tours/
+      label: See Piedras Rojas
+  - text: You want something active.
+    link:
+      url: /mars-valley-sandboarding/
+      label: See Sandboarding

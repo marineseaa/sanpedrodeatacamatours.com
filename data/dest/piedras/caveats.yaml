@@ -1,0 +1,20 @@
+overline: Good to Know
+title: Before You Go to Piedras Rojas
+subtitle: Small details that make a long day easier.
+items:
+- title: You can't touch the water
+  body: Swimming and walking up to the shore aren't allowed at the lagoons.
+  tip: For a swim, go to <a href="/laguna-cejar-tours/">Laguna Cejar</a> on another day.
+  source: socairechile.cl FAQ and rules
+- title: The wind is cold even in summer
+  body: It can be warm in San Pedro and near freezing with wind at the lagoons.
+  tip: Bring a windproof jacket, a hat and gloves.
+  source: old page; best-time
+- title: A lot of the day is driving
+  body: The road to Piedras Rojas and back takes about five hours in all.
+  tip: Ask for a seat near the front if you get carsick.
+  source: own_way.yaml
+- title: Lightning and snow close the trails
+  body: The parks service can shut the lagoon paths when there are storms or snow on the road.
+  tip: Ask the company what it does if one stop is closed, before you pay.
+  source: CONAF

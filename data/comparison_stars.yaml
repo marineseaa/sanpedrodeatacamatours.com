@@ -1,0 +1,43 @@
+title: Two Stargazing Tours Compared
+subtitle: They cost almost the same. The difference is the topic and the drinks.
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: Stargazing Experience
+  tourId: '542449'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: Andean Astronomy with Wine
+  tourId: '209091'
+  highlight: false
+  cta: Check Availability
+rows:
+- label: Price per person
+  values:
+  - From US$33
+  - From US$36
+- label: Main topic
+  values:
+  - Stars, planets and the southern sky
+  - Astronomy and Andean sky stories
+- label: Drinks
+  values:
+  - Wine, pisco sour, juice and hot drinks
+  - Coffee, tea or red wine
+- label: Photo
+  values:
+  - Included
+  - Included, sent by email
+- label: Against the cold
+  values:
+  - Blankets
+  - Ponchos
+- label: Length
+  values:
+  - 2.5 hours
+  - 2 to 2.5 hours
+- label: Start
+  values:
+  - Ignacio Carrera Pinto 530
+  - Depends on the option you book

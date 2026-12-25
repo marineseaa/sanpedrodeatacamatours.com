@@ -18,7 +18,7 @@ hubGroup: around
 weight: 178
 featuredTourId: '466455'
 heroImage: /images/altiplano-summer-clouds-vicunas.webp
-heroAlt: Vicuñas walking across a pale salt flat towards a snow-streaked volcano under heavy grey summer clouds in the high Andes
+heroAlt: Vicuñas walking across a pale salt flat towards a snow-streaked volcano under heavy gray summer clouds in the high Andes
 ogImage: /images/atacama-tours-rainy-season-og.jpg
 navTitle: Atacama tours in the rainy season
 ---
@@ -27,7 +27,7 @@ If you are visiting San Pedro de Atacama **from December to March, you don't nee
 
 <!--more-->
 
-The desert around San Pedro can look dry and sunny while thunderclouds build far above it in the Andes. This summer rain pattern, the *invierno altiplánico* or "[Altiplanic winter](/atacama-altiplanic-winter/)", matters most on routes that climb to 4,000 metres and higher. [Chile's national tourism board](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) names December to March as the months when rain and storms on the high plateau can close the routes to the main sights.
+The desert around San Pedro can look dry and sunny while thunderclouds build far above it in the Andes. This summer rain pattern, the *invierno altiplánico* or "[Altiplanic winter](/atacama-altiplanic-winter/)", matters most on routes that climb to 4,000 meters and higher. [Chile's national tourism board](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) names December to March as the months when rain and storms on the high plateau can close the routes to the main sights.
 
 No excursion is rain-proof. You protect a summer trip by choosing your mix of tours carefully, asking a few questions before you pay and keeping an itinerary you can rearrange.
 
@@ -45,7 +45,7 @@ The table shows how well each trip fits a flexible itinerary. These are not meas
 | [Stargazing](/stargazing-tours/) | Evening, outside town | Very sensitive to cloud and moonlight | Superb on clear nights, but operators may cancel if visibility is poor |
 | [El Tatio Geysers](/el-tatio-geysers-tours/) | Very early start, long drive to high altitude | Higher | Steam fields at dawn; keep a backup morning and check the highland roads |
 | [Piedras Rojas and the Miscanti and Miñiques lagoons](/piedras-rojas-tours/) | Long, high-altitude day | Higher | Some of the area's most dramatic scenery, but storms and closures can cut access |
-| High-altitude volcano hikes | Long, strenuous mountain day | Very sensitive to weather and safety | Only in a stable forecast, with a qualified guide and proper acclimatisation |
+| High-altitude volcano hikes | Long, strenuous mountain day | Very sensitive to weather and safety | Only in a stable forecast, with a qualified guide and proper acclimatization |
 | [Uyuni crossing from San Pedro](/uyuni-tours-from-san-pedro-de-atacama/) | Multi-day, cross-border trip | Many moving parts to disrupt | Cross-border roads and the Bolivian Altiplano add another weather system |
 
 For a flexible plan, book an appealing lower-altitude trip for your first full day, put your most-wanted highland tour in the middle of your stay, and don't save it for the morning before your flight. Our [comparison of San Pedro de Atacama tours](/tours/) and the [altitude guide](/altitude/) help with the rest of the plan.
@@ -68,30 +68,30 @@ The storm window runs from December to March. That does not mean every January o
 
 ## 1. Valle de la Luna: the strongest all-round backup {#valle-de-la-luna}
 
-If you only have time for one classic trip that does not involve a long drive into the high Andes, choose Valle de la Luna. Jagged salt-crusted ridges, red earth, wind-shaped rock and dunes change colour as the light moves across them.
+If you only have time for one classic trip that does not involve a long drive into the high Andes, choose Valle de la Luna. Jagged salt-crusted ridges, red earth, wind-shaped rock and dunes change color as the light moves across them.
 
 <figure class="editorial-figure"><img src="/images/atacama-valley-1200w.webp" srcset="/images/atacama-valley-800w.webp 800w, /images/atacama-valley-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Sheer red rock cliffs above a sandy track and dunes in Valle de la Luna under a pale sky"><figcaption>Red cliffs and sand in Valle de la Luna, a short drive from San Pedro.</figcaption></figure>
 
 The valley is close to San Pedro and usually visited in the afternoon, which leaves the morning free for another activity or a slow start. If you have just arrived, you also avoid going straight up to the altitude of El Tatio or the high lagoons.
 
-It is not rain-proof, though. [CONAF, Chile's protected-areas authority](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/), notes that the Duna Mayor trail sometimes closes because of summer rain, as well as winter sandstorms. Other site restrictions apply too: the Mirador de Ckari, the clifftop where sunset tours used to end, has been closed since 27 May 2026, so ask where the tour watches sunset. The [reserve's ticket page](https://reservanacionallosflamencos.cl/acceso-boletos-entradas/) lists the sectors, ticket prices and entry times.
+It is not rain-proof, though. [CONAF, Chile's protected-areas authority](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/), notes that the Duna Mayor trail sometimes closes because of summer rain, as well as winter sandstorms. Other site restrictions apply too: the Mirador de Ckari, the clifftop where sunset tours used to end, has been closed since 27 May 2026, so ask where the tour watches sunset. The [reserve page of CONAF, Chile's parks service](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/) lists the sectors, ticket prices and entry times.
 
-- **Best for:** first-time visitors, photographers, couples, anyone short on time and travellers still adjusting to San Pedro's altitude.
+- **Best for:** first-time visitors, photographers, couples, anyone short on time and travelers still adjusting to San Pedro's altitude.
 - **Questions to ask before booking:** Is the reserve open today? Is the entrance ticket included? Which viewpoints or trails are on the itinerary? Does the tour stay for sunset, or is it a daytime visit?
 - **Trade-off:** the late-afternoon light is beautiful, but this is a popular trip, and a group tour won't feel secluded.
 - **Tour to check:** the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour{{< /gyg-link >}}, rated 4.6/5 from 440+ reviews. Our [Valle de la Luna tours guide](/moon-valley-tours/) compares the other options.
 
 ## 2. Laguna Cejar and the salt-flat lagoons: a lower-altitude alternative
 
-The salt-flat lagoons give you turquoise water against pale mineral crust and dry mountains. When a highland day trip is cancelled, ask about a lagoon outing at lower altitude.
+The salt-flat lagoons give you turquoise water against pale mineral crust and dry mountains. When a highland day trip is canceled, ask about a lagoon outing at lower altitude.
 
 <figure class="editorial-figure"><img src="/images/atacama-salt-pool-1200w.webp" srcset="/images/atacama-salt-pool-800w.webp 800w, /images/atacama-salt-pool-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="A visitor standing beside a deep blue pool set into the salt crust of the Salar de Atacama, with distant volcanoes"><figcaption>A deep blue pool in the salt crust of the Salar de Atacama.</figcaption></figure>
 
 Laguna Cejar is the established name to look for. Check the exact sites on the itinerary, because tours often combine different lagoons and viewpoints. Access times, admission and the places where swimming is allowed can change, and some lagoons are protected areas where nobody may swim.
 
-Take particular care with the Lagunas Escondidas de Baltinache. Bathing there has been suspended since 29 September 2026, an observation-only period is reported through January 2027 and no reopening date has been confirmed (as of December 2026). A photo of someone floating in a pool is not proof that swimming is allowed today. Our [Baltinache guide](/baltinache-tours/) follows the closure, and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour{{< /gyg-link >}} (4.6/5 from 160+ reviews) is a viewing trip while the suspension lasts. Confirm the current rules with the site manager or the operator.
+Take particular care with the Lagunas Escondidas de Baltinache. Bathing there has been suspended since 29 September 2026, with no confirmed reopening date (checked December 2026). A photo of someone floating in a pool is not proof that swimming is allowed today. Our [Baltinache guide](/baltinache-tours/) follows the closure, and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour{{< /gyg-link >}} (4.6/5 from 160+ reviews) is a viewing trip while the suspension lasts. Confirm the current rules with the site manager or the operator.
 
-- **Best for:** travellers who want beautiful scenery with less time at extreme altitude, and anyone looking for a half-day trip.
+- **Best for:** travelers who want beautiful scenery with less time at extreme altitude, and anyone looking for a half-day trip.
 - **Questions to ask:** Exactly which lagoons does the tour visit? Is swimming allowed at that site on your date? Are reserve admission, showers and transport included? Is the ticket refundable if access closes?
 - **Trade-off:** salt-flat roads and local access can still be affected by unusual rain or flooding. Don't assume a lagoon is safe just because it is not in the high Andes.
 - **Tour to check:** the <a href="https://www.getyourguide.com/san-pedro-de-atacama-l1862/cejar-lagoon-tour-san-pedro-de-atacama-t600585/" data-gyg-href="https://www.getyourguide.com/san-pedro-de-atacama-l1862/cejar-lagoon-tour-san-pedro-de-atacama-t600585/" target="_blank" rel="sponsored nofollow noopener noreferrer">Cejar Lagoon Tour</a>, rated 4.5/5 from 70+ reviews. The [Laguna Cejar tours guide](/laguna-cejar-tours/) covers the floating rules and the other lagoon trips.
@@ -100,7 +100,7 @@ Take particular care with the Lagunas Escondidas de Baltinache. Bathing there ha
 
 When the mountain roads are closed, remember that San Pedro is more than the place your minibus leaves from.
 
-The Pukará de Quitor, a hillside fortress about 3 km from the town centre, introduces the area's long human history, and its setting above the river valley makes the ruins memorable. [Chile's tourism board](https://chile.travel/en/itineraries/be-amazed-by-every-single-one-of-san-pedro-de-atacamas-places/) lists it among the sights close enough to explore without a long mountain excursion. You visit it independently; we know of no bookable tour for it.
+The Pukará de Quitor, a hillside fortress about 3 km from the town center, introduces the area's long human history, and its setting above the river valley makes the ruins memorable. [Chile's tourism board](https://chile.travel/en/itineraries/be-amazed-by-every-single-one-of-san-pedro-de-atacamas-places/) lists it among the sights close enough to explore without a long mountain excursion. You visit it independently; we know of no bookable tour for it.
 
 Combine it with the town's adobe streets, church, cafés and craft stalls, if the weather and opening hours allow. Cultural sites are not a fallback that is always open: they have their own rules and community management, and weather can close them too.
 
@@ -110,11 +110,11 @@ Combine it with the town's adobe streets, church, cafés and craft stalls, if th
 
 ## 4. Rainbow Valley and Yerbas Buenas: appealing, but check the road
 
-The Valle del Arcoíris (Rainbow Valley) is a landscape of mineral-tinted hills, often combined with the Yerbas Buenas petroglyphs. Choose it over a second salt-flat outing if you want colour, geology and a cultural stop.
+The Valle del Arcoíris (Rainbow Valley) is a landscape of mineral-tinted hills, often combined with the Yerbas Buenas petroglyphs. Choose it over a second salt-flat outing if you want color, geology and a cultural stop.
 
 The route leaves the town's immediate surroundings, though, and bad weather can affect the road. Treat it as an alternative that may or may not be open.
 
-- **Best for:** travellers interested in geology, photography and archaeology, and anyone who has already seen Valle de la Luna.
+- **Best for:** travelers interested in geology, photography and archaeology, and anyone who has already seen Valle de la Luna.
 - **Questions to ask:** Is the full route open? Are Yerbas Buenas and the petroglyphs included? What happens if the guide can only complete part of the itinerary?
 - **Trade-off:** tour times and stops vary, and you may meet remote-road conditions even on a half-day trip.
 - **Tour to check:** the {{< gyg-link tour="435858" >}}Rainbow Valley Tour and Petroglyphs{{< /gyg-link >}}, rated 4.9/5 from 90+ reviews.
@@ -125,10 +125,10 @@ After several dusty excursions, a soak in warm water in a canyon is very temptin
 
 Take the same care over the canyon and its access road as you would at any outdoor site in summer. Don't choose a hot-springs visit because it is raining, or assume that water attractions stay safe in a flood. Check the road, the pool opening and any safety restrictions first.
 
-- **Best for:** couples, slower itineraries and travellers who want to balance active trips with rest.
+- **Best for:** couples, slower itineraries and travelers who want to balance active trips with rest.
 - **Questions to ask:** Are timed entry tickets available? Is admission included in the tour price? Is the transfer direct? What is the refund policy if the site closes?
 - **Trade-off:** it can be an expensive half-day once admission and transport are added, and entry slots may be limited.
-- **Tour to check:** the {{< gyg-link tour="832294" >}}Puritama Hot Springs thermal bath trip from San Pedro{{< /gyg-link >}} (5.0/5, only one review so far, so read its terms closely). Our [Puritama Hot Springs guide](/puritama-hot-springs-tours/) explains tickets and transfers.
+- **Tour to check:** the {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}}, which leaves out the pool entry. Our [Puritama Hot Springs guide](/puritama-hot-springs-tours/) explains tickets and transfers.
 
 ## 6. Stargazing: book it early in your stay and keep it movable
 
@@ -147,15 +147,15 @@ Book stargazing for one of your earlier suitable nights, so you can move it to a
 
 ## 7. El Tatio Geysers: worth the effort, not worth a risky road {#el-tatio}
 
-At El Tatio, steam columns rise through a cold highland basin as the first light reaches the mountains. You set off very early, and the route climbs to about 4,300 metres.
+At El Tatio, steam columns rise through a cold highland basin as the first light reaches the mountains. You set off very early, and the route climbs to about 4,300 meters.
 
 Keep this trip conditional on the weather and the road. Rain, ice, snow or a damaged stretch of road can change the plan. If your operator cancels because the route is unsafe or officially closed, it is not letting you down.
 
 - **Best for:** visitors with several days in San Pedro, reasonable altitude tolerance and a strong interest in geothermal landscapes.
-- **How to plan it:** don't put it on your arrival morning or the day of your flight home. Allow time to acclimatise, and choose a date with a later free morning as backup. If you have significant altitude symptoms, don't go higher just because the weather has cleared.
+- **How to plan it:** don't put it on your arrival morning or the day of your flight home. Allow time to acclimatize, and choose a date with a later free morning as backup. If you have significant altitude symptoms, don't go higher just because the weather has cleared.
 - **Questions to ask:** When is the final road and access confirmation? What happens if the authorities close the route? Does the tour reschedule or refund? Are breakfast and entry included? How long is the walk at altitude?
 - **Trade-off:** it is a long, cold, high-altitude outing even in summer. However much you want that photo after the early alarm, don't ignore an unsafe road or altitude symptoms.
-- **Tour to check:** {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise{{< /gyg-link >}}, rated 4.7/5 from 1,150+ reviews. The [El Tatio tours guide](/el-tatio-geysers-tours/) compares start times and inclusions.
+- **Tour to check:** {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise{{< /gyg-link >}}, rated 4.7/5 from 1,200+ reviews. The [El Tatio tours guide](/el-tatio-geysers-tours/) compares start times and inclusions.
 
 ## 8. Piedras Rojas and the Altiplanic Lagoons: the trip to protect with spare time
 
@@ -166,9 +166,9 @@ At Valle de la Luna you see the desert's textures up close. At Piedras Rojas and
 These lagoons are weather-sensitive because the route crosses remote, exposed ground. A forecast that looks harmless in town does not tell you whether a pass, an approach road or a reserve sector is open. Entry to Miscanti and Miñiques is sold by the Socaire community, with check-in in Socaire, so ask whether your tour includes it.
 
 - **Best for:** landscape lovers, photographers and visitors who can give most of a day to one trip.
-- **How to plan it:** make it an early or mid-stay priority, after you have acclimatised, and keep at least one day free to reschedule. If the operator substitutes another attraction, decide whether the replacement is worth the original price; not every alternative is equivalent.
+- **How to plan it:** make it an early or mid-stay priority, after you have acclimatized, and keep at least one day free to reschedule. If the operator substitutes another attraction, decide whether the replacement is worth the original price; not every alternative is equivalent.
 - **Questions to ask:** Are Piedras Rojas and both lagoons open at the moment? What are the planned stops? Are reserve tickets included? What happens if only part of the route opens?
-- **Trade-off:** the day is long and often above 4,000 metres. On a two-night stay in storm season, don't make it your only must-do trip.
+- **Trade-off:** the day is long and often above 4,000 meters. On a two-night stay in storm season, don't make it your only must-do trip.
 - **Tours to check:** our featured {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar day trip{{< /gyg-link >}} (4.8/5 from 900+ reviews) or the {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon{{< /gyg-link >}} (4.8/5 from 350+ reviews), which adds the flamingos at Laguna Chaxa.
 
 ## Tours to avoid booking on a fixed date in storm season
@@ -189,7 +189,7 @@ Be especially careful with:
 
 **Day 1:** settle in, walk around San Pedro and take the Valle de la Luna trip if the reserve is open. Book stargazing for a suitable night, knowing it may need to move.
 
-**Day 2:** choose one major trip based on confirmed access: El Tatio or Piedras Rojas and the Altiplanic Lagoons if you have acclimatised, or a lower-altitude lagoon or heritage day if the highlands are not safe.
+**Day 2:** choose one major trip based on confirmed access: El Tatio or Piedras Rojas and the Altiplanic Lagoons if you have acclimatized, or a lower-altitude lagoon or heritage day if the highlands are not safe.
 
 Two days give you a taste of the desert, but not enough time to count on a particular high-altitude tour during an unsettled spell.
 
@@ -197,7 +197,7 @@ Two days give you a taste of the desert, but not enough time to count on a parti
 
 **Day 1:** arrival, the Pukará de Quitor or another gentle local outing, and Valle de la Luna in the afternoon if practical.
 
-**Day 2:** first try at your priority highland trip, if the forecast, the roads and your acclimatisation allow. If not, choose a lower-altitude alternative that is open.
+**Day 2:** first try at your priority highland trip, if the forecast, the roads and your acclimatization allow. If not, choose a lower-altitude alternative that is open.
 
 **Day 3:** keep it as a flexible replacement day, for Laguna Cejar, Rainbow Valley or a second try at the highlands, depending on which route is confirmed open. Put stargazing on any promising evening.
 
@@ -211,14 +211,14 @@ Four days is the length we would choose for a summer trip.
 |---|---|---|
 | 1 | Town, Pukará de Quitor and Valle de la Luna | Short local activities and a relaxed arrival day |
 | 2 | Laguna Cejar or Rainbow Valley, then stargazing if clear | Swap between the open lower-altitude trips; move stargazing |
-| 3 | Piedras Rojas and the Altiplanic Lagoons, if open and you have acclimatised | Move it to day 4; take an open lower-altitude trip today |
-| 4 | El Tatio, if open and you have acclimatised | Take whichever highland route reopens, or Puritama or a heritage visit if conditions allow |
+| 3 | Piedras Rojas and the Altiplanic Lagoons, if open and you have acclimatized | Move it to day 4; take an open lower-altitude trip today |
+| 4 | El Tatio, if open and you have acclimatized | Take whichever highland route reopens, or Puritama or a heritage visit if conditions allow |
 
-This is a flexible template, not advice to do both high-altitude tours whatever you feel like on the day. Only go high with proper acclimatisation and your own health in mind. If a highland route is closed, respect the closure; a free day is no reason to try it on your own.
+This is a flexible template, not advice to do both high-altitude tours whatever you feel like on the day. Only go high with proper acclimatization and your own health in mind. If a highland route is closed, respect the closure; a free day is no reason to try it on your own.
 
 ### If you have five or more days
 
-You can add deliberate buffer days without losing variety. Plan this way if your trip is built around both El Tatio and Piedras Rojas, or if you are travelling on to Bolivia. Alternate demanding trips with rest days instead of stacking the highest ones back to back. Our guide to the [best order for Atacama tours](/atacama-tour-order/) sets out a sequence.
+You can add deliberate buffer days without losing variety. Plan this way if your trip is built around both El Tatio and Piedras Rojas, or if you are traveling on to Bolivia. Alternate demanding trips with rest days instead of stacking the highest ones back to back. Our guide to the [best order for Atacama tours](/atacama-tour-order/) sets out a sequence.
 
 ## How to book tours in the rainy season without losing flexibility {#booking-terms}
 
@@ -237,19 +237,19 @@ A message you can send an operator:
 
 Keep the reply with your booking terms. It is worth more than a vague promise that the tour "usually operates".
 
-## What to do if your tour is cancelled tomorrow {#tour-cancelled}
+## What to do if your tour is canceled tomorrow {#tour-cancelled}
 
-First, check the reason. Is it weather on the road, a protected-area closure, a transport problem or the operator's own decision? Ask whether the tour is cancelled outright or only postponed.
+First, check the reason. Is it weather on the road, a protected-area closure, a transport problem or the operator's own decision? Ask whether the tour is canceled outright or only postponed.
 
 Second, confirm the money and the tickets. Ask for written details of the refund, credit or new date, including any reserve tickets you bought separately. The same policy may not cover admission and transport.
 
-Third, ask what is open. Ask the operator to check current conditions before it suggests an alternative; a standard list of attractions won't help on a storm day. A valley tour can still be cancelled in heavy rain.
+Third, ask what is open. Ask the operator to check current conditions before it suggests an alternative; a standard list of attractions won't help on a storm day. A valley tour can still be canceled in heavy rain.
 
 Fourth, protect the rest of your plans. If the highland route is likely to reopen, swap your days. If not, choose an independent activity in town, a cultural visit or an open lower-altitude tour instead of spending the day chasing a reopening rumour.
 
 Fifth, don't try to get around the closure in a rental car. An official closure or an unsafe road applies whether or not you have your own vehicle.
 
-Our [January guide](/san-pedro-de-atacama-january/#rain-closures) covers what happens when rain closes a tour in more detail. For refunds by seller, see [cancelled tours and entry-ticket rules](/atacama-tour-cancellations-weather/).
+Our [January guide](/san-pedro-de-atacama-january/#rain-closures) covers what happens when rain closes a tour in more detail. For refunds by seller, see [canceled tours and entry-ticket rules](/atacama-tour-cancellations-weather/).
 
 ## Where to check official access and weather information {#where-to-check}
 
@@ -258,7 +258,7 @@ Use more than a general forecast app. Each source answers a different question:
 | Source | What to check | Why it matters |
 |---|---|---|
 | CONAF's Reserva Nacional Los Flamencos page | Reserve rules, sector access and temporary restrictions | The official protected-area manager; some sectors are co-managed with Indigenous communities |
-| [Los Flamencos access and tickets](https://reservanacionallosflamencos.cl/acceso-boletos-entradas/) | Sectors, ticket prices, entry times and who sells each ticket | Shows which manager to ask about a particular lagoon or site |
+| [CONAF page for Los Flamencos](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/) | Sectors, ticket prices, entry times and who sells each ticket | Shows which manager to ask about a particular lagoon or site |
 | [SENAPRED alerts](https://web.senapred.cl/alertas/) | Weather-related risk warnings and emergency alerts | Alerts may cover the wider El Loa area, not one tour |
 | [Dirección Meteorológica de Chile](https://www.meteochile.gob.cl/) | Weather warnings and forecasts | Look for highland storms and strong wind as well as rain |
 | Your tour operator | Departure decision, road access and substitutions | Only your operator can confirm whether your departure is going ahead |
@@ -267,7 +267,7 @@ Check 48 hours ahead, again the evening before, and confirm with the operator be
 
 ## What to pack for rainy-season tours
 
-San Pedro's summer afternoons can be hot, but this is high desert, and some tours climb thousands of metres above the town. What you wear for a warm afternoon walk won't do for a pre-dawn geyser trip.
+San Pedro's summer afternoons can be hot, but this is high desert, and some tours climb thousands of meters above the town. What you wear for a warm afternoon walk won't do for a pre-dawn geyser trip.
 
 - Light daytime clothing and strong sun protection for town and the lower trips.
 - Warm layers, a windproof jacket, a hat and gloves for El Tatio and other highland starts, even in January or February.
@@ -277,7 +277,7 @@ San Pedro's summer afternoons can be hot, but this is high desert, and some tour
 - Offline maps and a charged phone, though neither replaces a guide or opens a closed road.
 - Some cash for community-managed entries or facilities that don't take every payment method; check before you leave.
 
-Packing does not replace altitude planning. San Pedro sits at about 2,400 metres, and several headline tours go above 4,000 metres. Follow sensible acclimatisation advice and get medical guidance if you have a relevant condition; our [altitude guide](/altitude/) explains the steps. Our [packing list](/what-to-pack/) covers the rest of the trip.
+Packing does not replace altitude planning. San Pedro sits at about 2,400 meters, and several headline tours go above 4,000 meters. Follow sensible acclimatization advice and get medical guidance if you have a relevant condition; our [altitude guide](/altitude/) explains the steps. Our [packing list](/what-to-pack/) covers the rest of the trip.
 
 ## Is it worth visiting San Pedro in January or February?
 

@@ -24,7 +24,7 @@ For most visitors, the practical arrival is a flight to Calama’s El Loa Airpor
 
 San Pedro de Atacama has no airport for scheduled flights; the airstrip near town takes private aircraft only. You fly to Calama and go on by road, and our [guide to getting to San Pedro](/getting-there/) covers flights, buses and overland routes.
 
-Book a transfer from **Calama Airport (CJC) to San Pedro de Atacama**, then provide your flight number, arrival date and accommodation details. The featured {{< gyg-link tour="190838" >}}Calama Airport transfer (4.6/5 from 850+ reviews){{< /gyg-link >}} offers shared and private options in air-conditioned vehicles. Select the one that suits your group; the lowest displayed price is not for an exclusive vehicle.
+Book a transfer from **Calama Airport (CJC) to San Pedro de Atacama**, then provide your flight number, arrival date and accommodation details. The featured {{< gyg-link tour="190838" >}}Calama Airport transfer (4.6/5 from 950+ reviews){{< /gyg-link >}} offers shared and private options in air-conditioned vehicles. Select the one that suits your group; the lowest displayed price is not for an exclusive vehicle.
 
 The road journey is advertised at about one and a half hours on the paved highway. That is not your total airport-to-room time: baggage collection, meeting the driver, waiting for other shared passengers and hotel stops can add time. Leave a generous margin before an afternoon excursion.
 
@@ -36,11 +36,11 @@ With the transfer sorted, compare the trips that fill the first days: **Valle de
 
 | Option | Door-to-door from landing | What to check | Suits |
 |---|---|---|---|
-| Shared transfer | Often two to three hours, including bags and waiting for other passengers | Flight waiting policy, other stops and address coverage | Solo travellers, couples and most first-timers |
+| Shared transfer | Often two to three hours, including bags and waiting for other passengers | Flight waiting policy, other stops and address coverage | Solo travelers, couples and most first-timers |
 | Private transfer | Shorter, because it leaves when you are ready | Actual group price, capacity and flight-delay terms | Families, groups of four or more, late arrivals and heavy luggage |
 | Taxi from the airport | About the length of the drive, if a car is waiting | Agree the fare before you set off; cars are not always available | A backup if a booked transfer falls through |
-| Taxi plus bus | The longest, with two legs and a fixed timetable | The bus timetable from Calama town and your luggage | Budget travellers landing in daytime |
-| Rental car | The drive plus the rental pickup | Insurance, route permissions, parking and unfamiliar-road driving | Independent travellers planning self-drive days |
+| Taxi plus bus | The longest, with two legs and a fixed timetable | The bus timetable from Calama town and your luggage | Budget travelers landing in daytime |
+| Rental car | The drive plus the rental pickup | Insurance, route permissions, parking and unfamiliar-road driving | Independent travelers planning self-drive days |
 
 A private transfer is still subject to flight and road delays. A rental car also brings responsibilities that a transfer avoids, particularly if you are tired after a long journey. You can do the main sightseeing circuits [without a car](/san-pedro-de-atacama-without-car/) by using booked excursions.
 
@@ -62,7 +62,7 @@ A private transfer is still subject to flight and road delays. A rental car also
 
 ## Meeting the driver
 
-The selected listing describes a driver waiting by the arrivals exit with a name card. Keep the booking confirmation and supplier contact available offline. If you cannot find the representative, use the number in that confirmation; leaving with an unrelated driver means the original reservation will not cover you.
+Look for a driver with a name card by the arrivals exit. Keep the booking confirmation and supplier contact available offline. If you cannot find the representative, use the number in that confirmation; leaving with an unrelated driver means the original reservation will not cover you.
 
 The driver language is listed as Spanish, and the supplier notes that some drivers speak little or no English. Have your hotel name and address written clearly. Confirm any late-night arrival, flight change or delay handling directly with the supplier.
 
@@ -71,7 +71,7 @@ The driver language is listed as Spanish, and the supplier notes that some drive
 Late flights have fewer shared departures, and a shared vehicle may wait for the last passengers before it leaves. You have three options:
 
 1. **Book a private transfer** and give the supplier your flight number, so a delay does not leave you without a ride.
-2. **Stay a night near Calama airport** and take a morning transfer. This also suits travellers who arrive tired after a long-haul connection.
+2. **Stay a night near Calama airport** and take a morning transfer. This also suits travelers who arrive tired after a long-haul connection.
 3. **Do not count on a taxi.** Few wait for the last flights, and San Pedro has no ride-hailing apps.
 
 Whichever you choose, take cash at the airport ATM before you leave, because the ATMs in San Pedro can be empty by the time you arrive.

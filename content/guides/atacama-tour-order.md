@@ -20,9 +20,9 @@ Keep your first day easy, see Valle de la Luna or the salt flat before the high 
 
 <!--more-->
 
-The temptation is obvious. You reach San Pedro, see photos of steam rising from El Tatio at dawn and the red rocks of Piedras Rojas beside pale-blue water, and want to book both at once. But you sleep in San Pedro at about 2,400 metres (7,900 feet), and those trips climb to roughly 4,000–4,300 metres (13,100–14,100 feet). Your body notices the difference even when the drive feels easy.
+The temptation is obvious. You reach San Pedro, see photos of steam rising from El Tatio at dawn and the red rocks of Piedras Rojas beside pale-blue water, and want to book both at once. But you sleep in San Pedro at about 2,400 meters (7,900 feet), and those trips climb to roughly 4,000–4,300 meters (13,100–14,100 feet). Your body notices the difference even when the drive feels easy.
 
-This guide covers when to do each excursion. It is not medical advice, and no day number makes a given altitude safe: your previous altitude experience, how you arrived, your health and any symptoms count for more than the plan. Our [altitude guide](/altitude/) covers symptoms and acclimatisation in detail.
+This guide covers when to do each excursion. It is not medical advice, and no day number makes a given altitude safe: your previous altitude experience, how you arrived, your health and any symptoms count for more than the plan. Our [altitude guide](/altitude/) covers symptoms and acclimatization in detail.
 
 ## Which tours to do first, day by day
 
@@ -34,7 +34,7 @@ This guide covers when to do each excursion. It is not medical advice, and no da
 | Third full day or later | Piedras Rojas and the Altiplanic Lagoons, or El Tatio | The 4,000 m-plus trips, after at least two nights in town and only without symptoms |
 | Extra day | The second highland trip, or a weather backup | Room to recover, rebook or take a quieter day |
 
-These are planning suggestions, not a medical schedule. If you arrive already acclimatised you can plan differently, and if you have symptoms, don't go higher just because it is day three.
+These are planning suggestions, not a medical schedule. If you arrive already acclimatized you can plan differently, and if you have symptoms, don't go higher just because it is day three.
 
 ## Why the order matters
 
@@ -42,9 +42,9 @@ San Pedro de Atacama is already high enough to affect people arriving from sea l
 
 Acute mountain sickness (AMS) can bring headache, nausea, loss of appetite, dizziness, tiredness and poor sleep. Symptoms often start some hours after you arrive, so feeling fine when you first reach town says little about how you will feel that night.
 
-The [CDC's high-altitude guidance](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html) says much of the early acclimatisation happens over the first three to five days, and that two to three nights at about 2,450–2,750 metres before going higher is markedly protective. San Pedro sits at the bottom of that band, which is why every plan on this site puts **at least two nights in town before El Tatio or the highland lagoons**, and more when you can. Sleeping back in San Pedro after a high day trip limits your exposure, but the climb itself can still make you ill.
+The [CDC's high-altitude guidance](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html) says much of the early acclimatization happens over the first three to five days, and that two to three nights at about 2,450–2,750 meters before going higher is markedly protective. San Pedro sits at the bottom of that band, which is why every plan on this site puts **at least two nights in town before El Tatio or the highland lagoons**, and more when you can. Sleeping back in San Pedro after a high day trip limits your exposure, but the climb itself can still make you ill.
 
-You may know the advice to raise your sleeping altitude by no more than 500 metres a day. It applies to where you sleep once you are above 3,000 metres, not to a tour's highest viewpoint. San Pedro visitors usually return to the same hotel at about 2,400 metres each night.
+You may know the advice to raise your sleeping altitude by no more than 500 meters a day. It applies to where you sleep once you are above 3,000 meters, not to a tour's highest viewpoint. San Pedro visitors usually return to the same hotel at about 2,400 meters each night.
 
 In practice, you don't need to climb a little higher every day. Give yourself time, avoid hard exercise at first, watch for symptoms and keep a way to change your plans.
 
@@ -62,18 +62,18 @@ Heights vary along each route, so treat these figures as approximate. An operato
 | Laguna Chaxa | About 2,300 m | Flamingos and salt flat at a modest height |
 | Puritama Hot Springs | About 3,400–3,500 m | Higher than town; walking and hot water still count |
 | Rainbow Valley and Yerbas Buenas | About 3,200–3,500 m, depending on the route | An intermediate trip, not a rest day |
-| Piedras Rojas and Salar de Aguas Calientes | About 4,000–4,200 m | A high full day; save it for later if you came from sea level |
+| Piedras Rojas and Salar de Aguas Calientes | About 3,940 m | A high full day; save it for later if you came from sea level |
 | Miscanti and Miñiques lagoons | About 4,100–4,200 m | High stops, usually combined with Piedras Rojas |
 | El Tatio geysers | About 4,300 m | A high, very cold predawn trip |
-| Cerro Toco and other summit treks | Over 5,000 m | Specialist climbs that need extra preparation and acclimatisation |
+| Cerro Toco and other summit treks | Over 5,000 m | Specialist climbs that need extra preparation and acclimatization |
 
 The site's [things to do guide](/things-to-do/) compares the attractions themselves. Tour listings may quote different heights depending on their route and stops.
 
-A common mistake is to treat Puritama as a low rest day because it is a hot spring. It is lower than El Tatio, but at about 3,500 metres it can feel quite different from town.
+A common mistake is to treat Puritama as a low rest day because it is a hot spring. It is lower than El Tatio, but at about 3,500 meters it can feel quite different from town.
 
 ## Best first-day tour: Valle de la Luna
 
-If you arrive early enough, feel well and want one memorable trip without driving into the high Andes, Valle de la Luna (Moon Valley) is the obvious choice. Rust-coloured ridges, salt formations and wide desert views make it a strong first look at the region. It is close to town and stays near San Pedro's height, far below El Tatio or Piedras Rojas. The {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.7/5 from 400+ reviews){{< /gyg-link >}} goes out in the afternoon and returns around sunset, and our [Moon Valley tours guide](/moon-valley-tours/) compares the other options.
+If you arrive early enough, feel well and want one memorable trip without driving into the high Andes, Valle de la Luna (Moon Valley) is the obvious choice. Rust-coloured ridges, salt formations and wide desert views make it a strong first look at the region. It is close to town and stays near San Pedro's height, far below El Tatio or Piedras Rojas. The {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}} goes out in the afternoon and returns around sunset, and our [Moon Valley tours guide](/moon-valley-tours/) compares the other options.
 
 Don't force a sunset trip if your flight and transfer leave you exhausted. A first evening spent buying water, eating dinner and sleeping is a sensible start to the trip.
 
@@ -92,17 +92,17 @@ If you want to see flamingos, salt flats and volcano outlines early in your stay
 
 <figure class="editorial-figure"><img src="/images/salar-de-atacama-lagoon-1200w.webp" srcset="/images/salar-de-atacama-lagoon-800w.webp 800w, /images/salar-de-atacama-lagoon-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="675" loading="lazy" decoding="async" alt="A blue lagoon fringed with reeds on the flat floor of the Salar de Atacama basin"><figcaption>A lagoon on the floor of the Salar de Atacama basin, near San Pedro's own height</figcaption></figure>
 
-This matters when you compare listings. A tour sold as "salt flats and lagoons" may stay in the low Salar de Atacama or climb much higher into the mountains. The {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 300+ reviews){{< /gyg-link >}}, for example, stops at Chaxa on a day that also reaches Piedras Rojas, so it belongs later in your stay. Read the stop-by-stop itinerary, not just the title.
+This matters when you compare listings. A tour sold as "salt flats and lagoons" may stay in the low Salar de Atacama or climb much higher into the mountains. The {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 370+ reviews){{< /gyg-link >}}, for example, stops at Chaxa on a day that also reaches Piedras Rojas, so it belongs later in your stay. Read the stop-by-stop itinerary, not just the title.
 
 A visit to Chaxa alone can suit an early day, depending on opening times, road access and the walking involved. Flamingo numbers vary, and they are wild birds, so sightings are never guaranteed. Follow the reserve rules and keep your distance.
 
 ## When should you book Piedras Rojas?
 
-**Book it after at least two nights in San Pedro, on a day you feel well.** The usual full-day route combines Piedras Rojas with the Altiplanic Lagoons, covers long distances and reaches about 4,000–4,200 metres. For anyone who loves open landscapes it is a superb day: red rocks, pale salt flats, blue-green water and the Andes along the horizon.
+**Book it after at least two nights in San Pedro, on a day you feel well.** The usual full-day route combines Piedras Rojas with the Altiplanic Lagoons, covers long distances and reaches about 4,000–4,200 meters. For anyone who loves open landscapes it is a superb day: red rocks, pale salt flats, blue-green water and the Andes along the horizon.
 
 <figure class="editorial-figure"><img src="/images/piedras-rojas-red-rocks-1200w.webp" srcset="/images/piedras-rojas-red-rocks-800w.webp 800w, /images/piedras-rojas-red-rocks-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="675" loading="lazy" decoding="async" alt="Red volcanic rock beside the white crust of a salt lake at Piedras Rojas, with mountains behind"><figcaption>Red rock beside the salt crust at Piedras Rojas, on the Salar de Aguas Calientes</figcaption></figure>
 
-The same features make the day demanding. You spend several hours in a vehicle, stop at remote highland sites, face wind and strong sun, and can meet cold even in Chile's summer. The {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 850+ reviews){{< /gyg-link >}} runs this route as a shared day.
+The same features make the day demanding. You spend several hours in a vehicle, stop at remote highland sites, face wind and strong sun, and can meet cold even in Chile's summer. The {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} runs this route as a shared day.
 
 Check before you pay:
 
@@ -112,11 +112,11 @@ Check before you pay:
 4. **Cancellation terms.** Summer storms and road closures can change access.
 5. **Departure and return times.** A full high day can leave you tired, so don't stack another demanding activity afterwards.
 
-If you have time for only one of the two, choose by the scenery: Piedras Rojas for colourful landscapes and highland lagoons, El Tatio for the more unusual geothermal sight. Neither is the "safe" option because its published height is a little lower. Our [El Tatio vs Piedras Rojas](/el-tatio-vs-piedras-rojas/) guide compares them in full.
+If you have time for only one of the two, choose by the scenery: Piedras Rojas for colorful landscapes and highland lagoons, El Tatio for the more unusual geothermal sight. Neither is the "safe" option because its published height is a little lower. Our [El Tatio vs Piedras Rojas](/el-tatio-vs-piedras-rojas/) guide compares them in full.
 
 ## When should you book El Tatio geysers?
 
-**If you arrive from sea level, leave El Tatio for later in your stay.** The [geyser field lies at about 4,300 metres](https://geositiosdechile.sernageomin.cl/wp-content/uploads/sites/4/2024/05/Libro%20Geositios%20de%20Chile%202024.pdf), and most standard tours leave San Pedro well before sunrise. The sight is strange and beautiful: columns of steam rising from mineral-stained ground while the plateau is still cold and dark. The {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (4.7/5 from 1,100+ reviews){{< /gyg-link >}} includes breakfast at the field.
+**If you arrive from sea level, leave El Tatio for later in your stay.** The [geyser field lies at about 4,300 meters](https://geositiosdechile.sernageomin.cl/wp-content/uploads/sites/4/2024/05/Libro%20Geositios%20de%20Chile%202024.pdf), and most standard tours leave San Pedro well before sunrise. The sight is strange and beautiful: columns of steam rising from mineral-stained ground while the plateau is still cold and dark. The {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (4.7/5 from 1,200+ reviews){{< /gyg-link >}} includes breakfast.
 
 The sunrise timing makes this harder than its short walks suggest. A pickup around 04:30–05:30, freezing dawn temperatures, a bumpy drive and thin air are a poor mix after a bad first night's sleep.
 
@@ -127,15 +127,15 @@ A few rules apply on every visit:
 - Eat and drink normally, and tell the guide straight away if you feel unwell.
 - Check the current ticket rules and whether the thermal pool is open before you book, because older tour descriptions can promise features that are closed.
 
-**El Tatio or Piedras Rojas first?** Once you have spent at least two nights in San Pedro and have no symptoms, either order works. The two heights are close, and both trips bring you back to sleep at 2,400 metres, so choose by weather, entry slots and your energy. If one of them would fall on your very first morning, move both later.
+**El Tatio or Piedras Rojas first?** Once you have spent at least two nights in San Pedro and have no symptoms, either order works. The two heights are close, and both trips bring you back to sleep at 2,400 meters, so choose by weather, entry slots and your energy. If one of them would fall on your very first morning, move both later.
 
 ## Sample tour order: two days in San Pedro
 
-Two days can be rewarding, but they are too short to fit both highland trips if you arrive without acclimatisation.
+Two days can be rewarding, but they are too short to fit both highland trips if you arrive without acclimatization.
 
 **Day 1:** arrive and settle into San Pedro. If time and energy allow, see Valle de la Luna or explore the village.
 
-**Day 2:** choose a low trip such as Laguna Chaxa, plus a suitable afternoon activity. Add stargazing, for example the {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 800+ reviews){{< /gyg-link >}}, if the Moon, the weather and your departure time line up.
+**Day 2:** choose a low trip such as Laguna Chaxa, plus a suitable afternoon activity. Add stargazing, for example the {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}}, if the Moon, the weather and your departure time line up.
 
 **If El Tatio or Piedras Rojas is a must:** get travel-health advice where appropriate, and accept that one night in San Pedro is short of the two-night minimum. Don't book a highland trip if you develop altitude symptoms.
 
@@ -160,7 +160,7 @@ This plan gives you the two-night minimum and no more, so it does not suit every
 
 ## Sample tour order: four days in San Pedro
 
-For travellers who want the main highlights without rushing to the highest sites, this is the plan we recommend.
+For travelers who want the main highlights without rushing to the highest sites, this is the plan we recommend.
 
 | Day | Plan | Why |
 |---|---|---|
@@ -175,35 +175,35 @@ From December to March the highland weather can change quickly. Check the condit
 
 ## Sample tour order: five days in San Pedro
 
-Five days suit travellers who want both Piedras Rojas and El Tatio, and time to enjoy the village as well as sleep there.
+Five days suit travelers who want both Piedras Rojas and El Tatio, and time to enjoy the village as well as sleep there.
 
 - **Day 1:** arrival, rest and an easy walk around the village.
 - **Day 2:** Valle de la Luna, plus a low salt-flat trip if time allows.
-- **Day 3:** an intermediate or easy day, such as the {{< gyg-link tour="435858" >}}Rainbow Valley Tour and Petroglyphs (4.8/5 from 80+ reviews){{< /gyg-link >}}, cultural sites or a free afternoon, depending on how you feel.
+- **Day 3:** an intermediate or easy day, such as the {{< gyg-link tour="435858" >}}Rainbow Valley Tour and Petroglyphs (4.9/5 from 92 reviews){{< /gyg-link >}}, cultural sites or a free afternoon, depending on how you feel.
 - **Day 4:** the first highland trip, Piedras Rojas or El Tatio, if you have no symptoms.
 - **Day 5:** the second highland trip only if you still feel well; otherwise a weather backup or a relaxed last day.
 
 <figure class="editorial-figure"><img src="/images/laguna-miscanti-volcano-1200w.webp" srcset="/images/laguna-miscanti-volcano-800w.webp 800w, /images/laguna-miscanti-volcano-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="675" loading="lazy" decoding="async" alt="A blue highland lagoon with yellow grass in front and a snow-streaked volcano behind under a clear sky"><figcaption>A highland lagoon below a volcano on the Altiplano, above 4,000 m</figcaption></figure>
 
-Some travellers prefer a lighter day between the two highest trips, which can mean a sixth day. Others have acclimatised elsewhere beforehand, which changes the plan. Don't squeeze your trip to fit a template.
+Some travelers prefer a lighter day between the two highest trips, which can mean a sixth day. Others have acclimatized elsewhere beforehand, which changes the plan. Don't squeeze your trip to fit a template.
 
 ## Does arriving from another high-altitude destination change the order?
 
-It can. If you have recently spent several nights at around 2,500–3,000 metres or higher, you may already be partly acclimatised. If you arrive from Santiago, Lima or another low city, you probably aren't.
+It can. If you have recently spent several nights at around 2,500–3,000 meters or higher, you may already be partly acclimatized. If you arrive from Santiago, Lima or another low city, you probably aren't.
 
-**Earlier exposure does not make you immune.** Acclimatisation fades once you return to low ground, and how you felt on a previous trip doesn't reliably predict this one. If altitude worries you, tell your doctor or guide where you have slept recently.
+**Earlier exposure does not make you immune.** Acclimatization fades once you return to low ground, and how you felt on a previous trip doesn't reliably predict this one. If altitude worries you, tell your doctor or guide where you have slept recently.
 
-A traveller coming down from the Bolivian highlands around Uyuni starts from a different point from someone flying into Calama from the coast. And if you plan to continue from San Pedro into Bolivia, two days in town won't prepare you for every high overnight stop on a Uyuni circuit; our [Uyuni guide](/uyuni-tours-from-san-pedro-de-atacama/) covers the crossing.
+A traveler coming down from the Bolivian highlands around Uyuni starts from a different point from someone flying into Calama from the coast. And if you plan to continue from San Pedro into Bolivia, two days in town won't prepare you for every high overnight stop on a Uyuni circuit; our [Uyuni guide](/uyuni-tours-from-san-pedro-de-atacama/) covers the crossing.
 
 ## What if you feel altitude sickness before your highland tour?
 
-**Don't go higher while you have symptoms that could be altitude illness.** A headache with nausea, dizziness or unusual tiredness after you reach altitude is a reason to stop and take stock, not to take a painkiller and board a van to 4,300 metres.
+**Don't go higher while you have symptoms that could be altitude illness.** A headache with nausea, dizziness or unusual tiredness after you reach altitude is a reason to stop and take stock, not to take a painkiller and board a van to 4,300 meters.
 
 Rest and watch mild symptoms; get a medical assessment if they persist or worsen. If severe symptoms develop, such as confusion, trouble walking straight or breathlessness at rest, going lower and getting urgent medical help come first.
 
 Tell your guide and your hotel what is happening. No tour schedule or non-refundable booking should outweigh a medical concern.
 
-Prevention is plain and useful: allow time to acclimatise, don't overexert yourself early, eat regularly, drink normally and avoid heavy drinking. Extra water does not prevent altitude sickness. Medicines such as acetazolamide suit some travellers, but discuss them with a clinician before you travel.
+Prevention is plain and useful: allow time to acclimatize, don't overexert yourself early, eat regularly, drink normally and avoid heavy drinking. Extra water does not prevent altitude sickness. Medicines such as acetazolamide suit some travelers, but discuss them with a clinician before you travel.
 
 For medical detail, read our [altitude guide](/altitude/) and [UK TravelHealthPro's altitude-illness advice](https://travelhealthpro.org.uk/diseases/altitude-illness). If you have a heart or lung condition, sleep apnoea, are pregnant or have other health concerns, get personal advice before planning high trips.
 
@@ -211,7 +211,7 @@ For medical detail, read our [altitude guide](/altitude/) and [UK TravelHealthPr
 
 December to March is summer in Chile, but the high Andes can get thunderstorms and rain in the *invierno altiplánico*, the [Altiplanic winter](/atacama-altiplanic-winter/). A blue sky over San Pedro doesn't mean the roads to El Tatio or Piedras Rojas are open. Our guide to the [best Atacama tours in the rainy season](/atacama-tours-rainy-season/) sorts them by how exposed they are.
 
-The timing gets awkward. A highland trip on day four makes sense for acclimatisation, but leaving it for your last morning gives you no room to reschedule if a road closes.
+The timing gets awkward. A highland trip on day four makes sense for acclimatization, but leaving it for your last morning gives you no room to reschedule if a road closes.
 
 A practical compromise:
 
@@ -228,7 +228,7 @@ A weather delay is no reason to swap in a higher trek. Your alternative should s
 Before you pay for El Tatio, Piedras Rojas or any trip with high stops, ask the operator:
 
 - What is the highest point reached, including road sections and viewpoints?
-- How long will we spend above 4,000 metres?
+- How long will we spend above 4,000 meters?
 - Which walks are compulsory, and how hard are they?
 - Is there a minimum age or a medical restriction for this tour?
 - What happens if I become unwell during the trip?
@@ -249,7 +249,7 @@ A private tour can go at a slower pace, but it cannot remove the risk of a fast 
 
 **Doing Piedras Rojas first only because it sits below El Tatio in a height table.** A peak figure alone doesn't tell you how you will cope with a long day at altitude.
 
-**Counting every day at altitude as acclimatisation, whatever your symptoms.** Symptoms that persist mean you should rethink the next climb.
+**Counting every day at altitude as acclimatization, whatever your symptoms.** Symptoms that persist mean you should rethink the next climb.
 
 **Leaving the highest trip for the last day in storm season with no backup.** You may get no chance to reschedule.
 

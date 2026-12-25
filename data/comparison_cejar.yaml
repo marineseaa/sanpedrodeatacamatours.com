@@ -1,0 +1,50 @@
+title: Laguna Cejar Tours and Driving Compared
+subtitle: Entry to all the stops costs about CLP 21,000 (about US$21) per adult, so add it to a tour that leaves it out.
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: Tour with Entry and Pickup
+  tourId: '472203'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: Shared Tour from the Center
+  tourId: '600585'
+  highlight: false
+  cta: Check Availability
+- label: Drive Yourself
+  highlight: false
+  notATour: true
+  url: '#without-a-tour'
+  cta: See Tickets and Hours
+rows:
+- label: Price per person
+  values:
+  - From US$73
+  - From US$38
+  - CLP 15,000 for Cejar and Piedra
+- label: Entry fees
+  values:
+  - Included
+  - CLP 21,000 extra
+  - Buy a timed ticket online
+- label: Start
+  values:
+  - Hotel pickup
+  - Tocopilla 418A, in the center
+  - Your hotel
+- label: Food and drink
+  values:
+  - Cocktail at sunset
+  - Snack
+  - Bring your own
+- label: Length
+  values:
+  - 4.5 hours
+  - 4 hours
+  - 1 hour on site, plus the drive
+- label: Ages
+  values:
+  - From 1 year; floating from 6
+  - 7 to 70 years
+  - Floating from 6 years

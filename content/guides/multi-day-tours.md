@@ -55,7 +55,7 @@ Our [Baltinache guide](/baltinache-tours/) gives the current notice. A package p
 
 ## Ask for the order before committing
 
-Save the highest excursions for later in your stay where feasible, and tell the supplier when you arrive from low altitude. The four-day listing already places Piedras Rojas and El Tatio on its later days; confirm whether that sequence is maintained. A booking schedule is not a medical assessment of acclimatisation.
+Save the highest excursions for later in your stay where feasible, and tell the supplier when you arrive from low altitude. The four-day listing already places Piedras Rojas and El Tatio on its later days; confirm whether that sequence is maintained. A booking schedule is not a medical assessment of acclimatization.
 
 Check age limits across **every component**. The three-day product has a generic under-7 restriction but separately says El Tatio prohibits under-9s. Use the stricter component limit until the operator resolves it. Read our [altitude guide](/altitude/) before taking a highland package.
 

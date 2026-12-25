@@ -1,0 +1,45 @@
+title: El Tatio Tours and Driving Compared
+subtitle: The main difference is what the price includes. Entry costs CLP 15,000 per person if your tour leaves it out.
+checked: Prices checked December 25, 2026; the private tour was checked in October 2026. They can change.
+highlight_column: 0
+columns:
+- label: Sunrise Tour with Breakfast
+  tourId: '345946'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: 4 Tours in 3 Days
+  tourId: '374134'
+  highlight: false
+  cta: Check Availability
+- label: Drive Yourself
+  highlight: false
+  notATour: true
+  url: '#without-a-tour'
+  cta: See the Road and Tickets
+rows:
+- label: Price per person
+  values:
+  - From US$78
+  - From US$370 for four tours
+  - CLP 15,000 entry, plus fuel and the car
+- label: Entry
+  values:
+  - Included
+  - El Tatio entry extra
+  - Buy it online for your date
+- label: Breakfast
+  values:
+  - Included
+  - Ask the company
+  - Bring your own, and eat it outside the park
+- label: Pickup
+  values:
+  - Hotels in central San Pedro
+  - Your accommodation in San Pedro
+  - None
+- label: Best for
+  values:
+  - A first visit
+  - Booking a short stay in one go
+  - Drivers used to gravel, ice and the dark

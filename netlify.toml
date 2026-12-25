@@ -1,9 +1,29 @@
 [build]
-  command = "hugo"
   publish = "public"
+  command = "hugo --gc --minify"
   # Deploys go out from the PC (netlify-cli-deploy). Netlify builds only commits whose
   # message contains [netlify-build]; every other push is cancelled before Hugo runs.
   ignore = 'git log -1 --pretty=%B | grep -qF "[netlify-build]" && exit 1 || exit 0'
 
 [build.environment]
+  # MUST equal the portfolio pin, HUGO_VERSION in
+  # ~/.claude/skills/netlify-cli-deploy/scripts/deploy.py (0.169.0 since 2026-11-14), and
+  # the version the exit gate builds with (START-HERE §7 item 27, _audit_hugo_pin.py). The templates
+  # use the post-0.158 API (hugo.Data, .Site.Language.Locale, config `locale`), which
+  # HARD-ERRORS on older Hugo: antiguaatvtour.com failed on Netlify 2026-11-15 with
+  # "can't evaluate field Locale in type *langs.Language" because this file still said
+  # 0.146.0. Never lower this; fix templates instead.
   HUGO_VERSION = "0.169.0"
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://widget.getyourguide.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://widget.getyourguide.com https://*.tile.openstreetmap.org; frame-src https://widget.getyourguide.com https://www.stay22.com;"

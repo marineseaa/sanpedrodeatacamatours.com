@@ -1,0 +1,18 @@
+# Homepage table. Sources: each data/dest/<place>/own_way.yaml.
+id: "without-a-car"
+overline: "Transport"
+title: "Day Trips from San Pedro de Atacama Without a Car"
+subtitle: "No public bus goes to the sights. Two valleys and one lagoon are close enough for a bike, and tours go everywhere else."
+columns: ["Place", "How to get there without a car", "Time one way", "Remember"]
+rows:
+  - ["[Mars Valley](/mars-valley-sandboarding/#without-a-tour)", "Walk, cycle or take a sandboarding tour", "About 40 minutes on foot", "Bikes may enter only from 08:30 to 10:00"]
+  - ["[Valle de la Luna](/moon-valley-tours/#without-a-tour)", "Cycle or take a tour", "8 miles (13 km) by bike", "Bikes must enter by 11:00, and nobody can walk in"]
+  - ["[Laguna Cejar](/laguna-cejar-tours/#without-a-tour)", "Cycle or take a tour", "1 hour to 1 hour 30 minutes by bike", "Buy a ticket with a fixed time first"]
+  - ["[Puritama](/puritama-hot-springs-tours/#without-a-tour)", "Transfer from town", "About 40 minutes", "Entry is a separate ticket"]
+  - ["[Baltinache](/baltinache-tours/#without-a-tour)", "Tour", "About 1 hour 15 minutes", "Swimming is suspended"]
+  - ["[Rainbow Valley](/rainbow-valley-tours/#without-a-tour)", "Tour", "About 1 hour 30 minutes", "Bring cash for two entries"]
+  - ["[El Tatio](/el-tatio-geysers-tours/#without-a-tour)", "Tour", "1 hour 30 minutes to 2 hours", "Pickup is before dawn"]
+  - ["[Cerro Toco](/cerro-toco-tours/#without-a-tour)", "Guided climb", "About 1 hour 30 minutes", "You need several days at altitude first"]
+  - ["[Piedras Rojas](/piedras-rojas-tours/#without-a-tour)", "Tour", "About 2 hours 30 minutes", "Entry is often extra"]
+notes:
+  - "See [San Pedro de Atacama without a car](/san-pedro-de-atacama-without-car/) for pickups, bike rental and airport transfers."

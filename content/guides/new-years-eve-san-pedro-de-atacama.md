@@ -34,26 +34,26 @@ New Year's Eve 2026 is Thursday 31 December, and New Year's Day 2027 is Friday 1
 
 | Question | Practical answer |
 |---|---|
-| Is San Pedro festive for New Year? | Yes. Hotels, restaurants and bars organise celebrations, and Chile's tourism board names San Pedro for New Year dinners and parties. Don't expect a public countdown or fireworks unless the town announces one. |
+| Is San Pedro festive for New Year? | Yes. Hotels, restaurants and bars organize celebrations, and Chile's tourism board names San Pedro for New Year dinners and parties. Don't expect a public countdown or fireworks unless the town announces one. |
 | Is 31 December a public holiday? | No, but shops can close earlier than usual ahead of the 1 January holiday. |
 | Is 1 January a holiday? | Yes, a compulsory one for most retail workers. Restaurants and entertainment venues are exempt, but none has to open. |
 | Can I book tours on 31 December or 1 January? | Sometimes. Each operator sets its own holiday schedule, so get the departure confirmed in writing. |
 | Are restaurants open for New Year's dinner? | Some serve set menus and some keep regular service. Reserve and check what the booking includes. |
 | Is New Year's Eve 2026 good for stargazing? | Yes, if it's clear. The waning Moon sets in the afternoon of 31 December, so the evening sky stays dark. |
-| Where should I stay? | Within walking distance of the centre if you plan to celebrate in town. A rural lodge works if it serves dinner on site or runs a return shuttle. |
+| Where should I stay? | Within walking distance of the center if you plan to celebrate in town. A rural lodge works if it serves dinner on site or runs a return shuttle. |
 | How many nights? | Three to five nights for a New Year visit with several tours; a longer stay gives more room for weather changes. |
 
 ## Other Atacama trips for a New Year stay
 
-Many holiday visitors also add the striped hills of Rainbow Valley on the {{< gyg-link tour="435858" >}}Rainbow Valley Tour and Petroglyphs (4.8/5 from 85+ reviews){{< /gyg-link >}}, a float at Laguna Cejar, the flamingos at Laguna Chaxa or the Puritama hot springs. Below are more San Pedro de Atacama tours and activities you can book for your dates.
+Many holiday visitors also add the striped hills of Rainbow Valley on the {{< gyg-link tour="435858" >}}Rainbow Valley Tour and Petroglyphs (4.9/5 from 92 reviews){{< /gyg-link >}}, a float at Laguna Cejar, the flamingos at Laguna Chaxa or the Puritama hot springs. Below are more San Pedro de Atacama tours and activities you can book for your dates.
 
 ## What New Year's Eve is like in San Pedro de Atacama
 
-San Pedro is a small adobe oasis town, not Santiago or Valparaíso. You come for the desert: salt flats, volcanoes, steaming geysers and some of the clearest night skies on Earth. On New Year's Eve, hotels and restaurants may add set menus, music or late events. <a href="https://chile.travel/en/blog/new-year-2027-in-chile-celebrate-in-our-urban-natural-and-coastal-destinations/" target="_blank" rel="noopener">Chile Travel's New Year 2027 guide</a> names San Pedro for festive dinners and parties, but it doesn't list a town-wide programme or any venue's schedule.
+San Pedro is a small adobe oasis town, not Santiago or Valparaíso. You come for the desert: salt flats, volcanoes, steaming geysers and some of the clearest night skies on Earth. On New Year's Eve, hotels and restaurants may add set menus, music or late events. <a href="https://chile.travel/en/blog/new-year-2027-in-chile-celebrate-in-our-urban-natural-and-coastal-destinations/" target="_blank" rel="noopener">Chile Travel's New Year 2027 guide</a> names San Pedro for festive dinners and parties, but it doesn't list a town-wide program or any venue's schedule.
 
 A restaurant celebration and a public fireworks display make for very different nights. If your ideal New Year needs a big concert, midnight fireworks and plenty of late taxis, choose a bigger city. If you'd like to start 2027 in a small desert town, with red mountains around you and a good dinner after a day outdoors, San Pedro suits you.
 
-There's also a quieter option: a hotel or lodge whose rate includes New Year's dinner. It's the simplest plan for families, for anyone staying outside the centre, and for visitors who want no late-night travel.
+There's also a quieter option: a hotel or lodge whose rate includes New Year's dinner. It's the simplest plan for families, for anyone staying outside the center, and for visitors who want no late-night travel.
 
 ### Three ways to spend the night
 
@@ -61,7 +61,7 @@ There's also a quieter option: a hotel or lodge whose rate includes New Year's d
 
 **2. A lodge celebration, for couples and families who want it simple.** Ask whether your room rate includes a gala dinner, drinks, music, children's options and transport. Hotels have sold New Year packages with dinners and excursions in past years, but an old package listing doesn't mean one exists for 2026–27.
 
-**3. A quiet night under the sky, for people who prefer the desert to a party.** Book an authorised astronomy tour on another evening, or check whether an operator has confirmed a departure on 31 December. Don't drive out to an isolated spot or enter a protected site at night; follow the local access rules.
+**3. A quiet night under the sky, for people who prefer the desert to a party.** Book an authorized astronomy tour on another evening, or check whether an operator has confirmed a departure on 31 December. Don't drive out to an isolated spot or enter a protected site at night; follow the local access rules.
 
 ## What's open on 31 December and 1 January
 
@@ -71,7 +71,7 @@ There's also a quieter option: a hotel or lodge whose rate includes New Year's d
 |---|---|---|---|
 | Restaurants and bars | Some offer set dinners or longer hours | Exempt from the retail holiday rule; each decides its own hours | Book and reconfirm directly |
 | Supermarkets and shops | May close earlier than usual | Expect many closures | Buy snacks, water and essentials by 30 December |
-| Tour operators | Departures depend on each operator | Reduced or holiday programmes possible | Get departure, pickup and cancellation terms in writing |
+| Tour operators | Departures depend on each operator | Reduced or holiday programs possible | Get departure, pickup and cancellation terms in writing |
 | Valle de la Luna and other managed sites | Entry depends on current reservation and site rules | Don't assume normal hours | Check the official ticket platform and your operator |
 | El Tatio and highland trips | Run only if scheduled and roads and weather allow | The same, plus holiday staffing | Book a confirmed departure and check you're fit for the altitude |
 | Calama airport transfers | Possible, including pre-booked private transfers | Possible, but confirm the service | Reserve with your flight number and hotel drop-off |
@@ -83,7 +83,7 @@ An open calendar on a booking website isn't enough on its own. **Confirm that th
 
 Book a dinner you'd enjoy even without a party attached. The grandest New Year menu matters less than the practical details: a confirmed table, a location you can walk home from, what happens at midnight and whether the price includes drinks and service.
 
-Start with our [San Pedro restaurant guide](/best-restaurants-san-pedro-de-atacama/). Restaurants in the centre are the easiest if you plan to walk afterwards; hotels and lodges outside town are better for dinner and a bed in one place.
+Start with our [San Pedro restaurant guide](/best-restaurants-san-pedro-de-atacama/). Restaurants in the center are the easiest if you plan to walk afterwards; hotels and lodges outside town are better for dinner and a bed in one place.
 
 Before you pay a deposit, ask:
 
@@ -94,7 +94,7 @@ Before you pay a deposit, ask:
 5. Is there live music, a DJ, a toast or a countdown, and which of these are included?
 6. Can you send written confirmation by WhatsApp or email?
 
-**A dinner reservation isn't the same as a midnight celebration.** Some restaurants sell early sittings or stop serving before the countdown. Don't expect municipal fireworks in the centre either: no official town programme for 31 December 2026 had been announced by early December.
+**A dinner reservation isn't the same as a midnight celebration.** Some restaurants sell early sittings or stop serving before the countdown. Don't expect municipal fireworks in the center either: no official town program for 31 December 2026 had been announced by early December.
 
 ### Is a hotel New Year package a good idea?
 
@@ -106,10 +106,10 @@ For a first visit, plan the order of your trips instead of packing as much as po
 
 | Trip | When it fits | Limitation | Our pick |
 |---|---|---|---|
-| [Valle de la Luna](/moon-valley-tours/) | Any late afternoon before New Year | A sunset tour can clash with an early dinner; check entry and tickets | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 430+ reviews){{< /gyg-link >}} |
-| [Stargazing](/stargazing-tours/) | A night when the operator confirms a departure | The 31 December schedule may differ; cloud stops the observing | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 870+ reviews){{< /gyg-link >}} |
-| [El Tatio geysers](/el-tatio-geysers-tours/) | 29 or 30 December, not the morning after the party | Pickup before dawn, freezing sunrise, about 4,300 m | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise with breakfast (4.7/5 from 1,150+ reviews){{< /gyg-link >}} |
-| [Piedras Rojas and Altiplanic Lagoons](/piedras-rojas-tours/) | A full day earlier in the stay | Long drive above 4,000 m; summer storms possible | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar full-day tour (4.7/5 from 880+ reviews){{< /gyg-link >}} |
+| [Valle de la Luna](/moon-valley-tours/) | Any late afternoon before New Year | A sunset tour can clash with an early dinner; check entry and tickets | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 450+ reviews){{< /gyg-link >}} |
+| [Stargazing](/stargazing-tours/) | A night when the operator confirms a departure | The 31 December schedule may differ; cloud stops the observing | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
+| [El Tatio geysers](/el-tatio-geysers-tours/) | 29 or 30 December, not the morning after the party | Pickup before dawn, freezing sunrise, about 4,300 m | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise with breakfast (4.7/5 from 1,200+ reviews){{< /gyg-link >}} |
+| [Piedras Rojas and Altiplanic Lagoons](/piedras-rojas-tours/) | A full day earlier in the stay | Long drive above 4,000 m; summer storms possible | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar full-day tour (4.8/5 from 910+ reviews){{< /gyg-link >}} |
 | [Laguna Cejar](/laguna-cejar-tours/) or another low outing | An easy day, such as 31 December | Bathing rules, entry times and transport vary | Compare formats on our Laguna Cejar page |
 | [Puritama hot springs](/puritama-hot-springs-tours/) | A rest day on a confirmed date | Timed morning and afternoon sessions; holiday opening needs checking | Compare options on our Puritama page |
 
@@ -117,7 +117,7 @@ For a first visit, plan the order of your trips instead of packing as much as po
 
 <figure class="editorial-figure"><img src="/images/atacama-valley-1200w.webp" srcset="/images/atacama-valley-800w.webp 800w, /images/atacama-valley-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Sheer red sandstone cliffs above a dirt track and sand in Valle de la Luna under a clear sky"><figcaption>Valle de la Luna, a low-altitude afternoon trip for the days before New Year</figcaption></figure>
 
-The {{< gyg-link tour="466455" >}}shared Valle de la Luna sunset tour{{< /gyg-link >}} is the easiest trip to fit in on 29 or 30 December: low altitude, an afternoon start and the return transport arranged. If you'd rather spend the last day of the year somewhere bigger, the {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch, and the {{< gyg-link tour="632997" >}}Triple tour: Red Stones, Highland Lagoons and Chaxa (4.8/5 from 350+ reviews){{< /gyg-link >}} adds the flamingos on the salt flat. Book either for 30 December, not 31 December, so a late return can't cost you your dinner table.
+The {{< gyg-link tour="466455" >}}shared Valle de la Luna sunset tour{{< /gyg-link >}} is the easiest trip to fit in on 29 or 30 December: low altitude, an afternoon start and the return transport arranged. If you'd rather spend the last day of the year somewhere bigger, the {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch, and the {{< gyg-link tour="632997" >}}Triple tour: Red Stones, Highland Lagoons and Chaxa (4.8/5 from 370+ reviews){{< /gyg-link >}} adds the flamingos on the salt flat. Book either for 30 December, not 31 December, so a late return can't cost you your dinner table.
 
 The highlands get occasional summer rain and storms. <a href="https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/" target="_blank" rel="noopener">Chile Travel's San Pedro season guide</a> warns that December to March can bring road closures on the Altiplano. **A clear morning in town doesn't mean the highland roads are open.**
 
@@ -139,7 +139,7 @@ Ask any astronomy operator:
 - What happens if cloud cancels the tour: a refund, a new date or a credit?
 - Will the group be back before midnight, during the countdown or after?
 
-The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and the {{< gyg-link tour="209091" >}}Atacama: Stargazing and Andean Astronomy with Wine (4.7/5 from 830+ reviews){{< /gyg-link >}} both run in summer; if 31 December isn't offered, book the night of 29 or 30 December, when the Moon doesn't rise until after midnight. Our [stargazing tour comparison](/stargazing-tours/) explains the different styles, including the best months for photographing the Milky Way's core.
+The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and the {{< gyg-link tour="209091" >}}Atacama: Stargazing and Andean Astronomy with Wine (4.7/5 from 840+ reviews){{< /gyg-link >}} both run in summer; if 31 December isn't offered, book the night of 29 or 30 December, when the Moon doesn't rise until after midnight. Our [stargazing tour comparison](/stargazing-tours/) explains the different styles, including the best months for photographing the Milky Way's core.
 
 ## A five-day New Year plan: 29 December to 2 January
 
@@ -157,7 +157,7 @@ This is a sample, not a confirmed holiday timetable. Move the days around the de
 
 Arrive by 30 December if you can, reserve your dinner and choose one big tour. A one-night trip that lands late on 31 December and leaves early on 1 January only works if the transfer, dinner and tours all run to time.
 
-### If you're travelling with children
+### If you're traveling with children
 
 Choose a dinner within walking distance or stay at a hotel running its own celebration, and ask about meal times and music volume. Don't book a pre-dawn El Tatio pickup for the morning after midnight, and check each tour's minimum age and altitude limits before you assume everyone can join.
 
@@ -167,7 +167,7 @@ Choose a dinner within walking distance or stay at a hotel running its own celeb
 
 **Stay outside town if you want space, quiet or a celebration on site.** The ayllus (farming hamlets around the oasis) and the more isolated properties can be lovely, but confirm whether an evening shuttle runs on 31 December. Distances that seem short by day are harder on dark, unlit roads after midnight.
 
-Our [where-to-stay guide](/where-to-stay/) compares the centre, the oasis outskirts and rural lodges. Without a car, don't book an isolated property unless it has a clear transfer plan.
+Our [where-to-stay guide](/where-to-stay/) compares the center, the oasis outskirts and rural lodges. Without a car, don't book an isolated property unless it has a clear transfer plan.
 
 ## Calama Airport to San Pedro over New Year
 
@@ -175,7 +175,7 @@ El Loa Airport (CJC) in Calama is the usual gateway, about 100 km from San Pedro
 
 <figure class="editorial-figure"><img src="/images/atacama-road-1200w.webp" srcset="/images/atacama-road-800w.webp 800w, /images/atacama-road-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="A dirt road crossing dry golden desert scrub towards distant hills under a deep blue evening sky"><figcaption>A desert road at dusk; transfers from Calama take about 75 to 90 minutes</figcaption></figure>
 
-New Year is no time to improvise a late arrival. **Before you fly, book a transfer that has your flight number and arrival time.** Ask whether the driver waits if the flight is late, whether drop-off is at your accommodation or a central stop, and whether a holiday supplement applies. The shared {{< gyg-link tour="190838" >}}Calama Airport transfer to and from San Pedro de Atacama (4.6/5 from 890+ reviews){{< /gyg-link >}} lets you pick the date first, and our [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) compares the options.
+New Year is no time to improvise a late arrival. **Before you fly, book a transfer that has your flight number and arrival time.** Ask whether the driver waits if the flight is late, whether drop-off is at your accommodation or a central stop, and whether a holiday supplement applies. The shared {{< gyg-link tour="190838" >}}Calama Airport transfer to and from San Pedro de Atacama (4.6/5 from 950+ reviews){{< /gyg-link >}} lets you pick the date first, and our [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) compares the options.
 
 Don't count on buses from Calama town late at night: airport transfers and town-to-town buses are separate services. If you leave on 1 January, confirm your return transfer before the holiday and allow extra time for the airport.
 
@@ -186,11 +186,11 @@ December is summer in northern Chile, but the temperature drops fast after sunse
 - Light, breathable clothes, a sun hat, sunglasses and high-SPF sunscreen for the day.
 - A warm layer and a windproof jacket for the evening and exposed viewpoints.
 - Comfortable closed shoes for dusty streets and uneven paths.
-- A water bottle, lip balm and moisturiser for the dry air.
-- A small torch or headlamp for streets outside the lit centre.
+- A water bottle, lip balm and moisturizer for the dry air.
+- A small torch or headlamp for streets outside the lit center.
 - Your medication, plus some cash for businesses that may not take your card.
 
-The town sits at about 2,400–2,450 metres, and several popular trips go above 4,000 metres. Give yourself time to adjust, take it easy on arrival, and get medical advice for serious altitude symptoms; our [altitude guide](/altitude/) explains how to pace the trip. Alcohol and a pre-dawn departure don't mix well at this height. The full list is in our [packing guide](/what-to-pack/).
+The town sits at about 2,400–2,450 meters, and several popular trips go above 4,000 meters. Give yourself time to adjust, take it easy on arrival, and get medical advice for serious altitude symptoms; our [altitude guide](/altitude/) explains how to pace the trip. Alcohol and a pre-dawn departure don't mix well at this height. The full list is in our [packing guide](/what-to-pack/).
 
 ## What New Year costs in San Pedro
 
@@ -204,7 +204,7 @@ To budget, price these separately:
 4. Day tours and any separate entry fees; our [tour prices guide](/san-pedro-de-atacama-tours-cost/) adds the fees to each tour.
 5. An astronomy tour, with transport and the cloud-cancellation policy.
 
-To save money, a normal dinner at a restaurant that confirms it's open and a guesthouse in the centre can suit you better than a gala package. Book the trip you most want first, and leave some free time instead of paying for a packed schedule.
+To save money, a normal dinner at a restaurant that confirms it's open and a guesthouse in the center can suit you better than a gala package. Book the trip you most want first, and leave some free time instead of paying for a packed schedule.
 
 ## What to check before you pay for a tour or a celebration
 

@@ -53,13 +53,13 @@ These are the routes listed for El Loa Airport in October 2026. Schedules change
 
 For arrival, choose airport to accommodation and provide the flight number and exact hotel address. For departure, choose accommodation to airport and provide the departing flight details. A one-way reservation does not include both journeys.
 
-Read our [detailed Calama transfer guide](/calama-airport-to-san-pedro-de-atacama/) for the meeting procedure, baggage allowance, the full comparison of shuttle, private car, taxi, bus and rental car, and a plan for late arrivals. The {{< gyg-link tour="190838" >}}Calama Airport transfer (4.6/5 from 850+ reviews){{< /gyg-link >}} offers shared and private options; its minimum is a per-person starting price, not the total for a private vehicle.
+Read our [detailed Calama transfer guide](/calama-airport-to-san-pedro-de-atacama/) for the meeting procedure, baggage allowance, the full comparison of shuttle, private car, taxi, bus and rental car, and a plan for late arrivals. The {{< gyg-link tour="190838" >}}Calama Airport transfer (4.6/5 from 950+ reviews){{< /gyg-link >}} offers shared and private options; its minimum is a per-person starting price, not the total for a private vehicle.
 
 ## Shared transfer, private transfer or rental car?
 
 A shared transfer keeps the arrival simple but may involve waiting for passengers and several hotel stops. A private option can reduce the number of shared stops, subject to the actual service conditions. Neither can guarantee a flight will arrive on time or a road will be delay-free.
 
-A rental car may suit an independent route, but you may be tired after flying, and you may not need a vehicle for the excursions you plan. You can cover the main sights [without a car](/san-pedro-de-atacama-without-car/) using organised day trips.
+A rental car may suit an independent route, but you may be tired after flying, and you may not need a vehicle for the excursions you plan. You can cover the main sights [without a car](/san-pedro-de-atacama-without-car/) using organized day trips.
 
 ## Buses within Chile
 
@@ -73,17 +73,17 @@ On long journeys the seat class matters: *semi-cama* reclines partway, *salón c
 
 **From Salta.** Buses from Salta and Jujuy cross the Andes on the Paso de Jama, a pass above 4,000 m. Andesmar and Pullman run the route; check the current days and times with the carrier. Snow and strong wind can close the pass in winter and spring, sometimes for days, so check its status before you travel and keep a spare day in your plans. The [best time to visit](/best-time-to-visit/) guide covers the seasons.
 
-**From Uyuni.** Most travellers come over the Hito Cajón border (about 4,480 m) at the end of a multi-day salt-flat tour, which reaches San Pedro around midday on the last day. Do not book a same-day flight out of Calama. A [Uyuni expedition](/uyuni-tours-from-san-pedro-de-atacama/) is not interchangeable with a simple cross-border transport ticket. Check where it starts and ends, how long it takes and whether its highland overnights suit your wider journey. Direct buses between Uyuni and San Pedro also run, but reviews of their reliability are mixed, so reconfirm the day before.
+**From Uyuni.** Most travelers come over the Hito Cajón border (about 4,480 m) at the end of a multi-day salt-flat tour, which reaches San Pedro around midday on the last day. Do not book a same-day flight out of Calama. A [Uyuni expedition](/uyuni-tours-from-san-pedro-de-atacama/) is not interchangeable with a simple cross-border transport ticket. Check where it starts and ends, how long it takes and whether its highland overnights suit your wider journey. Direct buses between Uyuni and San Pedro also run, but reviews of their reliability are mixed, so reconfirm the day before.
 
 ### Border formalities
 
 - **Chile.** Many Western passport holders, including those from the US, Canada, the UK, Australia and EU countries, enter visa-free for up to 90 days. Keep the PDI entry record until you leave.
-- **The SAG declaration.** Every traveller fills in Chile’s agricultural and customs declaration, again at each land re-entry. Fresh fruit, meat, dairy, seeds and coca leaves are the usual problem items. If in doubt, declare it, because fines for undeclared goods are steep.
+- **The SAG declaration.** Every traveler fills in Chile’s agricultural and customs declaration, again at each land re-entry. Fresh fruit, meat, dairy, seeds and coca leaves are the usual problem items. If in doubt, declare it, because fines for undeclared goods are steep.
 - **Bolivia.** Since 1 December 2025, US citizens can enter Bolivia without a visa for up to 90 days, as the Associated Press reported. UK, Canadian, Australian and most EU passport holders were already visa-free. Check the current rule for your passport before the Uyuni leg.
 
 ## Driving yourself
 
-- **The road.** The highway from Calama to San Pedro (Ruta 23-CH) is paved. Many attractions beyond town are on gravel, so take insurance that covers tyres and glass.
+- **The road.** The highway from Calama to San Pedro (Ruta 23-CH) is paved. Many attractions beyond town are on gravel, so take insurance that covers tires and glass.
 - **Fuel.** Fill up in Calama. San Pedro has limited fuel at higher prices, and the villages on the lagoon route have little or none.
 - **The car.** A crossover or small SUV handles the main routes; you need a 4x4 only for rough side tracks.
 - **Requirements.** Rental firms in Chile usually ask for a minimum age and an international credit card, and an International Driving Permit is recommended. Check the terms with your rental company.
@@ -105,7 +105,7 @@ Do not make [El Tatio](/el-tatio-geysers-tours/) your automatic first-morning bo
 
 ## Protect the departure day too
 
-The transfer supplier usually collects passengers at least three hours before their flight, according to the selected listing. Follow your confirmation and the airline’s guidance for the actual timing. Avoid planning a full-day excursion immediately before a flight based only on an estimated return, and leave a buffer day after El Tatio or a Uyuni crossing.
+The transfer supplier usually collects passengers at least three hours before their flight. Follow your confirmation and the airline’s guidance for the actual timing. Avoid planning a full-day excursion immediately before a flight based only on an estimated return, and leave a buffer day after El Tatio or a Uyuni crossing.
 
 When deciding [how many days to stay](/how-many-days/), count the full touring days between these arrival and departure stages. Counting every calendar date as a sightseeing day overstates the time you have.
 
@@ -115,4 +115,4 @@ When deciding [how many days to stay](/how-many-days/), count the full touring d
 - **"The taxi quoted a huge price."** Pre-book a fixed-price transfer. If you do take a taxi, agree the fare before the car moves.
 - **"The shuttle would not go to our cabin."** Drop-off zones are limited. Check whether your lodging is inside the operator’s zone, and if not, which meeting point you will use.
 - **"The Uyuni bus never came."** Reconfirm the day before and keep a buffer day, or cross on a multi-day tour.
-- **"We flew to the wrong Atacama."** Copiapó (CPO) is in the Atacama Region, but it lies hundreds of kilometres south of San Pedro. Book Calama (CJC).
+- **"We flew to the wrong Atacama."** Copiapó (CPO) is in the Atacama Region, but it lies hundreds of kilometers south of San Pedro. Book Calama (CJC).

@@ -26,7 +26,7 @@ January is a good month for San Pedro de Atacama if you can cope with hot aftern
 
 <!--more-->
 
-San Pedro sits at about 2,400 metres, and the El Tatio geysers and the Altiplanic Lagoons lie 1,600 metres or more above it. January falls in the *invierno altiplánico*, the confusingly named "Altiplanic winter": thunderstorms over the Andes can make those high roads unsafe even on a sunny day in town.
+San Pedro sits at about 2,400 meters, and the El Tatio geysers and the Altiplanic Lagoons lie 1,600 meters or more above it. January falls in the *invierno altiplánico*, the confusingly named "Altiplanic winter": thunderstorms over the Andes can make those high roads unsafe even on a sunny day in town.
 
 That is no reason to drop a January trip. The red rock of Valle de la Luna, flamingos on white salt flats and steaming geysers at sunrise look just as good in summer when you can reach them. Just don't book every day so tightly that one road closure ruins the trip, and choose your stargazing night by the Moon, not by whichever evening is left over.
 
@@ -42,11 +42,11 @@ The main points for a January trip:
 
 ## Is January a good month to visit San Pedro de Atacama? {#january-verdict}
 
-**Yes, if you are planning a summer desert holiday and accept that not every mountain road will be open every day.** January suits travellers who want warm evenings, long days and the classic Atacama landscapes. It is a poorer fit if your whole visit is two nights and the one thing you must see is a remote trip above 4,000 metres.
+**Yes, if you are planning a summer desert holiday and accept that not every mountain road will be open every day.** January suits travelers who want warm evenings, long days and the classic Atacama landscapes. It is a poorer fit if your whole visit is two nights and the one thing you must see is a remote trip above 4,000 meters.
 
 [Chile's national tourism board](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) names December to March as the Altiplanic winter, when moist air can bring storms to the high plateau and sometimes close the routes to the main sights. It suggests April to June for steadier conditions.
 
-There is a second trade-off. January and February are Chile's summer holidays, so San Pedro fills with domestic visitors as well as international travellers, and [Lonely Planet's Atacama guide](https://www.lonelyplanet.com/articles/first-time-in-atacama-desert) also notes how busy the town gets in those months. Book your room and the departures you care about in advance. That does not mean every tour sells out or that January is always the most expensive month; compare live prices for your dates.
+There is a second trade-off. January and February are Chile's summer holidays, so San Pedro fills with domestic visitors as well as international travelers, and [Lonely Planet's Atacama guide](https://www.lonelyplanet.com/articles/first-time-in-atacama-desert) also notes how busy the town gets in those months. Book your room and the departures you care about in advance. That does not mean every tour sells out or that January is always the most expensive month; compare live prices for your dates.
 
 January suits you if you:
 
@@ -68,7 +68,7 @@ Many January visitors also add the **striped hills of Rainbow Valley**, a float 
 
 ## January weather: hot in town, cool after sunset, changeable in the mountains {#january-weather}
 
-A sunny afternoon in San Pedro feels very different from dawn at El Tatio, at about 4,300 metres. A forecast labelled "San Pedro de Atacama" tells you little about conditions in the high Andes a couple of hours' drive away.
+A sunny afternoon in San Pedro feels very different from dawn at El Tatio, at about 4,300 meters. A forecast labeled "San Pedro de Atacama" tells you little about conditions in the high Andes a couple of hours' drive away.
 
 ### How hot is it in January?
 
@@ -97,9 +97,9 @@ Don't picture the all-day tropical downpours of other South American rainy seaso
 
 *Invierno altiplánico* is the local name for a summer wet-weather pattern in the Andean highlands. In the southern summer, moist air from the east can reach the plateau and feed showers and thunderstorms. The name describes the highland weather and has nothing to do with cold days in San Pedro.
 
-<figure class="editorial-figure"><img src="/images/altiplano-summer-clouds-vicunas-1200w.webp" srcset="/images/altiplano-summer-clouds-vicunas-800w.webp 800w, /images/altiplano-summer-clouds-vicunas-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Vicuñas walking across a pale salt flat towards a snow-streaked volcano under heavy grey cloud on the Andean plateau"><figcaption>Cloud building over a volcano on the high plateau, with vicuñas crossing the salt flat below</figcaption></figure>
+<figure class="editorial-figure"><img src="/images/altiplano-summer-clouds-vicunas-1200w.webp" srcset="/images/altiplano-summer-clouds-vicunas-800w.webp 800w, /images/altiplano-summer-clouds-vicunas-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Vicuñas walking across a pale salt flat towards a snow-streaked volcano under heavy gray cloud on the Andean plateau"><figcaption>Cloud building over a volcano on the high plateau, with vicuñas crossing the salt flat below</figcaption></figure>
 
-In practice, on some dates a tour changes its route or is cancelled because of the weather at its destination, whatever the sky is doing over town. Our [best time to visit guide](/best-time-to-visit/) explains the pattern month by month.
+In practice, on some dates a tour changes its route or is canceled because of the weather at its destination, whatever the sky is doing over town. Our [best time to visit guide](/best-time-to-visit/) explains the pattern month by month.
 
 ## Which San Pedro de Atacama tours are best in January? {#january-tours}
 
@@ -107,18 +107,18 @@ In practice, on some dates a tour changes its route or is cancelled because of t
 
 | Tour | Why go in January | Weather and logistics | Our take | Our pick |
 |---|---|---|---|---|
-| [Valle de la Luna](/moon-valley-tours/) | Sculpted salt ridges, cliffs and desert light, close to town | Exposed heat; access can still change after severe weather | The first outing for most visitors | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.7/5 from 430+ reviews){{< /gyg-link >}} |
-| [El Tatio geysers](/el-tatio-geysers-tours/) | Steam over a geothermal field at sunrise | Pickup before dawn; about 4,300 m; storms or road conditions can stop access | Book with a backup morning, after acclimatising | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,150+ reviews){{< /gyg-link >}} |
-| [Piedras Rojas and the Miscanti and Miñiques lagoons](/piedras-rojas-tours/) | Rust-red rock, bright lagoons and high Andean scenery | Long drive; above 4,000 m; route and reserve access can change | The biggest scenery day, if the roads are open | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 890+ reviews){{< /gyg-link >}} |
-| Laguna Chaxa and the Salar de Atacama | Flamingos and salt-flat landscapes | Check reserve access and the actual stops | A good complement to a highland or shorter trip | {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.7/5 from 350+ reviews){{< /gyg-link >}} |
-| [Stargazing](/stargazing-tours/) | Telescope views under a famously dark sky | Moonlight and cloud matter; tours can cancel for poor viewing | Book early in your stay and check the Moon | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 880+ reviews){{< /gyg-link >}} |
-| [Puritama Hot Springs](/puritama-hot-springs-tours/) | A slower break between long scenic drives | Timed admission, limited capacity and road access | A rest-day idea if open | {{< gyg-link tour="832294" >}}Puritama Hot Springs: Thermal Bath from San Pedro de Atacama (5.0/5, only 1 review so far){{< /gyg-link >}} |
-| [Laguna Cejar](/laguna-cejar-tours/) and other salt lagoons | Reflective lagoons and, only where permitted, floating | Rules differ by lagoon; Baltinache bathing is suspended | Check the current rules before paying | {{< gyg-link tour="614772" >}}Cejar Lagoon Tour - Flotation, Cocktail & More! (4.5/5, only 6 reviews so far){{< /gyg-link >}} |
-| Rainbow Valley and Yerbas Buenas | Coloured mineral hills, rock art and a different landscape | Road and site conditions; little shade | A useful alternative, if accessible | {{< gyg-link tour="435858" >}}San Pedro de Atacama: Rainbow Valley Tour and Petroglyphs (4.9/5 from 80+ reviews){{< /gyg-link >}} |
+| [Valle de la Luna](/moon-valley-tours/) | Sculpted salt ridges, cliffs and desert light, close to town | Exposed heat; access can still change after severe weather | The first outing for most visitors | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 450+ reviews){{< /gyg-link >}} |
+| [El Tatio geysers](/el-tatio-geysers-tours/) | Steam over a geothermal field at sunrise | Pickup before dawn; about 4,300 m; storms or road conditions can stop access | Book with a backup morning, after acclimatizing | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,200+ reviews){{< /gyg-link >}} |
+| [Piedras Rojas and the Miscanti and Miñiques lagoons](/piedras-rojas-tours/) | Rust-red rock, bright lagoons and high Andean scenery | Long drive; above 4,000 m; route and reserve access can change | The biggest scenery day, if the roads are open | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} |
+| Laguna Chaxa and the Salar de Atacama | Flamingos and salt-flat landscapes | Check reserve access and the actual stops | A good complement to a highland or shorter trip | {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 370+ reviews){{< /gyg-link >}} |
+| [Stargazing](/stargazing-tours/) | Telescope views under a famously dark sky | Moonlight and cloud matter; tours can cancel for poor viewing | Book early in your stay and check the Moon | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
+| [Puritama Hot Springs](/puritama-hot-springs-tours/) | A slower break between long scenic drives | Timed admission, limited capacity and road access | A rest-day idea if open | {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} |
+| [Laguna Cejar](/laguna-cejar-tours/) and other salt lagoons | Reflective lagoons and, only where permitted, floating | Rules differ by lagoon; Baltinache bathing is suspended | Check the current rules before paying | {{< gyg-link tour="472203" >}}Laguna Cejar, Ojos del Salar and Tebinquinche tour (4.4/5 from 92 reviews){{< /gyg-link >}} |
+| Rainbow Valley and Yerbas Buenas | Colored mineral hills, rock art and a different landscape | Road and site conditions; little shade | A useful alternative, if accessible | {{< gyg-link tour="435858" >}}San Pedro de Atacama: Rainbow Valley Tour and Petroglyphs (4.9/5 from 92 reviews){{< /gyg-link >}} |
 
 The Puritama and Cejar listings have very few reviews so far, so read their inclusions closely before booking. Ticketing, stop combinations, age limits and park fees vary by product: read the exact listing before you buy on the strength of a generic tour title. Our [tour comparison](/tours/) sets the main options side by side.
 
-**Swimming lagoons:** a photo of someone floating in blue salt water does not mean you can swim there on your dates. Bathing at Baltinache has been suspended since 29 September 2026, with an observation-only period reported through January 2027 and no confirmed reopening date (as of November 2026), so the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour{{< /gyg-link >}} is a scenery trip this January unless the suspension is lifted. Our [Baltinache guide](/baltinache-tours/) follows the closure; for a float, check the current permission at Laguna Cejar.
+**Swimming lagoons:** a photo of someone floating in blue salt water does not mean you can swim there on your dates. Bathing at Baltinache has been suspended since 29 September 2026, with no confirmed reopening date (checked December 2026), so the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour{{< /gyg-link >}} is a scenery trip this January unless the suspension is lifted. Our [Baltinache guide](/baltinache-tours/) follows the closure; for a float, check the current permission at Laguna Cejar.
 
 ### Valle de la Luna: the easiest first trip in January
 
@@ -126,19 +126,19 @@ Easiest does not mean guaranteed to open, since extreme weather can affect any o
 
 <figure class="editorial-figure"><img src="/images/valle-de-la-luna-cliffs-summer-1200w.webp" srcset="/images/valle-de-la-luna-cliffs-summer-800w.webp 800w, /images/valle-de-la-luna-cliffs-summer-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Sheer red sandstone cliffs above a sandy track in Valle de la Luna under a bright summer sky"><figcaption>Red cliffs in Valle de la Luna, where shade is scarce on a January afternoon</figcaption></figure>
 
-**What to check:** the entry time, whether a sunset viewpoint is included, the walking distances, the park admission and whether the operator collects you at your accommodation. Mirador de Ckari has been closed since 27 May 2026, so question any operator that still sells it as a guaranteed stop. The [Reserva Nacional Los Flamencos access page](https://reservanacionallosflamencos.cl/acceso-boletos-entradas/) lists the separate tickets for each sector; check the live booking system before you go, as some of its pages still carry old seasonal hours.
+**What to check:** the entry time, whether a sunset viewpoint is included, the walking distances, the park admission and whether the operator collects you at your accommodation. Mirador de Ckari has been closed since 27 May 2026, so question any operator that still sells it as a guaranteed stop. The [CONAF page for the Los Flamencos reserve](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/) lists the separate tickets for each sector; check the live booking system before you go, as some of its pages still carry old seasonal hours.
 
 **Who might skip it?** Visitors who dislike exposed, sunny walks, or who have already planned a long self-drive circuit through similar desert. For most first-timers it remains one of the moments that explain why they came.
 
 ### El Tatio: save it for later in the trip
 
-The appeal is the contrast: you leave a quiet desert town in darkness, climb into the mountains and see geothermal steam rising into the cold morning air. The altitude is not a detail. If you have just arrived from sea level, don't book it for your first morning without thinking about acclimatisation and your health.
+The appeal is the contrast: you leave a quiet desert town in darkness, climb into the mountains and see geothermal steam rising into the cold morning air. The altitude is not a detail. If you have just arrived from sea level, don't book it for your first morning without thinking about acclimatization and your health.
 
 **In January:** book a departure after a lower-key first day or two, ideally with another morning free in case conditions block access. Confirm the operator's weather policy, the minimum age (9 under the park rule) and any health restrictions. This is a high-altitude trip with a pickup at about 04:30, not a casual sunrise outing.
 
 ### Piedras Rojas and the Altiplanic Lagoons: the big landscape day
 
-If you are choosing one full day for wide Andean scenery, this is a strong candidate: volcanic slopes, mineral colours, high lagoons and a chance of seeing vicuñas, though no sighting is guaranteed. The same appeal brings long drives and exposed, high ground. Our featured {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch.
+If you are choosing one full day for wide Andean scenery, this is a strong candidate: volcanic slopes, mineral colors, high lagoons and a chance of seeing vicuñas, though no sighting is guaranteed. The same appeal brings long drives and exposed, high ground. Our featured {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch.
 
 <figure class="editorial-figure"><img src="/images/piedras-rojas-summer-sun-1200w.webp" srcset="/images/piedras-rojas-summer-sun-800w.webp 800w, /images/piedras-rojas-summer-sun-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Rust-red volcanic rock beside a white salt crust and turquoise water at Piedras Rojas, with mountains and white cloud behind"><figcaption>Red rock beside the salt crust at Piedras Rojas, on the Salar de Aguas Calientes</figcaption></figure>
 
@@ -161,7 +161,7 @@ These are Moon dates, not a forecast of clear skies or a promise that tours will
 
 <figure class="editorial-figure"><img src="/images/product-542449-1200w.webp" srcset="/images/product-542449-800w.webp 800w, /images/product-542449-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="600" loading="lazy" decoding="async" alt="Four visitors in jackets pointing up at a star-filled sky with the Milky Way above dark trees near San Pedro de Atacama"><figcaption>A clear, moonless night outside San Pedro; even in summer you need a jacket once the session starts</figcaption></figure>
 
-If stargazing is a must-do, book it for one of your first two evenings so you have another chance if cloud cancels the session. Ask what the operator does when the sky is poor: rebooking, a refund, a shorter session or a different astronomy format. The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and {{< gyg-link tour="209091" >}}Atacama: Stargazing & Andean Astronomy with Wine (4.7/5 from 830+ reviews){{< /gyg-link >}} both run in summer; the second adds Andean sky stories and a glass of wine.
+If stargazing is a must-do, book it for one of your first two evenings so you have another chance if cloud cancels the session. Ask what the operator does when the sky is poor: rebooking, a refund, a shorter session or a different astronomy format. The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and {{< gyg-link tour="209091" >}}Atacama: Stargazing & Andean Astronomy with Wine (4.7/5 from 840+ reviews){{< /gyg-link >}} both run in summer; the second adds Andean sky stories and a glass of wine.
 
 ## How many days do you need in January? {#how-many-days}
 
@@ -173,7 +173,7 @@ If stargazing is a must-do, book it for one of your first two evenings so you ha
 |---|---|---|---|
 | Day 1: arrive and settle | Travel from Calama, check in, lunch | Easy walk in town, or Valle de la Luna if your arrival time and energy allow | You adjust to the altitude without a high first day |
 | Day 2: salt flats and desert | Laguna Chaxa or another lower trip | Rest, then stargazing if the sky and Moon suit | A gentler day before the big climbs |
-| Day 3: high Andes | Piedras Rojas and the Altiplanic Lagoons, if the road is open | Slow dinner and rest | The longest trip comes after some acclimatisation |
+| Day 3: high Andes | Piedras Rojas and the Altiplanic Lagoons, if the road is open | Slow dinner and rest | The longest trip comes after some acclimatization |
 | Day 4: second high trip or plan B | El Tatio, if conditions and your health allow | Puritama or a quiet afternoon, depending on tour timing | Leaves room to swap or rebook a highland trip |
 
 Treat this as a framework, not a fixed booking sequence. Many El Tatio tours leave before dawn and return late morning or around lunchtime, and some lagoon tours take most of the day. Don't stack activities on headline durations alone. If your flight leaves on day 4, it is not a full tour day.
@@ -190,7 +190,7 @@ Settle the cancellation rules before you pay. Operators may cancel, postpone, sw
 
 Before booking a high-altitude trip, ask:
 
-1. **What happens if the authorities close the road or the reserve?** Is the tour cancelled or rerouted?
+1. **What happens if the authorities close the road or the reserve?** Is the tour canceled or rerouted?
 2. **If the route changes, which advertised stops remain?** Is the price adjusted?
 3. **If I can't move the date, do I get a full refund, a partial refund or a credit?**
 4. **When and how will you tell me?** Confirm the operator has your WhatsApp number and that you will have mobile data or hotel Wi-Fi.
@@ -199,7 +199,7 @@ Before booking a high-altitude trip, ask:
 
 ### Alternatives if the highlands are closed
 
-Depending on access and the cause of the closure, you can take a slower day in San Pedro: the historic centre, cafés and restaurants, nearby archaeological and cultural sites, a confirmed lower-altitude trip or a quiet afternoon at the hotel. If severe weather is affecting the town and nearby roads too, stay put; a low-altitude tour is not automatically safe.
+Depending on access and the cause of the closure, you can take a slower day in San Pedro: the historic center, cafés and restaurants, nearby archaeological and cultural sites, a confirmed lower-altitude trip or a quiet afternoon at the hotel. If severe weather is affecting the town and nearby roads too, stay put; a low-altitude tour is not automatically safe.
 
 Losing one planned trip is a small loss. The bigger mistake is assuming a substitute has the same scenery, distance or value. If an operator offers a changed itinerary, compare the actual stops before you agree.
 
@@ -227,15 +227,15 @@ A few practical questions matter more than any discount shown beside a listing:
 
 Our [comparison of San Pedro de Atacama tours](/tours/) lists the types of trip and the current listings; check live prices there instead of relying on a figure frozen into a monthly guide.
 
-## Visiting with children or older travellers
+## Visiting with children or older travelers
 
 January can suit families, with school holidays and plenty of shorter outings. It can also be tiring: long drives, midday heat and very high altitude all need thought.
 
 **With young children:** choose trips with bathroom breaks, shade or rest stops and no unsuitable climb. Ask the operator for its current minimum age; a place that looks family-friendly in photos may still set one. El Tatio has a minimum age of 9 under the park rule, and some lagoon trips set their own limits; don't take a child on a high-altitude tour just because seats are free.
 
-**For older visitors or anyone with a medical condition:** fitness at sea level does not guarantee comfort above 4,000 metres. Talk to a doctor about any relevant condition before high-altitude travel, and check how long you will stand or walk outside, how steep the steps are and how far the vehicle is from toilets or shelter.
+**For older visitors or anyone with a medical condition:** fitness at sea level does not guarantee comfort above 4,000 meters. Talk to a doctor about any relevant condition before high-altitude travel, and check how long you will stand or walk outside, how steep the steps are and how far the vehicle is from toilets or shelter.
 
-**For everyone:** if altitude symptoms get worse, don't go any higher. Stop the ascent and get medical advice promptly; severe breathlessness at rest, confusion or difficulty walking call for urgent descent with help. Coca products, extra water or medication are no substitute for acclimatisation and a safe response to symptoms. Our [altitude guide](/altitude/) has more detail.
+**For everyone:** if altitude symptoms get worse, don't go any higher. Stop the ascent and get medical advice promptly; severe breathlessness at rest, confusion or difficulty walking call for urgent descent with help. Coca products, extra water or medication are no substitute for acclimatization and a safe response to symptoms. Our [altitude guide](/altitude/) has more detail.
 
 ## What to pack for San Pedro de Atacama in January
 
@@ -252,7 +252,7 @@ Don't assume a tour provides cold-weather gear, or that a January dawn at altitu
 
 ## Getting there and getting around in January
 
-Most international visitors fly into Calama's El Loa Airport (CJC) and continue to San Pedro by shuttle, private transfer or other road transport. A shared shuttle such as the {{< gyg-link tour="190838" >}}Calama Airport: Transfer to/from San Pedro de Atacama (4.5/5 from 900+ reviews){{< /gyg-link >}} costs less than a private car. Check your landing time before booking an afternoon tour: the transfer, hotel check-in and finding the meeting point make a same-day trip riskier than it looks. Our guide to [getting from Calama airport to San Pedro](/calama-airport-to-san-pedro-de-atacama/) has the options.
+Most international visitors fly into Calama's El Loa Airport (CJC) and continue to San Pedro by shuttle, private transfer or other road transport. A shared shuttle such as the {{< gyg-link tour="190838" >}}Calama Airport: Transfer to/from San Pedro de Atacama (4.6/5 from 950+ reviews){{< /gyg-link >}} costs less than a private car. Check your landing time before booking an afternoon tour: the transfer, hotel check-in and finding the meeting point make a same-day trip riskier than it looks. Our guide to [getting from Calama airport to San Pedro](/calama-airport-to-san-pedro-de-atacama/) has the options.
 
 In town, many hotels and restaurants are within walking distance, depending on where you stay. The main natural sights are spread across the desert, so you need a guided tour, a private driver or a suitable rental vehicle for most of them.
 
@@ -272,7 +272,7 @@ Budget for these items separately, not as one vague "Atacama tour" total:
 | Reserve admission | Separate tickets by sector and local rules; sometimes not included in tours |
 | Stargazing | Duration, telescope time, pickup and photos |
 | Food | Simple lunches or sit-down restaurant meals |
-| Buffer day | An extra night of accommodation, but more options if a high tour is cancelled |
+| Buffer day | An extra night of accommodation, but more options if a high tour is canceled |
 
 For current reserve fees, use the Los Flamencos ticket system for your own date. Our [tour cost guide](/san-pedro-de-atacama-tours-cost/) lists published prices and admissions.
 
@@ -282,7 +282,7 @@ For current reserve fees, use the Los Flamencos ticket system for your own date.
 |---|---|---|
 | December | Long days and festive travel | The highland storm season can begin; Christmas and New Year opening hours vary |
 | January | Summer holidays, warm days, a wide choice of tours when the roads are open | A busy period, with highland rain or storms possible |
-| February | Still summer; suits travellers whose calendar fits | The highland storm season continues, and February is usually the wettest month in town |
+| February | Still summer; suits travelers whose calendar fits | The highland storm season continues, and February is usually the wettest month in town |
 | April–May | Steadier conditions for the highland sights | Colder nights; different holiday schedules |
 
 If you have a fixed January week, there is no need to start again: build the trip around the conditions. If you are free to choose and the high plateau is your priority, April or May is the safer pick. For the month before, see [San Pedro de Atacama in December](/san-pedro-de-atacama-december/); for the month after, [San Pedro in February](/san-pedro-de-atacama-february/); if you arrive before New Year, our [New Year's Eve guide](/new-years-eve-san-pedro-de-atacama/) covers 31 December.
@@ -302,7 +302,7 @@ Before you confirm your trip:
 
 ## Planning your January trip
 
-Go to San Pedro de Atacama in January for the landscape, not for a promise of perfect weather. Spend an afternoon among the sculpted salt and sandstone of Valle de la Luna and watch the volcanoes change colour over the Salar de Atacama. If the roads and your acclimatisation allow, make the long trip to El Tatio or Piedras Rojas, and leave time to enjoy the town or try again the next day if the roads are closed.
+Go to San Pedro de Atacama in January for the landscape, not for a promise of perfect weather. Spend an afternoon among the sculpted salt and sandstone of Valle de la Luna and watch the volcanoes change color over the Salar de Atacama. If the roads and your acclimatization allow, make the long trip to El Tatio or Piedras Rojas, and leave time to enjoy the town or try again the next day if the roads are closed.
 
 For most visitors, four or five nights, a flexible highland day and a stargazing night chosen by the Moon give a better trip than a schedule packed with every tour.
 

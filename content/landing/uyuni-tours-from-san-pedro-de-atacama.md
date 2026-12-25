@@ -4,7 +4,7 @@ h1: 'Uyuni Tours from San Pedro de Atacama: Route & Booking Guide'
 description: A Uyuni tour from San Pedro is a high-altitude cross-border expedition, not an extra Atacama day trip. Start by choosing whether to finish in Bolivia or return to Chile; the featured four-day product returns to San Pedro.
 url: /uyuni-tours-from-san-pedro-de-atacama/
 date: '2026-10-09'
-lastmod: '2026-10-09'
+lastmod: '2026-12-25'
 faqDataKey: faq_uyuni_tours_from_san_pedro_de_atacama
 type: landing
 layout: destination
@@ -13,59 +13,67 @@ hubGroup: places
 weight: 100
 breadcrumb: Uyuni Salt Flats
 navTitle: Uyuni Salt Flats
-heroImage: /images/product-774308.webp
-heroAlt: Four-Day Uyuni Return Trip — operator listing photograph
+heroImage: /images/gyg/774308-g1.webp
+heroAlt: Giant cacti above the Uyuni salt flat at sunrise
 ogImage: /images/uyuni-tours-from-san-pedro-de-atacama-og.jpg
 tourId: '774308'
-heroSubtitle: Choose the correct endpoint, understand the highland overnights and prepare for the Chile–Bolivia journey.
+heroSubtitle: You can't visit the Uyuni salt flats in a day from San Pedro. Tours cross into Bolivia by 4x4 and take three or four days, past colored lagoons, geysers and deserts. This [four-day tour](tour:774308) brings you back to San Pedro at the end.
+dataKey: atacama_offers
+siteTagline: UYUNI SALT FLATS FROM SAN PEDRO
+heroOverline: Across the border in Bolivia
+heroCTAPrimary: Check Availability
+heroCTASecondary: Compare Tours
+heroCTASecondaryHref: '#comparison'
+trustCards:
+- label: Tour length
+  value: 4 days
+  detail: With three nights in Bolivia
+- label: Highest point
+  value: About 4,900 m
+  detail: You also sleep above 4,000 m
+- label: Included
+  value: Meals and beds
+  detail: Park entry in Bolivia is extra
+- label: Cancellation
+  value: Free
+  detail: Cancel up to 24 hours in advance for a full refund
+bookingOverline: The Tour from San Pedro
+bookingHeading: Four-Day Uyuni Tour from San Pedro and Back
+bookingPitch: Choose this [Uyuni tour](tour:774308) if you fly home from Calama. Transport, a driver, simple beds, all main meals and an oxygen bottle are included. Bring about 300 bolivianos in cash for park entry and small costs.
+highlightsOverline: What You Do and Get
+highlightsTitle: 'Uyuni Tour: Highlights and Inclusions'
+highlightsSubtitle: Expect long drives and basic rooms. You go for the landscape, not for comfort.
+galleryTitle: The Road to Uyuni in Photos
+gallerySubtitle: Lagoons, deserts and the salt flat.
+galleryAltBase: Uyuni salt flats tour
+reviewsDataKey: reviews_uyuni
+ctaOverline: Next Step
+ctaTitle: Check Uyuni Tour Dates
+ctaBody: Leave after at least three nights in San Pedro, and don't book a flight for the day you return.
+ctaButton: Check Availability
+editorialOverline: The Details
+editorialTitle: Planning a Uyuni Tour from San Pedro
+editorialSubtitle: The route, the border, safety, cash and other ways to go.
+comparisonDataKey: comparison_uyuni
+comparisonAriaLabel: Comparison of two Uyuni tours from San Pedro de Atacama
+heroImageAlt: Giant cacti above the Uyuni salt flat at sunrise
 ---
 
-A Uyuni tour from San Pedro is a high-altitude cross-border expedition, not an extra Atacama day trip. Start by choosing whether to finish in Bolivia or return to Chile; the featured four-day product returns to San Pedro.
+The road to Uyuni crosses one of the highest and emptiest parts of the Andes. You see colored lagoons, hot springs and steaming mud before you reach the salt. This guide covers the route, the altitude, the border and the cash you need.
 
-## Choose the endpoint before the price
+## One-Way Tours from San Pedro to Uyuni {#one-way}
 
-The selected White & Green Travel product, the {{< gyg-link tour="774308" >}}4-Day Uyuni Salt Flats Tour from San Pedro de Atacama (from about US$352, 4.5/5 from 88 reviews){{< /gyg-link >}}, travels from San Pedro through Bolivia’s highlands to Salar de Uyuni, then returns to San Pedro on day four. If you want to continue through Bolivia, a one-way itinerary is a different product and needs its own confirmation. A low headline price does not help if it returns you to the wrong country.
+Take a one-way tour if you are going on to La Paz, Sucre or Potosí. It lasts three days and ends in the town of Uyuni.
 
-For the one-way crossing, GetYourGuide has no listing from San Pedro. Our pick is the {{< viator-link path="San-Pedro-de-Atacama/Uyuni-Saltflat-from-San-Pedro-de-Atacama/d5499-86163P17" >}}Uyuni salt flat tour on Viator, one way or round trip (from about US$412, 4.4/5 from 46 reviews){{< /viator-link >}}, run by Uyuni Adventure: you choose three days ending in Uyuni or four days back to Chile, with shared or private rooms and a Spanish or English-speaking driver. We have not used a Bolivia-departure product as if it began in Chile. Confirm the endpoint, luggage arrangement and border transfer before comparing offers.
-
-## Quick facts
-
-| | |
-|---|---|
-| **Classic format** | 3 days / 2 nights, San Pedro to Uyuni (one way) |
-| **Other formats** | 4 days / 3 nights back to San Pedro; reverse Uyuni to San Pedro (3 days); private 2–4 days |
-| **Price** | From about US$352 for the four-day return on GetYourGuide; from about US$412 on Viator for the one-way or return listing |
-| **Cash on top** | Reserve entry, Isla Incahuasi, the Polques hot springs, the Bolivian border charge and toilets, paid in bolivianos; ask for the current amounts |
-| **Highest point** | Sol de Mañana geothermal field, about 4,900 m |
-| **Sleeping altitude** | Night 1 roughly 4,000–4,600 m, depending on the lodge; night 2 roughly 3,650–3,700 m |
-| **Group** | Up to six people in a 4x4 with a Spanish-speaking driver |
-| **Border** | Hito Cajón (Chile/Bolivia), about 4,480 m |
-| **From San Pedro to the border** | A short minibus climb up Route CH-27; the Chilean post opens around 08:00 Chilean time |
-| **Best months** | April–May and September–November (dry and milder); January–March for the mirror effect |
-| **Bolivia entry** | No tourist visa for US, UK, EU, Canadian or Australian passports; SIGEMIG online registration for everyone |
-| **Currency** | Boliviano (Bs), floating since late June 2026 |
-| **Minimum age (typical)** | About 8; some operators ask over-65s for a medical certificate |
-
-## Other experiences you might enjoy
-
-Before Bolivia, spend a few days around San Pedro: sunset in Valle de la Luna, dawn at the El Tatio geysers, which double as an altitude test, and stargazing.
-
-## Is the crossing worth it?
-
-For many travellers it is one of the highlights of South America, and it is uncomfortable by design. Here is who it suits:
-
-- **Book the one-way tour** if you are continuing into Bolivia (La Paz, Sucre, Potosí). The tour is your transport, and few border crossings on the continent are this scenic.
-- **Book the four-day return** if you are flying out of Calama. You see the full circuit without having to get back from Uyuni.
-- **Think twice** if you have heart or lung conditions or high blood pressure, or are pregnant. Operators routinely exclude these travellers because the route goes close to 5,000 m.
-- **Skip the overland route** if you only care about the salt flat itself. Fly to Uyuni via La Paz and take a one-day tour instead (see the alternatives below).
+The {{< viator-link path="San-Pedro-de-Atacama/Uyuni-Saltflat-from-San-Pedro-de-Atacama/d5499-86163P17" >}}Uyuni salt flat tour on Viator (from about US$412, 4.4/5 from 46 reviews){{< /viator-link >}} lets you choose three days one way or four days back to Chile, a shared or private room, and the driver's language. We checked the price in October 2026. Before you pay, ask where the tour ends, how much luggage you can bring and who takes you to the border.
 
 ## The three-day route to Uyuni, day by day
 
-Itineraries vary by operator and season, and many operators move passengers between vehicles to fill each car. This is the most common version.
+Routes vary by company and season, and many companies move passengers between vehicles to fill each car. This is the most common version.
 
 ### Day 1: San Pedro, Hito Cajón, the lagoons and Laguna Colorada
 
-- **About 06:00–07:30:** hotel pickup by minibus in San Pedro (about 2,400 m). Pickups usually cover the town centre, not ayllus such as Quitor, Solor or Coyo.
+- **About 06:00–07:30:** hotel pickup by minibus in San Pedro (about 2,400 m). Pickups usually cover the town center, not ayllus such as Quitor, Solor or Coyo.
 - **Chilean exit:** you get your exit stamp from the PDI (Chilean immigration), then the minibus climbs Route CH-27 to the Hito Cajón border post at about 4,480 m. The Chilean side opens around 08:00 Chilean time. Plan on one to three hours of queuing between the two posts.
 - **Bolivian migration:** show your passport and SIGEMIG QR code and pay the border charge. You switch to a Land Cruiser here, and bags go on the roof.
 - **Eduardo Avaroa reserve gate:** pay the entry fee in cash. The reserve covers about 7,150 km², was created in 1973 and lies between about 4,200 m and 5,400 m.
@@ -73,7 +81,7 @@ Itineraries vary by operator and season, and many operators move passengers betw
 - **Desierto de Dalí:** boulders scattered over a pastel desert.
 - **Termas de Polques (about 4,400 m):** natural hot pools at around 29–30 °C. Bring a swimsuit and towel, and cash for the small entry charge.
 - **Sol de Mañana (about 4,900 m):** fumaroles and boiling mud pots at the highest point of the trip. Stay on firm ground and behind your driver, because the crust is thin and the steam scalds.
-- **Laguna Colorada (4,278 m):** a lake of about 60 km² coloured red by algae, with white borax islands and Andean, James's and Chilean flamingos. The Ramsar Convention site entry for the Los Lípez wetlands counts about a quarter of the world's Andean flamingos and half of its James's flamingos.
+- **Laguna Colorada (4,278 m):** a lake of about 60 km² colored red by algae, with white borax islands and Andean, James's and Chilean flamingos. The Ramsar Convention site entry for the Los Lípez wetlands counts about a quarter of the world's Andean flamingos and half of its James's flamingos.
 - **Night 1:** a basic refuge, commonly in Villa Mar on San Pedro departures. Other operators sleep near Laguna Colorada (Huayllajara) or at upgraded lodges in the Siloli desert at about 4,600 m. Expect shared rooms and bathrooms, cold showers or paid hot ones, and no heating.
 
 ### Day 2: highland lagoons, rock formations and the road to the salt
@@ -94,15 +102,11 @@ Two routes are common, and both are good:
 - **Cementerio de Trenes (train cemetery):** rusting locomotives just outside Uyuni.
 - **Arrival in Uyuni (about 3,660 m), around 15:00:** the end time can slip because of weather, so book onward travel for the **next day**.
 
-## How the four days are used
+## The Four-Day Round Trip
 
-**Day one** begins with the border journey and visits highland lagoons, the Dalí Desert area, thermal springs and the Sol de Mañana geothermal area, before an overnight in the Bolivian highlands. The advertised route approaches 5,000 metres: this is not a gentle first excursion after a sea-level flight. The [altitude guide](/altitude/) explains how to build up to it.
+Days one to three follow a similar route to the one-way tour. After the salt flat, the 4x4 drives back south, and you spend the third night on the way. This is the longest day on the road.
 
-**Day two** continues through rock formations and lagoon landscapes towards a salt-hostel overnight. Expect substantial driving and basic infrastructure between stops.
-
-**Day three** is the Salar de Uyuni day, with salt-flat photographs, a route including Incahuasi when accessible, and stops around Colchani and the train cemetery. The listing then describes travel back towards the highlands rather than finishing your booking in Uyuni. In practice this is the long day: the vehicle drives back south to a refuge such as Villa Mar.
-
-**Day four** is the return to Hito Cajón and the minibus to San Pedro. Its advertised midday arrival is an estimate. Do not plan a tight international or domestic flight connection around it; if you are flying out, our [Calama transfer guide](/calama-airport-to-san-pedro-de-atacama/) covers the airport run.
+On day four, you return to the border and take a van to San Pedro, usually arriving around midday. Don't fly out that day. Our [Calama transfer guide](/calama-airport-to-san-pedro-de-atacama/) covers the next step.
 
 ## Route and altitude table
 
@@ -127,12 +131,11 @@ Two routes are common, and both are good:
 
 | Option | Where we found it | What you get | Best for |
 |---|---|---|---|
-| **Shared 3-day one way** | {{< viator-link path="San-Pedro-de-Atacama/Uyuni-Saltflat-from-San-Pedro-de-Atacama/d5499-86163P17" >}}Uyuni salt flat tour on Viator, from about US$412 (4.4/5, 46 reviews){{< /viator-link >}}; also sold by San Pedro agencies | Six-person 4x4, Spanish-speaking driver, basic lodging, meals | Travellers continuing into Bolivia |
-| **Shared 4-day return** | {{< gyg-link tour="774308" >}}4-Day Uyuni Salt Flats Tour, from about US$352 (4.5/5, 88 reviews){{< /gyg-link >}} | The same, plus the drive back to San Pedro on day four | Travellers flying out of Calama |
+| **Shared 3-day one way** | {{< viator-link path="San-Pedro-de-Atacama/Uyuni-Saltflat-from-San-Pedro-de-Atacama/d5499-86163P17" >}}Uyuni salt flat tour on Viator, from about US$412 (4.4/5, 46 reviews){{< /viator-link >}}; also sold by San Pedro agencies | Six-person 4x4, Spanish-speaking driver, basic lodging, meals | Travelers continuing into Bolivia |
+| **Shared 4-day return** | {{< gyg-link tour="774308" >}}4-Day Uyuni Salt Flats Tour, from about US$352 (4.6/5, 100+ reviews){{< /gyg-link >}} | The same, plus the drive back to San Pedro on day four | Travelers flying out of Calama |
 | **Comfort upgrades** | Private room on night 1; English-speaking driver (often priced per booking) | Better sleep; commentary in English | Couples, non-Spanish speakers |
 | **Private 4x4** | Agencies in San Pedro and Uyuni | Your own car and schedule, often better lodges | Families, photographers, groups of four to six |
 | **Luxury or semi-private 2-day** | Specialist agencies | Modern Land Cruiser, English guide, lunch on the salt | Short on time, high budget |
-| **Public bus (no tour)** | Bus companies in San Pedro | Transport only, via Ollagüe | Speed and budget; you see none of the lagoons |
 
 The scenery is the same at every price, so the standard shared tour is good value. If you add only one upgrade, make it the private room on night 1. That is the coldest, highest night, and a shared dorm at around 4,300 m is where many people's trip goes wrong. Pay for an English-speaking driver only if your group will split the cost. Many drivers say little beyond place names, so you are not missing a full guided commentary.
 
@@ -140,11 +143,11 @@ Bolivian operators' dollar quotes have moved a lot since the boliviano started f
 
 ## What is and is not included
 
-Transport, a driver, accommodation, meals and an oxygen bottle are listed. Bolivian national-park admission is excluded. Ask which overnight rooms are shared or private, whether bathrooms and showers are shared, and what bedding is supplied. “Accommodation included” says very little about comfort.
+Ask which rooms are shared, whether there is a hot shower and what bedding you get. "Accommodation included" says very little about comfort.
 
 | Usually **included** | Usually **not included** (cash, in bolivianos) |
 |---|---|
-| Hotel pickup in San Pedro (town centre) | Eduardo Avaroa reserve entry |
+| Hotel pickup in San Pedro (town center) | Eduardo Avaroa reserve entry |
 | Minibus to the border; 4x4 in Bolivia (up to six people) | Bolivian border charge |
 | Spanish-speaking driver (not a guide) | Isla Incahuasi entry |
 | Two nights' basic lodging (refuge and salt hotel) | Termas de Polques entry |
@@ -154,7 +157,7 @@ Transport, a driver, accommodation, meals and an oxygen bottle are listed. Boliv
 | | Rubber boots in the rain (rentable) |
 | | Tips for the driver |
 
-The guiding language is Spanish in the current listing. A driver who handles the expedition is not automatically an English-speaking naturalist guide. If language matters, establish it before paying rather than assuming it will be similar to your San Pedro day tours.
+Your driver is not always a guide, and many speak only Spanish. If you need English, ask for it in writing before you pay.
 
 **How much cash to carry:** ask your operator for the current list of fees and carry more than it adds up to, plus a US$50 note for emergencies. There are no ATMs between the border and Uyuni, and cards are not accepted on the route. Exchange houses in San Pedro sell bolivianos; ask for small notes.
 
@@ -164,7 +167,7 @@ The guiding language is Spanish in the current listing. A driver who handles the
 
 ## How to choose an operator: a safety checklist
 
-The landscapes are the same on every tour. What differs is the driver and the vehicle. Traveller reviews over the years have repeatedly reported drunk or exhausted drivers, serious crashes, and travellers left at the border without their onward bus tickets. Some cheap Uyuni-based agencies sell seats and then hand you to a subcontracted driver.
+The landscapes are the same on every tour. What differs is the driver and the vehicle. Traveler reviews over the years have repeatedly reported drunk or exhausted drivers, serious crashes, and travelers left at the border without their onward bus tickets. Some cheap Uyuni-based agencies sell seats and then hand you to a subcontracted driver.
 
 **Ask these questions before you pay:**
 
@@ -181,22 +184,22 @@ The landscapes are the same on every tour. What differs is the driver and the ve
 
 **On the trip:** if your driver drinks, refuse to get in, call the office (save the number before you leave) and ask the other passengers to back you. Operators can send a replacement vehicle.
 
-## Our picks by traveller type
+## Our picks by traveler type
 
 These picks come from consistent recent reviews and published itineraries, not from site visits. Reputations change, so read reviews from the last few months before booking.
 
-- **A shared tour from San Pedro:** the agencies travellers most often shortlist are Estrella del Sur, Cordillera Traveller and World White Travel, which reviewers describe as similar in itinerary and price, all run in Spanish. Online, the {{< viator-link path="San-Pedro-de-Atacama/Uyuni-Saltflat-from-San-Pedro-de-Atacama/d5499-86163P17" >}}Uyuni Adventure tour on Viator{{< /viator-link >}} lets you pick the endpoint, room type and driver language in one booking.
+- **A shared tour from San Pedro:** the agencies travelers most often shortlist are Estrella del Sur, Cordillera Traveler and World White Travel, which reviewers describe as similar in itinerary and price, all run in Spanish. Online, the {{< viator-link path="San-Pedro-de-Atacama/Uyuni-Saltflat-from-San-Pedro-de-Atacama/d5499-86163P17" >}}Uyuni Adventure tour on Viator{{< /viator-link >}} lets you pick the endpoint, room type and driver language in one booking.
 - **Returning to Chile:** the {{< gyg-link tour="774308" >}}4-Day Uyuni Salt Flats Tour on GetYourGuide{{< /gyg-link >}}, with accommodation and all main meals listed and a Spanish-speaking driver.
 - **Non-Spanish speakers:** any shared tour with an English-speaking driver added, or a private tour with an English-speaking guide.
 - **Families and photographers:** a private 4x4, so you control the timing at Laguna Colorada and the salt-flat sunrise.
-- **A splurge:** {{< hotel-link "kachi_lodge" >}}Kachi Lodge{{< /hotel-link >}}, six heated geodesic domes on the northern salt flat at the foot of Tunupa volcano. It sells full-board stays with a minimum of two nights and works best with a private transfer.
-- **If you just need to get to Uyuni:** the direct bus (see the alternatives below).
+- **A splurge:** Kachi Lodge, six heated geodesic domes on the northern salt flat at the foot of Tunupa volcano. It sells full-board stays with a minimum of two nights and works best with a private transfer.
+- **If you just need to get to Uyuni:** the [direct bus](#without-a-tour).
 
 **Booking direct or through a platform:** a San Pedro office lets you meet the people and inspect the sleeping bags, and its prices are often lowest. GetYourGuide and Viator add written cancellation terms and a way to complain if things go wrong, at a higher price. Avoid buying the cheapest seat you can find on arrival in Uyuni.
 
 ## Altitude deserves its own decision
 
-This itinerary includes highland sleeping as well as day visits. That is different from returning to San Pedro after [Piedras Rojas](/piedras-rojas-tours/) or [El Tatio](/el-tatio-geysers-tours/). Take time to acclimatise, discuss relevant health conditions with a clinician and read the [altitude guide](/altitude/) before booking.
+This itinerary includes highland sleeping as well as day visits. That is different from returning to San Pedro after [Piedras Rojas](/piedras-rojas-tours/) or [El Tatio](/el-tatio-geysers-tours/). Take time to acclimatize, discuss relevant health conditions with a clinician and read the [altitude guide](/altitude/) before booking.
 
 **San Pedro to Uyuni is the harder direction.** You climb from about 2,400 m to about 4,480 m at the border within roughly an hour, then to about 4,900 m at Sol de Mañana, and spend the first night at roughly 4,000–4,600 m. That breaks the usual climb-high, sleep-low rule. Coming from Uyuni (about 3,656 m), you have already slept two nights high before you reach the geysers.
 
@@ -216,7 +219,7 @@ An oxygen bottle in the vehicle does not make a rapid ascent risk-free. Ask how 
 
 ## Border documents and cash
 
-Entry requirements depend on nationality and can change. Use official Chilean and Bolivian immigration or consular information for your passport, then confirm the operator’s document and border instructions. Do not treat another traveller’s visa experience as your own requirement.
+Entry requirements depend on nationality and can change. Use official Chilean and Bolivian immigration or consular information for your passport, then confirm the operator’s document and border instructions. Do not treat another traveler’s visa experience as your own requirement.
 
 | Nationality | Tourist visa? | Notes |
 |---|---|---|
@@ -229,7 +232,7 @@ Entry requirements depend on nationality and can change. Use official Chilean an
 **Everyone also needs to:**
 
 - **Complete SIGEMIG**, Bolivia's free online migration pre-registration, before you arrive, and save the QR code. If you skip it, immigration registers you at the border, but you can be fined when you leave Bolivia. Use your night-2 salt hotel or your Uyuni hotel as the address.
-- **Get your entry stamp** at Hito Cajón. Overland travellers who leave without one have trouble when they exit.
+- **Get your entry stamp** at Hito Cajón. Overland travelers who leave without one have trouble when they exit.
 
 **Yellow fever:** the vaccine is not required for this route if you arrive from Chile and have not recently been in a risk country such as Peru, Brazil or Colombia. The US CDC does not recommend it for travel limited to areas above 2,300 m. It is relevant if you go on to Bolivia's Amazon lowlands. Some operator pages still describe the old visa and vaccine rules for US citizens; those rules no longer apply.
 
@@ -245,13 +248,13 @@ Ask which payments need Bolivian cash, what the current reserve charges are, and
 
 **Fuel.** Bolivia has had diesel shortages through 2026, and long-distance bus services have been cut at times. Operators with their own fleets have generally kept running. The buses out of Uyuni are the weak link, so build in a buffer day.
 
-**Politics.** Road blockades during protests have disrupted travel in Bolivia in 2026. Tourist areas, including Uyuni, have kept operating, and tours on the salt flat are rarely affected once you are out of the cities. Read the UK, Canadian or your own government's travel advice before you go.
+**Safety and protests.** On December 2, 2026, the [UK travel advice for Bolivia](https://www.gov.uk/foreign-travel-advice/bolivia) was updated with a state of emergency, a public transport strike and roadblocks. Its warning against all but essential travel covers the Chapare region, which is far from Uyuni. Things can change quickly, so read your own government's advice again in the week you leave.
 
 **Border closures at Hito Cajón.** Snow and *viento blanco* (whiteout winds) close the pass every winter. In 2026 it shut on 9 June, was listed as not open on 11 August, closed again on 21–22 August and was still closed on the Bolivian side for snow clearing on 20 September, according to local Chilean news reports and the El Loa provincial delegation. Closures can last days.
 
 - **What to do:** avoid a tight connection in Uyuni, especially from June to September. Ask your operator about its closure policy, and check the official Chilean border-status page (pasosfronterizos.gov.cl) the day before you leave.
 
-**Border hours and time zones.** The Chilean post lists opening hours from about 08:00 to 18:00 or 20:00 Chilean time, and hours shrink in bad weather. While Chile is on summer time, from early September to early April, San Pedro is one hour ahead of Bolivia; for the rest of the year the two share the same time. Expect your driver's watch and your phone to disagree.
+**Border hours and time zones.** Published hours for the crossing don't agree: we found 05:00 to 15:00 and 08:00 to 18:00. Follow the time your company gives you. While Chile is on summer time, from early September to early April, San Pedro is one hour ahead of Bolivia; for the rest of the year the two share the same time. Expect your driver's watch and your phone to disagree.
 
 ## Rainy-season expectations
 
@@ -268,7 +271,7 @@ Water on the salt flat can create reflections, but it can also alter roads and a
 
 **Best overall:** April–May and September–November, with milder nights, less snow risk and the full route. For the mirror, go from late January to March and accept a shorter itinerary. Our [best time to visit](/best-time-to-visit/) guide covers the Chilean side.
 
-For a short Chile-only stay, [multi-day Atacama packages](/multi-day-tours/) are the simpler comparison. Add Uyuni because you want the expedition and have time for it, not because the salt-flat name appears beside other San Pedro tours.
+If you are staying in Chile, look at the [multi-day Atacama packages](/multi-day-tours/) instead.
 
 ## Packing list
 
@@ -280,7 +283,7 @@ For a short Chile-only stay, [multi-day Atacama packages](/multi-day-tours/) are
 - Down jacket, thermal base layers, fleece, hat, gloves and a neck tube
 - Sunglasses, SPF 50 and lip balm; the UV is intense above 4,000 m
 - Swimsuit and quick-dry towel for Polques
-- At least a litre of water a day, plus a refillable bottle
+- At least a liter of water a day, plus a refillable bottle
 - Headlamp, a **power bank** (charging is limited and unreliable) and a plug adapter
 
 **Comfort and hygiene**
@@ -311,7 +314,7 @@ Do not book a flight or bus on the same afternoon your tour ends. Arrivals in Uy
 
 ## Doing it in reverse: Uyuni to San Pedro de Atacama
 
-This is the easier direction for altitude, and it is how most Bolivia-first travellers do it.
+This is the easier direction for altitude, and it is how most Bolivia-first travelers do it.
 
 - **Day 1 (from about 10:30):** the train cemetery, Colchani, the salt flat (flags, Dakar monument, Incahuasi in the dry season) and sunset on the salt. Salt hotel at about 3,650 m.
 - **Day 2:** the San Juan and Alota area, the Ollagüe viewpoint, the high lagoons, Árbol de Piedra and Laguna Colorada. Refuge at about 4,300 m.
@@ -321,26 +324,10 @@ This is the easier direction for altitude, and it is how most Bolivia-first trav
 
 Once you arrive, see [where to stay in San Pedro](/where-to-stay/), [things to do in San Pedro](/things-to-do/) and our [Valle de la Luna guide](/moon-valley-tours/), and book a [stargazing tour](/stargazing-tours/) for your first clear night.
 
-## Alternatives to the three-day tour
+## Other ways to see the Uyuni salt flat {#alternatives}
 
 | Alternative | Who it suits | Trade-off |
 |---|---|---|
 | **Fly to Uyuni and take a one-day tour**, such as the {{< viator-link path="Uyuni/Day-Trip-to-Uyuni-Salt-Flats/d22256-40568P1" >}}Day Trip to Uyuni Salt Flats on Viator (from about US$130, 4.2/5 from 600+ reviews){{< /viator-link >}} | Short on time; only want the salt flat | You miss the lagoons, geysers and flamingos |
 | **The Tupiza to Uyuni four-day route** | Coming from Argentina; want fewer crowds and red-rock canyons | Longer, and it starts in southern Bolivia |
-| **Private or luxury**, such as {{< hotel-link "kachi_lodge" >}}Kachi Lodge{{< /hotel-link >}} or a private 4x4 with an English-speaking guide | Comfort-first travellers | Many times the price of a shared seat |
-| **The direct bus from San Pedro to Uyuni** | Pure transport, on a budget | It crosses at Ollagüe, not through the reserve, so you skip the highlights |
-| **Atacama day trips only** | No Bolivia this time | See our [San Pedro tours compared](/tours/) |
-
-## Common complaints and how to avoid them
-
-| Complaint | Prevention |
-|---|---|
-| Drunk or reckless driver | Use the checklist above, check recent reviews, refuse to ride and call the office |
-| Freezing night 1 | Bring or rent a −10 °C bag, pay for a private room and sleep in a hat |
-| Running out of cash | Carry more bolivianos than the fee list adds up to, plus US$50; there are no ATMs after the border |
-| Surprise fees | Get the exclusions in writing before you pay |
-| Moved into another company's car | Normal in the industry; insist the vehicle meets your operator's standards |
-| Stranded by a border closure | Book flexible onward travel and ask about the closure policy |
-| Bland food | Pack snacks and flag dietary needs at booking |
-| Missed Incahuasi in the wet season | Expect it, and choose the dry season if it matters to you |
-| Missing onward bus tickets at the border (reverse direction) | Get the tickets or vouchers in hand before day 3 |
+| **Private or luxury**, such as Kachi Lodge or a private 4x4 with an English-speaking guide | Comfort-first travelers | Many times the price of a shared seat |

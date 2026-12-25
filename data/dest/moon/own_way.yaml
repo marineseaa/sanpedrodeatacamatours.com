@@ -1,0 +1,14 @@
+# facts-main.md section 2 (valledelaluna.com home and shop, CONAF; read 25 Dec 2026). Last entry conflict 16:00 (shop) / 17:00 (home): use 16:00 as safe.
+id: "without-a-tour"
+overline: "On Your Own"
+title: "Getting to Valle de la Luna Without a Tour"
+subtitle: "The entrance is 8 miles (13 km) west of San Pedro. You can drive or cycle in, but nobody can enter on foot. Prices and hours were checked on December 25, 2026."
+columns: ["How to get there", "Time each way", "You can enter", "Good to know"]
+rows:
+  - ["By car", "About 15 minutes", "From 09:00, September to March; from 08:00, April to August", "A normal car can manage the gravel. The speed limit inside is 20 km/h."]
+  - ["By bike", "8 miles (13 km), often into the wind on the way back", "Until 11:00", "Carry two to three liters of water each. You can't buy any inside."]
+  - ["Shared tour", "About 4 hours in all", "In the afternoon", "Some tours include the ticket and hotel pickup, so [compare them](#comparison)."]
+notes:
+  - "**Ticket:** CLP 10,800 per adult and CLP 5,400 for students and seniors. Children under 11 go free. Buy it on [valledelaluna.com](https://valledelaluna.com/) at least one day ahead."
+  - "**Last entry:** the ticket shop says 16:00 and the home page says 17:00 for September to March. Plan to arrive by 15:30 to be safe."
+  - "**Sunset:** the big dune closes at 17:00, so in summer you can't see the sunset from inside the valley on your own."

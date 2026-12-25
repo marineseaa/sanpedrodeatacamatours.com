@@ -1,0 +1,46 @@
+overline: How the Day Runs
+title: 'Cerro Toco Climb from San Pedro: Step by Step'
+narrative: The company lists seven hours in all. The time on the mountain depends on your group.
+summary:
+- metric: 7 hours
+  label: Pickup to drop-off
+- metric: About 1.75 km
+  label: Walk each way
+- metric: About 410 m
+  label: Climb from the top parking area
+- metric: 4 hours
+  label: On the mountain
+stops:
+- time: Morning
+  label: Pickup in San Pedro
+  body: A 4x4 takes you up the paved border road and then a gravel track.
+  stay: About 1 hour 30 minutes
+  tip: Drink water on the way, even if you don't feel thirsty.
+- time: Start of the walk
+  label: Old sulfur mine
+  body: You put on warm clothes and start at 5,000 to 5,200 m.
+  stay: ''
+  tip: Start slower than feels natural.
+- time: The climb
+  label: Walk to the summit
+  body: The path climbs steadily over loose stones, sometimes with ice or snow.
+  stay: About 2 hours
+  tip: Breathe deeply and take a short pause every few minutes.
+- time: At the top
+  label: 5,604 m
+  body: You look out to Licancabur, Bolivia and the plateau with the ALMA telescopes.
+  stay: Short
+  tip: Take your photos quickly, because hands get cold fast.
+- time: Early afternoon
+  label: Down and back to town
+  body: The way down is quick, and then you drive back to town.
+  stay: ''
+  tip: Keep the afternoon free.
+packTitle: Pack for Cerro Toco
+pack:
+- Hiking boots
+- Thermal base layer
+- Windproof jacket
+- Warm hat
+- Sunglasses and SPF 50
+- 2 liters of water

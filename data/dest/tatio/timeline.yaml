@@ -1,0 +1,41 @@
+overline: How the Morning Runs
+title: 'El Tatio Tour from San Pedro: Hour by Hour'
+narrative: Times are approximate. The company confirms your exact pickup time the day before.
+summary:
+- metric: 6 hours
+  label: San Pedro to San Pedro
+- metric: About 90 km
+  label: Each way
+- metric: About 4,300 m
+  label: Highest stop
+- metric: Around midday
+  label: Back in town
+stops:
+- time: 04:30 to 05:10
+  label: Hotel pickup
+  body: A van collects you in central San Pedro, and most people sleep on the way up.
+  stay: ''
+  tip: Set your clothes out the night before.
+- time: Around sunrise
+  label: Walk among the geysers
+  body: The guide leads you along marked paths while the steam is at its thickest.
+  stay: ''
+  tip: Keep your phone in an inside pocket, because the cold drains the battery.
+- time: After the walk
+  label: Breakfast
+  body: Breakfast is in the price. Ask the company where it serves it, because food isn't allowed inside the park.
+  stay: ''
+  tip: Eat lightly if the height makes you feel sick.
+- time: Late morning
+  label: The way back
+  body: You see the mountains in daylight, and vicuñas or flamingos if you are lucky.
+  stay: ''
+  tip: Take off layers as it warms up.
+packTitle: Pack for El Tatio
+pack:
+- Warm hat and gloves
+- Insulated jacket
+- Thermal base layer
+- Closed shoes and wool socks
+- Sunglasses and sunscreen
+- Water

@@ -1,60 +1,29 @@
 ---
 title: 'Best of Atacama: 4 Tours in 3 Days | Combo — Tour Details'
 h1: Four Atacama Tours in Three Days
-description: One reservation for El Tatio, Piedras Rojas and the Altiplanic Lagoons, Moon Valley and Baltinache. The operator coordinates the order.
+description: 'Four classic Atacama trips in three days with one company: Valle de la Luna, the high lagoons, El Tatio and Baltinache.'
 url: /tours/atacama-four-tours-three-days/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_atacama_four_tours_three_days
+lastmod: '2026-12-25'
 type: tour
 tourId: '374134'
 hubGroup: around
 ---
 
-One reservation for El Tatio, Piedras Rojas and the Altiplanic Lagoons, Moon Valley and Baltinache. The operator coordinates the order. Not an all-inclusive holiday. Stargazing, lodging and airport transfers are not listed as included. Baltinache floating suspended.
+This package puts four trips into one booking: Valle de la Luna, Piedras Rojas with the Altiplanic Lagoons, El Tatio and Baltinache. One company runs all four and tells you which day each trip takes place.
 
-## Four named excursions coordinated over three days
+## Is the package cheaper than separate tours?
 
-The four excursions are Moon Valley, Piedras Rojas and the highland lagoons, El Tatio, and Baltinache. This can simplify arranging several operators, but it is a sightseeing package rather than a holiday with accommodation, airport transfers and every ticket included.
+No. When we added the entry fees, the same four trips cost less one by one. You pay more for the convenience of a single booking. Our [price guide](/san-pedro-de-atacama-tours-cost/) shows the sums.
 
-The listing includes the Moon Valley, Chaxa, highland-lagoon and Piedras Rojas admission (checked November 2026). El Tatio (CLP 15,000) and Baltinache (CLP 6,000) admission remain separate. Booked one by one, the same operator's four tours with their fees included cost less in total; our [tour prices guide](/san-pedro-de-atacama-tours-cost/) shows the sums. Check the final written total and ask how the Baltinache water-access suspension affects your itinerary.
+Entry is included for Valle de la Luna, Piedras Rojas, the lagoons and Chaxa. You still pay for El Tatio (CLP 15,000) and Baltinache. You also arrange your own hotel, airport transfer and stargazing.
 
-## What the advertised price covers
+## Ask for the order of the days
 
-### Included in the checked listing
+Two of the trips go above 4,000 m. Ask the company to put Valle de la Luna or Baltinache first, and El Tatio or Piedras Rojas last. If you arrive the day before the package starts, tell them, because you need time to get used to the height.
 
-- Four excursions
-- Bilingual guide
-- Urban accommodation pickup
-- Meals as described
-- Moon Valley, Chaxa, highland lagoons and Piedras Rojas entry
+## Who shouldn't book it?
 
-### Budget separately
+El Tatio doesn't accept children under 8, and this company takes children from 9 on that trip. The package also isn't suitable for pregnant women, wheelchair users, or people with heart or breathing problems or high blood pressure.
 
-- El Tatio and Baltinache entry
-- Accommodation
-- Hotel return transfers as listed
-
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
-
-## Meeting point and return
-
-Urban San Pedro pickup only. The operator contacts you via WhatsApp to allocate departure days.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-Request the sequence before booking flights or a separate astronomy tour. This package does not include stargazing. Its generic child-age wording is less restrictive than the separate El Tatio rule, so obtain eligibility confirmation for the full route rather than relying on the package’s headline age field.
-
-## Eligibility and details to confirm
-
-The generic panel says under-7s, but the El Tatio note prohibits under-9s. Pregnancy, heart/respiratory problems, high blood pressure and wheelchair use are excluded.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/san-pedro-de-atacama-3-day-activity-combo-with-4-tours-t374134/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/multi-day-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+Swimming at Baltinache is suspended, so that trip is only for the view at the moment. See the other [multi-day tours](/multi-day-tours/) if you would rather swap it for something else.

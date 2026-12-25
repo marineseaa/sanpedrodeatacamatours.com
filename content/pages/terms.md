@@ -16,7 +16,7 @@ We are not the operator or booking platform. Reservations, payments, cancellatio
 
 ## Itineraries and safety
 
-Suggested itineraries are editorial recommendations, not guarantees of weather, access, acclimatisation or connection times. Follow local instructions and reserve rules. Seek qualified medical advice for personal health questions, particularly before travelling to high altitude.
+Suggested itineraries are editorial recommendations, not guarantees of weather, access, acclimatization or connection times. Follow local instructions and reserve rules. Seek qualified medical advice for personal health questions, particularly before traveling to high altitude.
 
 ## Prices, ratings and photographs
 
@@ -24,6 +24,6 @@ Displayed prices are rounded snapshots in the stated currency, not live quotes. 
 
 ## Content use
 
-You may use these pages to plan your own trip. Rights in third-party photographs, product names and quoted or summarised source material remain with their respective owners.
+You may use these pages to plan your own trip. Rights in third-party photographs, product names and quoted or summarized source material remain with their respective owners.
 
 Last updated: 9 October 2026.

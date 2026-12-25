@@ -1,0 +1,20 @@
+overline: Good to Know
+title: Before You Climb Cerro Toco
+subtitle: What experienced walkers often forget at this height.
+items:
+- title: Turning back is normal
+  body: The company says that reaching the top depends on how your body reacts.
+  tip: Decide before you start that you will tell the guide about any headache or dizziness.
+  source: listing 983965
+- title: Skip alcohol the day before
+  body: It makes you dehydrated and can hide early symptoms.
+  tip: Drink plenty of water and eat a light breakfast.
+  source: listing 983965
+- title: Dates are limited
+  body: On December 25, 2026, the first free date we saw was January 26, 2027.
+  tip: Book the climb first and plan the lower trips around it.
+  source: record nextAvailableDate
+- title: The sun is fierce
+  body: At this height, sunlight is much stronger, and snow reflects it.
+  tip: Wear dark sunglasses and SPF 50, also under your chin.
+  source: altitude table WHO; facts-new.md 3

@@ -42,11 +42,11 @@ Many holiday visitors also add the striped hills of Rainbow Valley, a float at L
 
 ## What Christmas is like in San Pedro de Atacama
 
-Picture sandy lanes and adobe walls, not Christmas markets. San Pedro is a small desert town with restaurants, guesthouses, tour offices and a compact historic centre. Its draw over the holidays is the landscape beyond town: the creased rocks of Valle de la Luna, the white sweep of the Salar de Atacama and the high lagoons below the volcanoes.
+Picture sandy lanes and adobe walls, not Christmas markets. San Pedro is a small desert town with restaurants, guesthouses, tour offices and a compact historic center. Its draw over the holidays is the landscape beyond town: the creased rocks of Valle de la Luna, the white sweep of the Salar de Atacama and the high lagoons below the volcanoes.
 
 <figure class="editorial-figure"><img src="/images/atacama-valley-1200w.webp" srcset="/images/atacama-valley-800w.webp 800w, /images/atacama-valley-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Sheer red sandstone cliffs above a dirt track and sand in Valle de la Luna under a clear sky"><figcaption>Red sandstone cliffs in Valle de la Luna, the low-altitude trip that fits best around Christmas</figcaption></figure>
 
-There is no large public Christmas festival or published town-wide programme for 2026 to plan around. Services, dinners and small local events tend to be announced close to the date. If a Christmas Eve Mass matters to you, ask in town about the arrangements at the Iglesia de San Pedro, the whitewashed adobe church on the main square, and don't count on a service time you found online.
+There is no large public Christmas festival or published town-wide program for 2026 to plan around. Services, dinners and small local events tend to be announced close to the date. If a Christmas Eve Mass matters to you, ask in town about the arrangements at the Iglesia de San Pedro, the whitewashed adobe church on the main square, and don't count on a service time you found online.
 
 Christmas Eve, *Nochebuena*, is the main family evening of the holiday in Chile. If you want a festive dinner, reserve a hotel restaurant or a local restaurant that confirms a Christmas service; tables are hard to find late on 24 December.
 
@@ -76,12 +76,12 @@ On a short holiday visit, pick two or three trips you care most about. Here's ho
 
 | Trip | Why go | Christmas planning issue | Best for | Our pick |
 |---|---|---|---|---|
-| [Valle de la Luna](/moon-valley-tours/) | Sculpted rock, desert colour and late-afternoon light | Book a date-specific ticket or tour; confirm access | First-time visitors, short stays | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 420+ reviews){{< /gyg-link >}} |
-| [El Tatio geysers](/el-tatio-geysers-tours/) | Steam columns over a high volcanic field at sunrise | Pickup before dawn; about 4,300 m; some operators skip 25 December | Acclimatised visitors who can face a 04:30 start | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise with breakfast (4.7/5 from 1,150+ reviews){{< /gyg-link >}} |
-| [Piedras Rojas and Altiplanic Lagoons](/piedras-rojas-tours/) | Red rock, turquoise water and volcanoes | Long day above 4,000 m; road and weather conditions matter | A full free day later in the trip | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar full-day tour (4.7/5 from 880+ reviews){{< /gyg-link >}} |
-| Salar de Atacama and Laguna Chaxa | Salt-flat scenery and flamingos | Entry and access rules can change | Wildlife watchers and photographers | {{< gyg-link tour="632997" >}}Triple tour: Red Stones, Highland Lagoons and Chaxa (4.8/5 from 340+ reviews){{< /gyg-link >}} |
-| [Puritama hot springs](/puritama-hot-springs-tours/) | Warm pools in a canyon, a slower outing | Limited capacity and timed slots; check holiday entry | A rest day between long trips | {{< gyg-link tour="832294" >}}Puritama Hot Springs thermal bath transfer (5.0/5, only 1 review so far){{< /gyg-link >}} |
-| [Stargazing](/stargazing-tours/) | Telescopes, an astronomy guide and very dark skies on moonless nights | Full Moon over Christmas 2026; some operators close | Astronomy fans who can choose their dates | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 870+ reviews){{< /gyg-link >}} |
+| [Valle de la Luna](/moon-valley-tours/) | Sculpted rock, desert color and late-afternoon light | Book a date-specific ticket or tour; confirm access | First-time visitors, short stays | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 450+ reviews){{< /gyg-link >}} |
+| [El Tatio geysers](/el-tatio-geysers-tours/) | Steam columns over a high volcanic field at sunrise | Pickup before dawn; about 4,300 m; some operators skip 25 December | Acclimatized visitors who can face a 04:30 start | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise with breakfast (4.7/5 from 1,200+ reviews){{< /gyg-link >}} |
+| [Piedras Rojas and Altiplanic Lagoons](/piedras-rojas-tours/) | Red rock, turquoise water and volcanoes | Long day above 4,000 m; road and weather conditions matter | A full free day later in the trip | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar full-day tour (4.8/5 from 910+ reviews){{< /gyg-link >}} |
+| Salar de Atacama and Laguna Chaxa | Salt-flat scenery and flamingos | Entry and access rules can change | Wildlife watchers and photographers | {{< gyg-link tour="632997" >}}Triple tour: Red Stones, Highland Lagoons and Chaxa (4.8/5 from 370+ reviews){{< /gyg-link >}} |
+| [Puritama hot springs](/puritama-hot-springs-tours/) | Warm pools in a canyon, a slower outing | Limited capacity and timed slots; check holiday entry | A rest day between long trips | {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} |
+| [Stargazing](/stargazing-tours/) | Telescopes, an astronomy guide and very dark skies on moonless nights | Full Moon over Christmas 2026; some operators close | Astronomy fans who can choose their dates | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
 
 Inclusions and entry fees differ from tour to tour, so check what the option you pick covers before you choose a date. The Puritama listing has only one review so far, so read its inclusions closely.
 
@@ -89,17 +89,17 @@ Inclusions and entry fees differ from tour to tour, so check what the option you
 
 Valle de la Luna is the easiest of the classic Atacama trips to fit into a short stay. You see dunes, salt-crusted formations and rocky ridges without the altitude of El Tatio or the highland lagoons, and an afternoon tour keeps you out of a vehicle for most of the day. The {{< gyg-link tour="466455" >}}shared Valle de la Luna sunset tour{{< /gyg-link >}} handles the timed entry and the return transport; our [Valle de la Luna tour comparison](/moon-valley-tours/) covers the other formats.
 
-The valley belongs to the Los Flamencos National Reserve, which sells timed entry tickets. A tour booking and the park ticket are not always the same purchase, so check what is included. Before you count on a visit on 24 or 25 December, check the date on the <a href="https://reservanacionallosflamencos.cl/acceso-boletos-entradas/" target="_blank" rel="noopener">reserve's official ticket page</a>.
+The valley belongs to the Los Flamencos National Reserve, which sells timed entry tickets. A tour booking and the park ticket are not always the same purchase, so check what is included. Before you count on a visit on 24 or 25 December, check the date on the <a href="https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/" target="_blank" rel="noopener">parks service page for the reserve</a>.
 
 ### Piedras Rojas and the Altiplanic Lagoons for a full free day
 
-If you have a whole day, this trip gives you the biggest scenery around San Pedro. Don't squeeze it into your arrival day: it means a lot of driving, time above 4,000 metres and mountain weather that can change in an hour. Book it after a couple of nights in town, and keep a spare day in case a road or reserve sector closes. The {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch; the {{< gyg-link tour="632997" >}}triple tour with Laguna Chaxa{{< /gyg-link >}} adds the flamingos on the salt flat.
+If you have a whole day, this trip gives you the biggest scenery around San Pedro. Don't squeeze it into your arrival day: it means a lot of driving, time above 4,000 meters and mountain weather that can change in an hour. Book it after a couple of nights in town, and keep a spare day in case a road or reserve sector closes. The {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip{{< /gyg-link >}} includes breakfast and lunch; the {{< gyg-link tour="632997" >}}triple tour with Laguna Chaxa{{< /gyg-link >}} adds the flamingos on the salt flat.
 
-<figure class="editorial-figure"><img src="/images/piedras-rojas-red-rocks-1200w.webp" srcset="/images/piedras-rojas-red-rocks-800w.webp 800w, /images/piedras-rojas-red-rocks-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="675" loading="lazy" decoding="async" alt="Rounded red rocks with salt-filled hollows beside a pale salt lake and brown mountains at Piedras Rojas"><figcaption>The red rocks and salt lake at Piedras Rojas, a full-day trip above 4,000 metres</figcaption></figure>
+<figure class="editorial-figure"><img src="/images/piedras-rojas-red-rocks-1200w.webp" srcset="/images/piedras-rojas-red-rocks-800w.webp 800w, /images/piedras-rojas-red-rocks-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="675" loading="lazy" decoding="async" alt="Rounded red rocks with salt-filled hollows beside a pale salt lake and brown mountains at Piedras Rojas"><figcaption>The red rocks and salt lake at Piedras Rojas, a full-day trip above 4,000 meters</figcaption></figure>
 
 ### El Tatio at sunrise
 
-The geyser field sits at about 4,300 metres, far above San Pedro's 2,400 metres. Pickup is at about 04:30, and dawn is below freezing even in midsummer, so wear a warm jacket, a hat and gloves. Don't book it as your first trip after flying in from sea level, and if you have a heart or breathing condition, ask a doctor before you go to altitude; our [altitude guide](/altitude/) explains how to pace the trip. The {{< gyg-link tour="345946" >}}El Tatio sunrise tour{{< /gyg-link >}} includes breakfast at the geysers.
+The geyser field sits at about 4,300 meters, far above San Pedro's 2,400 meters. Pickup is at about 04:30, and dawn is below freezing even in midsummer, so wear a warm jacket, a hat and gloves. Don't book it as your first trip after flying in from sea level, and if you have a heart or breathing condition, ask a doctor before you go to altitude; our [altitude guide](/altitude/) explains how to pace the trip. The {{< gyg-link tour="345946" >}}El Tatio sunrise tour{{< /gyg-link >}} includes breakfast.
 
 ### Hot springs or a day in town
 
@@ -109,11 +109,11 @@ A booked visit to the Puritama pools breaks up the long vehicle days; compare th
 
 San Pedro is famous for its night sky, but **Christmas 2026 is a poor date for a dark-sky tour focused on the Milky Way**. The <a href="https://www.timeanddate.com/moon/phases/chile/santiago" target="_blank" rel="noopener">Moon is full on Wednesday 23 December 2026</a>, and its light on 24 and 25 December washes out faint stars and deep-sky objects even when the sky is clear.
 
-A telescope session can still be enjoyable. The Moon and the bright planets make good telescope targets, and some operators run a Moon-focused programme on bright nights. If seeing the Milky Way with your own eyes or photographing a dark star field is the goal, travel nearer the new Moon on 8 December.
+A telescope session can still be enjoyable. The Moon and the bright planets make good telescope targets, and some operators run a Moon-focused program on bright nights. If seeing the Milky Way with your own eyes or photographing a dark star field is the goal, travel nearer the new Moon on 8 December.
 
 Cloud is the second issue: late December is the start of the season when cloud builds over the Altiplano. A good operator explains how cloud, moonlight and cancellations affect its session, and doesn't promise clear skies.
 
-Ask whether the tour runs on your exact date, whether it is a dark-sky or a Moon session, and what happens if cloud stops the observing. The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and the {{< gyg-link tour="209091" >}}Atacama: Stargazing and Andean Astronomy with Wine (4.7/5 from 820+ reviews){{< /gyg-link >}} both run in summer; our [stargazing tour comparison](/stargazing-tours/) explains the different styles.
+Ask whether the tour runs on your exact date, whether it is a dark-sky or a Moon session, and what happens if cloud stops the observing. The {{< gyg-link tour="542449" >}}San Pedro stargazing experience{{< /gyg-link >}} and the {{< gyg-link tour="209091" >}}Atacama: Stargazing and Andean Astronomy with Wine (4.7/5 from 840+ reviews){{< /gyg-link >}} both run in summer; our [stargazing tour comparison](/stargazing-tours/) explains the different styles.
 
 ## Christmas Eve and Christmas Day dinner
 
@@ -136,7 +136,7 @@ For the rest of your stay, see our [San Pedro de Atacama restaurant guide](/best
 
 Most visitors fly into El Loa Airport (CJC) in Calama and continue by shared shuttle or private transfer. Allow about 1.5 hours for the road journey, plus waiting for other passengers and hotel drop-offs.
 
-Over Christmas, shuttle timetables change. Some companies run restricted hours on 24, 25 and [31 December and 1 January](/new-years-eve-san-pedro-de-atacama/), some shared departures need a minimum number of passengers, and at least one company doesn't run its regular airport service on 25 December. Book a confirmed transfer for your flight time; don't count on a shuttle waiting when you land. The shared {{< gyg-link tour="190838" >}}Calama Airport transfer to and from San Pedro de Atacama (4.6/5 from 900+ reviews){{< /gyg-link >}} lets you pick the date first, and our [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) compares the options.
+Over Christmas, shuttle timetables change. Some companies run restricted hours on 24, 25 and [31 December and 1 January](/new-years-eve-san-pedro-de-atacama/), some shared departures need a minimum number of passengers, and at least one company doesn't run its regular airport service on 25 December. Book a confirmed transfer for your flight time; don't count on a shuttle waiting when you land. The shared {{< gyg-link tour="190838" >}}Calama Airport transfer to and from San Pedro de Atacama (4.6/5 from 950+ reviews){{< /gyg-link >}} lets you pick the date first, and our [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) compares the options.
 
 If you land on the evening of 24 December or on Christmas Day, a private transfer can be the safer choice, especially for a family, a late flight or a room outside the central pickup area. Ask for the driver's meeting instructions, the flight-delay policy and an emergency phone number before you travel.
 
@@ -148,7 +148,7 @@ From late December to about March, the <a href="https://chile.travel/en/blog/san
 
 <figure class="editorial-figure"><img src="/images/atacama-highlands-1200w.webp" srcset="/images/atacama-highlands-800w.webp 800w, /images/atacama-highlands-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Vicuñas on a pale highland plain below a snow-streaked volcano with clouds gathering overhead"><figcaption>Clouds gathering over a volcano on the Altiplano, where summer storms can close highland roads</figcaption></figure>
 
-**Pack for two climates.** For the day: a breathable shirt, sun hat, high-factor sunscreen, sunglasses and a refillable water bottle. For sunrise and mountain trips: a fleece or insulated layer, a windproof jacket and gloves. Add sturdy shoes and a small daypack, and don't trust a phone forecast for "San Pedro" to tell you what it will feel like above 4,000 metres. Our [packing list](/what-to-pack/) has the full kit.
+**Pack for two climates.** For the day: a breathable shirt, sun hat, high-factor sunscreen, sunglasses and a refillable water bottle. For sunrise and mountain trips: a fleece or insulated layer, a windproof jacket and gloves. Add sturdy shoes and a small daypack, and don't trust a phone forecast for "San Pedro" to tell you what it will feel like above 4,000 meters. Our [packing list](/what-to-pack/) has the full kit.
 
 ## A four-day Christmas plan
 
@@ -159,7 +159,7 @@ This sample plan assumes you arrive on Wednesday 23 December 2026 and leave on S
 | Wed 23 Dec | Fly to Calama, take a confirmed transfer to San Pedro, settle in, eat early | An easy arrival day with no high-altitude trip |
 | Thu 24 Dec | An afternoon Valle de la Luna tour if the operator confirms holiday service; a reserved Christmas Eve dinner | A classic landscape without a tiring full day |
 | Fri 25 Dec | Keep it open: a confirmed low-altitude tour, time in town, or rest and dinner at your hotel | You don't depend on services that may be closed |
-| Sat 26 Dec | Full day at Piedras Rojas and the Altiplanic Lagoons, or El Tatio at sunrise, if you have acclimatised and the roads are open | One big highland trip after two gentler days |
+| Sat 26 Dec | Full day at Piedras Rojas and the Altiplanic Lagoons, or El Tatio at sunrise, if you have acclimatized and the roads are open | One big highland trip after two gentler days |
 | Sun 27 Dec | Breakfast and a prebooked transfer to Calama Airport | No tight tour connection before your flight |
 
 Want both El Tatio and Piedras Rojas? Add a fifth night. Want the darkest stargazing? The full Moon makes these dates a poor choice for faint stars, so pick a Moon-focused session or travel earlier in December. Our [December guide](/san-pedro-de-atacama-december/) covers the whole month, and the [tour order guide](/atacama-tour-order/) explains how to sequence trips by altitude.
@@ -168,9 +168,9 @@ Want both El Tatio and Piedras Rojas? Add a fifth night. Want the darkest starga
 
 Don't build the stay around a non-refundable Christmas Day excursion. Book the airport transfer first, then confirm one main outing and one meal. If neither day offers the tour you want most, move the stay by a day or add a night.
 
-### If you're travelling with children
+### If you're traveling with children
 
-Choose shorter drives and easier walking. Check the minimum age on the exact tour listing: El Tatio admits children from age 9 under the park rule, and high-altitude trips can be hard on young children. Bring more water and snacks than on a city sightseeing day, and ask whether the restaurant or hotel has a children's Christmas menu.
+Choose shorter drives and easier walking. Check the minimum age on the exact tour listing: El Tatio admits children from age 8 under the park rule, and some tours set a higher age, and high-altitude trips can be hard on young children. Bring more water and snacks than on a city sightseeing day, and ask whether the restaurant or hotel has a children's Christmas menu.
 
 ## What Christmas in the Atacama costs
 
@@ -200,6 +200,6 @@ You save the most by avoiding last-minute changes. Confirm your transport and th
 
 **Go at Christmas if** the landscapes are the main reason for the trip, you can book ahead, and you have enough days to absorb a quiet holiday or a weather change.
 
-**Pick other dates if** the darkest possible sky is your main goal, the whole trip depends on one excursion running on 25 December, or you want a full programme of festive events.
+**Pick other dates if** the darkest possible sky is your main goal, the whole trip depends on one excursion running on 25 December, or you want a full program of festive events.
 
 San Pedro is an unusual place to spend Christmas, because you plan your days around the desert and its weather, not around holiday events. Confirm your transfer, your main trip and your Christmas Eve table early, leave the highland days a little room, and check your exact dates with each operator, because holiday schedules change from year to year.

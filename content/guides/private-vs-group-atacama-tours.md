@@ -16,26 +16,26 @@ ogImage: /images/private-vs-group-atacama-tours-og.jpg
 navTitle: Private vs group tours
 ---
 
-Book shared tours if you are travelling alone or as a couple, and save the money for another trip. A private tour starts to pay off for a family or group of four, above all on the long Piedras Rojas day, or when photography, a particular guide language or your own pace matters to you. Private does not mean unrestricted. Park entry times, road closures, altitude and reserve rules apply to every vehicle.
+Book shared tours if you are traveling alone or as a couple, and save the money for another trip. A private tour starts to pay off for a family or group of four, above all on the long Piedras Rojas day, or when photography, a particular guide language or your own pace matters to you. Private does not mean unrestricted. Park entry times, road closures, altitude and reserve rules apply to every vehicle.
 
 <!--more-->
 
-San Pedro de Atacama is a small desert village, but the places you visit from it spread across a wide range of altitudes. You can spend an afternoon walking among the salt-and-clay ridges of Valle de la Luna, leave before dawn for the steaming vents of El Tatio at about 4,300 metres, or spend a full day climbing into the Andes to blue lagoons below volcanoes. Most visitors book a guided trip for each of these. The choice comes down to how much independence you want to pay for.
+San Pedro de Atacama is a small desert village, but the places you visit from it spread across a wide range of altitudes. You can spend an afternoon walking among the salt-and-clay ridges of Valle de la Luna, leave before dawn for the steaming vents of El Tatio at about 4,300 meters, or spend a full day climbing into the Andes to blue lagoons below volcanoes. Most visitors book a guided trip for each of these. The choice comes down to how much independence you want to pay for.
 
 Before you pay a premium for things you will not use, or book the cheapest seat and find that entrance fees, a long round of hotel pickups and a full vehicle were not what you expected, compare the two on the points below.
 
-**In short:** choose shared for a first visit on a budget, for the short trips close to town and if you like meeting other travellers. Consider private when you are four or more, travel with children or someone with limited mobility, have a serious photography interest, or want a particular stop or pace. Before paying, get an all-in written quote for your exact date and party size.
+**In short:** choose shared for a first visit on a budget, for the short trips close to town and if you like meeting other travelers. Consider private when you are four or more, travel with children or someone with limited mobility, have a serious photography interest, or want a particular stop or pace. Before paying, get an all-in written quote for your exact date and party size.
 
 ## Private vs shared Atacama tours compared
 
 | Question | Shared or group tour | Private tour |
 |---|---|---|
-| Who is in the vehicle? | Other paying travellers | Your party, usually with a guide and driver of your own |
+| Who is in the vehicle? | Other paying travelers | Your party, usually with a guide and driver of your own |
 | How is it priced? | Usually per person | Often per vehicle or party, sometimes per person |
-| Best for | Solo travellers, couples and anyone watching the budget | Families, groups, photographers and travellers who need their own pace |
+| Best for | Solo travelers, couples and anyone watching the budget | Families, groups, photographers and travelers who need their own pace |
 | Pickup | A set meeting point or hotel pickup in central San Pedro | Usually more adaptable, but confirm the exact address |
 | Departure and return | Fixed, or within a narrow window | Can move within park hours and the operator's limits |
-| Time at stops | Shared between the group's interests | Can favour the stops you most want to see |
+| Time at stops | Shared between the group's interests | Can favor the stops you most want to see |
 | Entrance fees | Often extra | Also often extra: never assume they are included |
 | Meals | Depends on the listing | Depends on the quote |
 | Language | May be bilingual or multilingual | You can ask for a guide in your language; get it confirmed |
@@ -50,20 +50,20 @@ Several of the trips around San Pedro work well in a group whichever way you tak
 
 ## How much more does a private tour cost?
 
-Divide the total price by the number of people travelling before you compare it with a per-seat fare. Two listings checked on 25 November 2026 show the pattern for Valle de la Luna. The {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$35 per person, 4.7/5 from 400+ reviews){{< /gyg-link >}} is sold per seat. The {{< viator-link path="San-Pedro-de-Atacama/Private-tours-in-San-Pedro-de-Atacama-enjoy-the-people-you-love/d5499-212507P2" >}}Private Tour to Valle de la Luna on Viator (from US$420 for up to four, 4.8/5 from 40+ reviews){{< /viator-link >}} is priced per vehicle, takes about four hours and leaves the entrance fee out. The two are different products with different inclusions, so treat this as a guide to the maths and get a quote for your own date.
+Divide the total price by the number of people traveling before you compare it with a per-seat fare. Two listings checked on 25 November 2026 show the pattern for Valle de la Luna. The {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$36 per person, 4.6/5 from 450+ reviews){{< /gyg-link >}} is sold per seat. The {{< viator-link path="San-Pedro-de-Atacama/Private-tours-in-San-Pedro-de-Atacama-enjoy-the-people-you-love/d5499-212507P2" >}}Private Tour to Valle de la Luna on Viator (from US$420 for up to four, 4.8/5 from 40+ reviews){{< /viator-link >}} is priced per vehicle, takes about four hours and leaves the entrance fee out. The two are different products with different inclusions, so treat this as a guide to the maths and get a quote for your own date.
 
-| Number travelling | Shared, from US$35 per person | Private, from US$420 per vehicle | Private cost per person |
+| Number traveling | Shared, from US$36 per person | Private, from US$420 per vehicle | Private cost per person |
 |---:|---:|---:|---:|
-| 1 | US$35 | US$420 | US$420 |
-| 2 | US$70 | US$420 | US$210 |
-| 3 | US$105 | US$420 | US$140 |
-| 4 | US$140 | US$420 | US$105 |
+| 1 | US$36 | US$420 | US$420 |
+| 2 | US$72 | US$420 | US$210 |
+| 3 | US$108 | US$420 | US$140 |
+| 4 | US$144 | US$420 | US$105 |
 
-*Starting prices checked on 25 November 2026, before the Valle de la Luna entry fee of CLP 10,800 (about US$11) per person. Prices change with the date and option.*
+*Starting prices checked on December 25, 2026 (shared) and November 25, 2026 (private), before the Valle de la Luna entry fee of CLP 10,800 (about US$11) per person. Prices change with the date and option.*
 
 For a party of four, the private trip still costs about US$70 more per person. For some families a vehicle and guide of their own are worth that. For two people, the same booking costs six times the shared fare. Independent guides on ToursByLocals listed private Valle de la Luna trips at US$286–440 per party in late November 2026; the lowest of those takes up to five people, which comes to under US$60 each for a party of five.
 
-Full-day private tours cost more. The {{< viator-link path="San-Pedro-de-Atacama/Day-Tour-to-Piedras-Rojas-and-Altiplanic-and-Chaxa-Lagoons/d5499-212507P8" >}}Private Fullday to Red Stones, High Plains and Chaxa on Viator (from US$700 for up to four, 5.0/5 from 65+ reviews){{< /viator-link >}} includes breakfast and lunch and leaves the park fees out. For four people that is about US$175 each, against about US$86 per person on the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 850+ reviews){{< /gyg-link >}}, where the park fees are also paid on top. ToursByLocals guides listed private El Tatio days at US$513–605 and private Piedras Rojas and lagoon days at US$528–605 per party, for up to three to five people. Compare any of these against a shared tour with the same route, meals, entrance tickets and guide language, not the cheapest tour that mentions the place. Our [tour prices guide](/san-pedro-de-atacama-tours-cost/) lists the shared fares and entry fees in full.
+Full-day private tours cost more. The {{< viator-link path="San-Pedro-de-Atacama/Day-Tour-to-Piedras-Rojas-and-Altiplanic-and-Chaxa-Lagoons/d5499-212507P8" >}}Private Fullday to Red Stones, High Plains and Chaxa on Viator (from US$700 for up to four, 5.0/5 from 65+ reviews){{< /viator-link >}} includes breakfast and lunch and leaves the park fees out. For four people that is about US$175 each, against about US$86 per person on the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}}, where the park fees are also paid on top. ToursByLocals guides listed private El Tatio days at US$513–605 and private Piedras Rojas and lagoon days at US$528–605 per party, for up to three to five people. Compare any of these against a shared tour with the same route, meals, entrance tickets and guide language, not the cheapest tour that mentions the place. Our [tour prices guide](/san-pedro-de-atacama-tours-cost/) lists the shared fares and entry fees in full.
 
 ### Six costs to check before you compare
 
@@ -80,7 +80,7 @@ If a price looks unusually low, ask what it leaves out. A low headline can end u
 
 ### Valle de la Luna: a shared tour is usually enough
 
-**Usual choice: a shared tour.** Valle de la Luna makes a good first afternoon: it is close to town, and most tours take about four hours. The salt formations, the dune viewpoints and the colours of the Cordillera de la Sal at sunset look the same from a private vehicle. Our [half-day tours guide](/san-pedro-de-atacama-half-day-tours/) compares it with the other short trips from town.
+**Usual choice: a shared tour.** Valle de la Luna makes a good first afternoon: it is close to town, and most tours take about four hours. The salt formations, the dune viewpoints and the colors of the Cordillera de la Sal at sunset look the same from a private vehicle. Our [half-day tours guide](/san-pedro-de-atacama-half-day-tours/) compares it with the other short trips from town.
 
 A private guide helps if you want to time stops for photography, hear the geology explained at length or set your own walking pace. Park opening hours, trails and access rules still apply to your visit, and a private booking cannot open a closed viewpoint.
 
@@ -90,9 +90,9 @@ See our [Valle de la Luna tours](/moon-valley-tours/) guide for the shared optio
 
 ### El Tatio geysers: a private tour buys comfort and attention, not a later start
 
-**Usual choice: shared for value, private for photographers or a party that wants its own guide.** El Tatio is a pre-dawn trip to a geothermal field at about 4,300 metres. A shared tour such as the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (from about US$79 per person, 4.7/5 from 1,150+ reviews){{< /gyg-link >}} gets everyone to the field for the early-morning steam, with breakfast on the checked listing.
+**Usual choice: shared for value, private for photographers or a party that wants its own guide.** El Tatio is a pre-dawn trip to a geothermal field at about 4,300 meters. A shared tour such as the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (from about US$78 per person, 4.7/5 from 1,200+ reviews){{< /gyg-link >}} gets everyone to the field for the early-morning steam, with breakfast on the checked listing.
 
-A private vehicle means no round of hotel pickups, more time for photography and breaks when your group wants them. The {{< viator-link path="San-Pedro-de-Atacama/Guided-Visit-to-Tatio-Geyser-with-Geyser-Blanco-Hot-Springs/d5499-212507P7" >}}Private Tour of Geyser del Tatio on Viator (4.7/5 from 85+ reviews){{< /viator-link >}} includes breakfast, park entry and a stop at the Geyser Blanco hot springs, and is priced per traveller, so enter your party size to see the total. Booking privately does not let you leave hours later and still see the same thick steam: the cold air at first light makes it visible, so expect the same early start as the shared tours.
+A private vehicle means no round of hotel pickups, more time for photography and breaks when your group wants them. The {{< viator-link path="San-Pedro-de-Atacama/Guided-Visit-to-Tatio-Geyser-with-Geyser-Blanco-Hot-Springs/d5499-212507P7" >}}Private Tour of Geyser del Tatio on Viator (4.7/5 from 85+ reviews){{< /viator-link >}} includes breakfast, park entry and a stop at the Geyser Blanco hot springs, and is priced per traveler, so enter your party size to see the total. Booking privately does not let you leave hours later and still see the same thick steam: the cold air at first light makes it visible, so expect the same early start as the shared tours.
 
 The park's 2026 entry rules set some limits that affect both kinds of trip. Tour groups need one guide for every 12 passengers, with an assistant guide added from the 13th passenger. A driver may also act as the guide only on a private tour in a vehicle for up to seven passengers. Children under 8 are not admitted, without exception ([El Tatio entry regulations 2026](https://eltatio.net/wp-content/uploads/2026/03/Reglamento-de-Ingreso-y-Permanencia-2026.pdf)).
 
@@ -112,15 +112,15 @@ Our [Piedras Rojas tours](/piedras-rojas-tours/) guide compares the shared full-
 
 ### Laguna Cejar and the salt lagoons: usually shared
 
-This is a shorter, simpler trip, and a shared tour gives you what you need: transport, the visit and practical advice on floating in the salt water where it is allowed. The {{< gyg-link tour="614772" >}}Cejar Lagoon Tour - Flotation, Cocktail & More! (4.5/5, only 6 reviews so far){{< /gyg-link >}} is one option; with so few reviews, read the inclusions closely. A private trip helps if you want a gentle pace or need help with access and changing. Check the current swimming rules before you go, because they differ between lagoons and can change. Our [Laguna Cejar tours](/laguna-cejar-tours/) guide has the details.
+This is a shorter, simpler trip, and a shared tour gives you what you need: transport, the visit and practical advice on floating in the salt water where it is allowed. The {{< gyg-link tour="472203" >}}Laguna Cejar, Ojos del Salar and Tebinquinche tour (4.4/5 from 92 reviews){{< /gyg-link >}} includes entry and hotel pickup. A private trip helps if you want a gentle pace or need help with access and changing. Check the current swimming rules before you go, because they differ between lagoons and can change. Our [Laguna Cejar tours](/laguna-cejar-tours/) guide has the details.
 
 ### Puritama Hot Springs: secure the pool booking first
 
-A private transfer can be pleasant for a family, but you need the timed bathing admission and workable transport times first. Ask whether the product includes admission and the right bathing session. The {{< gyg-link tour="832294" >}}Puritama Hot Springs: Thermal Bath from San Pedro de Atacama (5.0/5, only 1 review so far){{< /gyg-link >}} has very little feedback yet. A transfer you arrange yourself plus a pool reservation made in advance can work out well if the times line up; see our [Puritama Hot Springs tours](/puritama-hot-springs-tours/) guide.
+A private transfer can be pleasant for a family, but you need the timed bathing admission and workable transport times first. Ask whether the product includes admission and the right bathing session. The {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} covers transport only. A transfer you arrange yourself plus a pool reservation made in advance can work out well if the times line up; see our [Puritama Hot Springs tours](/puritama-hot-springs-tours/) guide.
 
 ### Stargazing: the size of the group matters more than the vehicle
 
-For astronomy, the number of people sharing a telescope and the guide's attention can matter more than who drives you to the site. A well-run small-group session such as the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33, 4.7/5 from 850+ reviews){{< /gyg-link >}} or the {{< gyg-link tour="209091" >}}Stargazing & Andean Astronomy with Wine tour (from about US$35, 4.7/5 from 800+ reviews){{< /gyg-link >}} can be excellent. Pay for a private session if you want more telescope time, help with astrophotography, private transport or a pace that suits children; the {{< viator-link path="San-Pedro-de-Atacama/Altiplanic-Lagoons-and-Red-Stones-Full-Day/d5499-212507P1" >}}Private Astronomical Tour on Viator (from US$420 for up to four, 4.8/5 from 45+ reviews){{< /viator-link >}} includes telescope observation, a talk and astronomical photography. Ask what happens around full moon and on cloudy nights.
+For astronomy, the number of people sharing a telescope and the guide's attention can matter more than who drives you to the site. A well-run small-group session such as the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33 4.7/5 from 890+ reviews){{< /gyg-link >}} or the {{< gyg-link tour="209091" >}}Stargazing & Andean Astronomy with Wine tour (from about US$36 4.7/5 from 840+ reviews){{< /gyg-link >}} can be excellent. Pay for a private session if you want more telescope time, help with astrophotography, private transport or a pace that suits children; the {{< viator-link path="San-Pedro-de-Atacama/Altiplanic-Lagoons-and-Red-Stones-Full-Day/d5499-212507P1" >}}Private Astronomical Tour on Viator (from US$420 for up to four, 4.8/5 from 45+ reviews){{< /viator-link >}} includes telescope observation, a talk and astronomical photography. Ask what happens around full moon and on cloudy nights.
 
 Our [stargazing tours comparison](/stargazing-tours/) covers the shared sessions in more detail.
 
@@ -128,7 +128,7 @@ Our [stargazing tours comparison](/stargazing-tours/) covers the shared sessions
 
 ### Families with children
 
-A vehicle of your own makes snack stops, luggage, car seats and a tired child easier to manage. It does not change minimum ages or altitude precautions. Ask the operator in writing about child seats and the age rules for each place; El Tatio admits no children under 8. For younger children, a lower trip such as Valle de la Luna is an easier start than a long day above 4,000 metres.
+A vehicle of your own makes snack stops, luggage, car seats and a tired child easier to manage. It does not change minimum ages or altitude precautions. Ask the operator in writing about child seats and the age rules for each place; El Tatio admits no children under 8. For younger children, a lower trip such as Valle de la Luna is an easier start than a long day above 4,000 meters.
 
 ### Groups of four to six
 
@@ -142,11 +142,11 @@ A shared tour often leaves more of the budget for a better hotel or another trip
 
 The extra cost is easier to justify when you care about time at a particular viewpoint, the direction of the light, carrying equipment and not rushing between stops. Ask whether the guide knows photography well; not every private tour is a photo workshop. Weather, reserve access and the permitted stopping places still limit what you can do.
 
-### Solo travellers
+### Solo travelers
 
-Shared is usually the obvious choice on cost. You may meet other travellers, and you do not pay for empty seats. A private tour makes sense only for a specialised interest, an accessibility need, or when you can find travel companions to split the cost.
+Shared is usually the obvious choice on cost. You may meet other travelers, and you do not pay for empty seats. A private tour makes sense only for a specialized interest, an accessibility need, or when you can find travel companions to split the cost.
 
-### Travellers with limited mobility or health concerns
+### Travelers with limited mobility or health concerns
 
 With private transport you can discuss walking distances, rest stops, pace and how you get in and out of the vehicle in advance. It does not guarantee accessible trails or prevent altitude illness. Ask about the terrain, steps, toilets and vehicle boarding, and check with a doctor if altitude is a concern for your health. Do not book on the word "easy" in a listing alone.
 
@@ -207,7 +207,7 @@ On a marketplace, read the individual product's inclusions and cancellation dead
 
 Official lookup: [SERNATUR tourism service search](https://serviciosturisticos.sernatur.cl/).
 
-Arriving by air? Our [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) covers the {{< gyg-link tour="190838" >}}Calama Airport transfer to or from San Pedro de Atacama (4.5/5 from 900+ reviews){{< /gyg-link >}}, which offers both shared and private vehicles.
+Arriving by air? Our [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) covers the {{< gyg-link tour="190838" >}}Calama Airport transfer to or from San Pedro de Atacama (4.6/5 from 950+ reviews){{< /gyg-link >}}, which offers both shared and private vehicles.
 
 ## Two ways to spend three days
 
@@ -215,9 +215,9 @@ Arriving by air? Our [Calama airport transfer guide](/calama-airport-to-san-pedr
 
 **Day 1:** fly into Calama, settle in and take a shared Valle de la Luna afternoon tour if your arrival time and energy allow.
 
-**Day 2:** a shared Piedras Rojas and Altiplanic Lagoons day, if you have acclimatised and conditions allow. It is a long day, so keep the evening free.
+**Day 2:** a shared Piedras Rojas and Altiplanic Lagoons day, if you have acclimatized and conditions allow. It is a long day, so keep the evening free.
 
-**Day 3:** a shared El Tatio sunrise tour, if your health and acclimatisation allow, then rest in the afternoon. If you want to go stargazing, book it for an earlier evening so you can move it if the sky is cloudy.
+**Day 3:** a shared El Tatio sunrise tour, if your health and acclimatization allow, then rest in the afternoon. If you want to go stargazing, book it for an earlier evening so you can move it if the sky is cloudy.
 
 If you are arriving from sea level, do not go straight up into the high Andes. An extra day at San Pedro's own altitude is often more comfortable; ask a doctor about any personal altitude concerns.
 

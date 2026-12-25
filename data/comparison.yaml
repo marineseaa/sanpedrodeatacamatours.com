@@ -1,0 +1,30 @@
+# data/atacama_offers.json read 2026-12-25; fees data/facts-main.md and facts-new.md.
+title: "San Pedro de Atacama Tours Compared"
+subtitle: "A low tour price can hide an entry fee, so compare the totals. Entry fees are for one foreign adult."
+checked: "Tour prices are starting prices in US dollars, checked December 25, 2026. They can change."
+highlight_column: 0
+columns:
+  - { label: "El Tatio Geysers", tourId: "345946", highlight: true, cta: "Check Availability", ctaHref: "/el-tatio-geysers-tours/#availability" }
+  - { label: "Piedras Rojas", tourId: "190853", highlight: false, cta: "Check Availability" }
+  - { label: "Valle de la Luna", tourId: "466455", highlight: false, cta: "Check Availability" }
+  - { label: "Laguna Cejar", tourId: "472203", highlight: false, cta: "Check Availability" }
+  - { label: "Rainbow Valley", tourId: "604409", highlight: false, cta: "Check Availability" }
+  - { label: "Mars Valley Sandboarding", tourId: "831442", highlight: false, cta: "Check Availability" }
+  - { label: "Cerro Toco", tourId: "983965", highlight: false, cta: "Check Availability" }
+rows:
+  - label: "Tour price per person"
+    values: ["From US$78", "From US$86", "From US$36", "From US$73", "From US$36", "From US$89", "From US$110"]
+  - label: "Entry"
+    values: ["Included", "About CLP 29,000 extra", "CLP 10,800 extra, bought online", "Included", "CLP 10,000 extra, in cash", "Extra, about CLP 6,000 to 7,500", "No entry fee found"]
+  - label: "Highest point"
+    values: ["About 4,300 m", "About 4,100 m", "About 2,500 m", "About 2,300 m", "Up to 3,500 m", "About 2,600 m", "5,604 m"]
+  - label: "Length"
+    values: ["6 hours", "10 hours", "4 hours", "4.5 hours", "6 hours", "3.5 hours", "7 hours"]
+  - label: "Food"
+    values: ["Breakfast", "Breakfast and lunch", "Not included", "Sunset cocktail", "Breakfast", "Snack", "Snack"]
+  - label: "Hotel pickup"
+    values: ["In central San Pedro", "Yes, drop-off in the center", "No, meet at Tocopilla 418", "Yes", "Yes, drop-off in the center", "Yes, in San Pedro", "Yes, in San Pedro"]
+  - label: "Best day to go"
+    values: ["Day three or later", "Day three or later", "Your first day", "Your first or second day", "Your second day", "Your second day", "Day five or later"]
+  - label: "Minimum age on this tour"
+    values: ["9 years", "8 years", "8 years", "1 year; floating from 6", "7 years", "10 years", "14 years"]

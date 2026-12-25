@@ -1,0 +1,29 @@
+overline: Is It for You?
+title: Is Laguna Cejar Worth It?
+subtitle: Yes if you want to float. If you only want to look at lagoons, the high plateau has bigger scenery.
+book:
+  label: Laguna Cejar is a good fit if…
+  items:
+  - text: Floating in salt water is on your list.
+  - text: You have just arrived and should stay low.
+  - text: You are traveling with children aged 6 or over.
+  - text: You want a sunset without much walking.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You have cuts, sunburn or sensitive skin.
+    link:
+      url: /rainbow-valley-tours/
+      label: See Rainbow Valley
+  - text: You want to soak in warm water for hours.
+    link:
+      url: /puritama-hot-springs-tours/
+      label: See Puritama
+  - text: You want wild lagoons and volcanoes.
+    link:
+      url: /piedras-rojas-tours/
+      label: See Piedras Rojas
+  - text: You can't decide between the two salt lagoons.
+    link:
+      url: /baltinache-vs-laguna-cejar/
+      label: Compare Cejar and Baltinache

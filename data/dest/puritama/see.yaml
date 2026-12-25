@@ -1,0 +1,21 @@
+overline: In the Canyon
+title: What to See at Puritama
+subtitle: The pools and the plants around them are the whole attraction.
+numbered: false
+factLabel: 'Good to know:'
+items:
+- name: The warm pools
+  image: /images/gyg/643747-g0.webp
+  alt: Visitor in a clear pool between tall grasses at Puritama
+  body: Clear water flows from one pool to the next, so it is always fresh. Most pools are shallow enough to sit in.
+  fact: Walk down a little for more space.
+- name: Small waterfalls
+  image: /images/gyg/643747-g1.webp
+  alt: Low waterfall between pools and tall grass
+  body: Low falls join the pools, and people like to sit below them.
+  fact: The rocks can be slippery.
+- name: The green canyon
+  image: /images/gyg/643747-g3.webp
+  alt: Water running between large boulders below tall grass
+  body: Tall grass and boulders give some shade and shelter from the wind. After the desert, the green is a surprise.
+  fact: Look for small birds in the grass.

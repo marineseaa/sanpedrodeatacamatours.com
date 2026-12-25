@@ -1,0 +1,50 @@
+title: Baltinache Tours and Driving Compared
+subtitle: With entry added, the two tours cost the same. The first has more reviews, and the second adds food or a drink.
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: Tour with Entry
+  tourId: '385614'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: Tour with Breakfast or Cocktail
+  tourId: '645617'
+  highlight: false
+  cta: Check Availability
+- label: Drive Yourself
+  highlight: false
+  notATour: true
+  url: '#without-a-tour'
+  cta: See the Road
+rows:
+- label: Price per person
+  values:
+  - From US$64
+  - From US$58
+  - Entry, plus fuel and the car
+- label: Entry fee
+  values:
+  - Included
+  - CLP 6,000 extra during the ban
+  - Ask at the entrance; usually CLP 12,000
+- label: Food and drink
+  values:
+  - A snack
+  - Breakfast in the morning or a cocktail in the afternoon
+  - Bring your own
+- label: Pickup
+  values:
+  - Hotels in town
+  - Hotels
+  - None
+- label: Length
+  values:
+  - 4.5 to 5 hours
+  - 4.5 hours
+  - About 2 hours 30 minutes of driving, plus your visit
+- label: Minimum age
+  values:
+  - 5 years
+  - 6 years
+  - None found

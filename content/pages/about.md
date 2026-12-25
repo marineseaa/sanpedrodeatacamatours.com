@@ -8,11 +8,11 @@ lastmod: '2026-10-09'
 type: pages
 ---
 
-We help travellers compare San Pedro de Atacama excursions and fit them into a realistic itinerary. This is an independent editorial and affiliate guide, not a tour operator or the official website of any reserve.
+We help travelers compare San Pedro de Atacama excursions and fit them into a realistic itinerary. This is an independent editorial and affiliate guide, not a tour operator or the official website of any reserve.
 
 ## How we choose and compare tours
 
-We compare named product listings, routes, inclusions, pickup arrangements, restrictions and available traveller feedback. Pages distinguish operator information from our itinerary recommendations. We do not claim personal experience of every listed tour. Ratings and prices are dated snapshots, and review summaries are labelled paraphrases of published reviews.
+We compare named product listings, routes, inclusions, pickup arrangements, restrictions and available traveler feedback. Pages distinguish operator information from our itinerary recommendations. We do not claim personal experience of every listed tour. Ratings and prices are dated snapshots, and review summaries are labeled paraphrases of published reviews.
 
 ## Affiliate disclosure
 

@@ -1,57 +1,31 @@
 ---
 title: 'San Pedro de Atacama: Stargazing Experience — Tour Details'
 h1: Llama Stargazing Experience
-description: An introduction to the southern sky with naked-eye explanations, telescope viewing and a souvenir night photograph. Visible objects depend on season, clouds and
+description: A stargazing evening near San Pedro with telescopes, drinks, a snack, blankets and a photo under the stars.
 url: /tours/llama-stargazing-experience/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_llama_stargazing_experience
+lastmod: '2026-12-25'
 type: tour
 tourId: '542449'
 hubGroup: around
 ---
 
-An introduction to the southern sky with naked-eye explanations, telescope viewing and a souvenir night photograph. Visible objects depend on season, clouds and moonlight. Choose the correct meeting or pickup option. The bright moon changes what can be observed.
+This is a friendly first stargazing tour. A guide points out the southern stars, you look through telescopes, and you go home with a photo of yourself under the sky. Drinks, a snack and blankets are included.
 
-## A telescope session with a souvenir photograph
+## Where does it start?
 
-This experience combines sky interpretation, telescope viewing and group or individual night photographs, with drinks, snacks and blankets listed. Choose it for an approachable introduction to the sky rather than assuming it is a dedicated photography workshop with equipment tuition.
+You meet at Ignacio Carrera Pinto 530, near the center. A van takes you to a dark site about 15 minutes away and brings you back to town. Guests staying in outlying areas need their own way home.
 
-The booking option changes the meeting arrangement: pickup is offered in some options and a school E-26 meeting point is also described. Return is near central San Pedro, with outlying ayllus excluded. Check the exact option and your walk or transfer home before reserving.
+## Is it for beginners?
 
-## What the advertised price covers
+Yes. You don't need to know anything about astronomy. Some guests who do know the subject found the talk simple. For larger telescopes, compare the [other companies in San Pedro](/stargazing-tours/#operators).
 
-### Included in the checked listing
+## What happens on moonlit nights?
 
-- Astronomy guide
-- Telescope use
-- Astrophotography
-- Snack, drinks and blankets
+You see the Moon and planets well, but few faint stars. Book close to the new moon if the Milky Way is your reason to go. If it is cloudy, the company may offer another night, so book for the start of your stay.
 
-### Budget separately
+## What to know about the photos
 
-- Tips
+The guide takes one or two pictures per person or group and sends them later. If you want more, bring a phone with a night mode and something to rest it on.
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
-
-## Meeting point and return
-
-Meeting/pickup depends on option. School E26 is a listed meeting point; return coverage excludes outlying ayllus.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-A bright Moon changes what can be seen. The operator may run a Moon-and-planets session rather than the dark-sky experience you pictured. Ask about the observing window, cloud cancellation and photo delivery, and keep a spare evening if astronomy is your trip’s main purpose.
-
-## Eligibility and details to confirm
-
-Listing excludes children under 4 and adults over 80. Confirm facilities and access before booking.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/san-pedro-de-atacama-stargazing-experience-t542449/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/stargazing-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+There is no bathroom at the site, and the tour takes ages 4 to 80.

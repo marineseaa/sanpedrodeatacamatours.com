@@ -4062,3 +4062,17 @@ a.trip-pin:hover .trip-name, a.trip-pin:focus-visible .trip-name { text-decorati
 .ticket-box-checked{margin:var(--space-3) 0 0;font-size:.85rem;color:var(--slate)}
 @media (max-width:860px){.ticket-box,.ticket-box:not(:has(.ticket-box-media)){grid-template-columns:1fr}.ticket-box-buy{max-width:none}.ticket-box-media{aspect-ratio:16/9}}
 /* ══ multi-destination layer: end ══ */
+
+/* tour pages on white (San Pedro 2026-12-25): the cards design has no dark bands, so the tour page uses the light surface */
+.tour-page { background: var(--white); }
+.tour-page .tour-title, .tour-page .tour-section h2, .tour-page .tour-guide-text h2, .tour-page .related-tours-title { color: var(--deep-canal); }
+.tour-page .tour-guide-text h2 { font-size: 1.5rem; margin: var(--space-6) 0 var(--space-3); font-family: inherit; }
+.tour-page .tour-breadcrumb, .tour-page .tour-rating-text, .tour-page .tour-main-content, .tour-page .tour-description,
+.tour-page .tour-main-content li, .tour-page .tour-main-content p, .tour-page .tour-review cite, .tour-page .tour-info-content { color: var(--charcoal); }
+.tour-page .tour-reviews-summary strong, .tour-page .tour-faq-item summary { color: var(--deep-canal); }
+.tour-page .tour-breadcrumb a, .tour-page .tour-back-link a, .tour-page .tour-stars, .tour-page .tour-review-stars { color: var(--gold); }
+.tour-page .tour-highlights li, .tour-page .tour-includes li, .tour-page .tour-excludes li, .tour-page .tour-to-bring li,
+.tour-page .tour-good-to-know li, .tour-page .tour-not-suitable li, .tour-page .tour-review, .tour-page .tour-faq-item { background: #F6F3EE; }
+.tour-page .tour-booking-card { border: 1px solid #E5DED3; }
+.tour-gallery-grid img:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.trip-pin--start.trip-pin--above .trip-name { transform: translateX(-85%); } /* keeps "San Pedro" clear of the Puritama pin on phones */

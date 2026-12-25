@@ -1,66 +1,63 @@
 ---
 title: 'Baltinache vs Laguna Cejar: Which Lagoon Tour?'
 h1: 'Baltinache vs Laguna Cejar: Which Lagoon Tour?'
-description: 'For floating, check Cejar first: the selected Baltinache operator currently reports a bathing suspension. For turquoise-pool photographs and a sightseeing outin'
+description: 'Choose Laguna Cejar if you want to float. Swimming at Baltinache is suspended, so go there for the view. Prices, times and stops of both tours compared.'
 url: /baltinache-vs-laguna-cejar/
 date: '2026-10-09'
-lastmod: '2026-10-09'
+lastmod: '2026-12-25'
 faqDataKey: faq_baltinache_vs_laguna_cejar
 type: guides
 hubGroup: around
 weight: 170
-featuredTourId: '645617'
+featuredTourId: '472203'
 heroImage: /images/atacama-salt-pool.webp
 heroAlt: A turquoise salt pool in the desert
 ogImage: /images/baltinache-vs-laguna-cejar-og.jpg
+autoWidgetAfterSections: 2
 navTitle: Baltinache vs Laguna Cejar
 ---
 
-For floating, check Cejar first: the selected Baltinache operator currently reports a bathing suspension. For turquoise-pool photographs and a sightseeing outing, Baltinache remains a relevant choice. The right answer depends on what you want to do at the water.
+Choose Laguna Cejar if you want to float. Swimming at Baltinache has been suspended since September 29, 2026, and no reopening date is confirmed. Go to Baltinache for the view: seven turquoise lagoons in a white salt desert, with a quieter setting.
 
 <!--more-->
 
-## The current difference is access to the water
+## Can you float at Baltinache or Cejar?
 
-As checked on 9 October 2026, the featured Baltinache listing says swimming and floating have been suspended since 29 September. It describes a sightseeing visit with an added Magic Bus stop and an expected December reopening without a confirmed date. The Cejar listing still advertises a floating stop.
+At Cejar, yes. You swim in Laguna Piedra, next to Laguna Cejar, for up to 20 minutes. At Baltinache, you can only walk beside the water for now.
 
-That makes the answer more specific than “both are beautiful.” If floating is the purpose of your booking, ask the Cejar provider to confirm current bathing access. If photographs and desert scenery are enough, compare the routes and departure times of both.
+Older reviews and photos of Baltinache still show people floating. They don't tell you what is allowed today, so ask the tour company about the date you want.
 
-| Decision | Baltinache | Cejar circuit |
+## Who should choose Baltinache?
+
+Go if you like landscapes and don't mind staying dry. The path passes seven lagoons, and the salt around them looks like snow. The dirt road is rough, so the drive takes about an hour and a half each way.
+
+Our [Baltinache guide](/baltinache-tours/) has the current rules, the entry fee and the road conditions.
+
+## Baltinache and Laguna Cejar side by side
+
+| | Baltinache | Laguna Cejar |
 |---|---|---|
-| Current featured format | Lagoon sightseeing plus Magic Bus stop | Floating advertised, plus lagoon sightseeing |
-| Water access | Temporarily suspended in current notice | Reconfirm for your visit date |
-| Advertised duration | About 4.5 hours | About 5.5 hours |
-| Refreshments | AM breakfast or PM cocktail | Cocktail |
-| Other stops | Temporary Magic Bus addition | Ojos del Salar and Tebinquinche |
-| Admission | Extra, with temporary fee wording | Extra, paid before departure |
+| Swimming | Suspended | Yes, 20 minutes |
+| Main tour | US$64 | US$73 |
+| Entry fee in that price | Yes | Yes |
+| Other stops | Magic Bus on some tours | Ojos del Salar and Tebinquinche |
+| Sunset drink | Afternoon tours of some companies | Yes |
+| Best for | Photos and a quiet walk | Floating and a full afternoon |
 
-## Choose Baltinache for scenery during the suspension
+Prices are for one adult, checked in December 2026, and can change.
 
-The seven turquoise lagoons set against salt formations are the main visual attraction. The current operator describes time on paths and viewpoints and a modified route, rather than replacing the swimming stop with permission elsewhere.
+## Who should choose Laguna Cejar?
 
-Do not book solely because an older review describes a swim. Reviews remain evidence of that person’s past experience, not current access. We explain the notice and conflicting old itinerary icons in the [Baltinache tour guide](/baltinache-tours/).
+Go if floating is on your list. The tours also stop at two round freshwater pools and end at Tebinquinche, where you watch the sunset with a drink. It is a fuller afternoon, but more people visit.
 
-## Choose Cejar for the floating-focused circuit
+Bring a swimsuit, a towel and dry clothes. Our [Laguna Cejar guide](/laguna-cejar-tours/) explains the timed tickets and what isn't allowed in the water.
 
-The selected product pairs the Cejar visit with Ojos del Salar and Tebinquinche. The appeal is the combination of bathing where authorised and salt-flat scenery. Ask which pool is used for floating; a tour’s headline name can refer to a wider lagoon complex.
+## Do you need to visit both?
 
-The [Cejar guide](/laguna-cejar-tours/) also makes the separate admission fees and central return clear. A five-and-a-half-hour listing is not all time in the water, and not every stop is a swimming area.
+Not on a short trip. With [three days in San Pedro](/3-day-itinerary/), one salt lagoon is enough. Use the other half day for [Valle de la Luna](/moon-valley-tours/), and keep a full day for [Piedras Rojas](/piedras-rojas-tours/).
 
-## Compare the complete cost and timing
+If you would like warm water instead, look at [Puritama hot springs](/puritama-hot-springs-tours/). You buy the entry ticket and the transport separately.
 
-Both featured products charge entry separately. Baltinache’s temporary notice makes the fee especially date-sensitive, while Cejar’s supplier asks for the reserve payments before the excursion. Ask for the total applicable to your party and payment method.
+## What if Baltinache opens for swimming again?
 
-Pickup is listed for both, but the published itineraries finish centrally at Caracoles 600. Confirm whether that fits your accommodation. If you intend to [stargaze](/stargazing-tours/) afterwards, leave enough time to return, change and eat before the next meeting point.
-
-## Do you need both?
-
-Usually not on a short first visit. With [three full days](/3-day-itinerary/), one lagoon outing leaves more variety for [Moon Valley](/moon-valley-tours/) and a highland day. Book both if lagoon landscapes are a particular interest and you have time, rather than because a checklist lists two different names.
-
-If you want warm soaking instead of saltwater floating, [Puritama](/puritama-hot-springs-tours/) is the more relevant alternative. Its transport product excludes thermal-pool entry, so the comparison again needs the full visit cost.
-
-## What could change the recommendation?
-
-A confirmed Baltinache reopening would bring the floating comparison back into play. A closure at Cejar would change it in the opposite direction. We keep the notice date visible because this recommendation rests on current access, not a permanent claim that one lagoon is better.
-
-Before reserving, ask one direct question: “Is bathing permitted on my date, and which part of the itinerary changes if it is not?” The answer should come from your selected operator and current local rules.
+Then the choice is closer. Baltinache would suit people who want a quieter place to float, and Cejar would still offer more stops. Until the ban ends, book Cejar for the water.

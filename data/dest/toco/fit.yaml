@@ -1,0 +1,25 @@
+overline: Is It for You?
+title: Is Cerro Toco Right for You?
+subtitle: The path is simple. The height isn't.
+book:
+  label: Cerro Toco is a good fit if…
+  items:
+  - text: You have five or more days in San Pedro.
+  - text: You walk uphill regularly at home.
+  - text: You felt well at El Tatio or the lagoons.
+  - text: You accept that you may not reach the top.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You have three days or fewer.
+    link:
+      url: /3-day-itinerary/
+      label: See the three-day plan
+  - text: You had a bad headache on a high trip.
+    link:
+      url: /altitude/
+      label: Read the altitude guide
+  - text: You want an easy walk with a view.
+    link:
+      url: /rainbow-valley-tours/
+      label: See Rainbow Valley

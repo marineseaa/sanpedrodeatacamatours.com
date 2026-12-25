@@ -1,0 +1,46 @@
+overline: How the Afternoon Runs
+title: 'Valle de la Luna Tour: Stop by Stop'
+narrative: The company lists these stops and times. The start moves with the sunset, so follow the time on your booking.
+summary:
+- metric: 4 hours
+  label: Start to finish
+- metric: 40 minutes
+  label: At the big dune
+- metric: 70 minutes
+  label: For the sunset
+- metric: About 2,500 m
+  label: Highest point
+stops:
+- time: Start
+  label: Meet at Tocopilla 418
+  body: Check in at the agency in the town center.
+  stay: ''
+  tip: Arrive 10 minutes early with your ticket saved on your phone.
+- time: First stop
+  label: Duna Mayor
+  body: Walk along a ridge above the big dune.
+  stay: 40 minutes
+  tip: This is the longest climb of the tour, so take it slowly.
+- time: Next stops
+  label: Amphitheater and Tres Marías
+  body: See a curved wall of rock and three salt figures.
+  stay: 10 to 20 minutes each
+  tip: Stay behind the barriers, because the salt breaks easily.
+- time: Before dark
+  label: Sunset stop
+  body: The usual viewpoint is closed, so the guide chooses another place, sometimes beside the road.
+  stay: 70 minutes
+  tip: Look behind you too. The mountains often turn pink after the sun goes down.
+- time: Evening
+  label: Back in the center
+  body: The bus returns to the agency.
+  stay: ''
+  tip: Bring a jacket, because it gets cold quickly.
+packTitle: Pack for Valle de la Luna
+pack:
+- Entry ticket for your date
+- Closed shoes
+- Sunglasses and a hat
+- Sunscreen
+- Water
+- Warm layer for sunset

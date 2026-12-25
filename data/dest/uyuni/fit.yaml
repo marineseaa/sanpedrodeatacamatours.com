@@ -1,0 +1,25 @@
+overline: Is It for You?
+title: Is the Uyuni Tour Worth It?
+subtitle: For many travelers it is the best part of the trip. It is also the hardest.
+book:
+  label: The Uyuni tour is a good fit if…
+  items:
+  - text: You have at least eight days in the region.
+  - text: You felt well on a high day trip.
+  - text: You can live with shared rooms and simple food.
+  - text: You have a flexible date for your flight home.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You have less than a week.
+    link:
+      url: /4-day-itinerary/
+      label: See the four-day plan
+  - text: You have a heart or lung condition.
+    link:
+      url: /altitude/
+      label: Read the altitude guide
+  - text: You want flamingos and lagoons in one day.
+    link:
+      url: /piedras-rojas-tours/
+      label: See Piedras Rojas

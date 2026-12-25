@@ -1,0 +1,24 @@
+overline: Is It for You?
+title: Is Baltinache Worth It Without Swimming?
+subtitle: It depends on what you came for.
+book:
+  label: Baltinache is a good fit if…
+  items:
+  - text: You want photos of bright blue water in a white desert.
+  - text: You have already floated somewhere, or don't want to.
+  - text: You prefer a smaller place to a famous one.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You want to get into the water.
+    link:
+      url: /laguna-cejar-tours/
+      label: See Laguna Cejar
+  - text: You have only two days in San Pedro.
+    link:
+      url: /2-day-itinerary/
+      label: See the two-day plan
+  - text: You would rather soak in warm pools.
+    link:
+      url: /puritama-hot-springs-tours/
+      label: See Puritama

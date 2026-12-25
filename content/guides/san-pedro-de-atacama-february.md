@@ -26,7 +26,7 @@ February can be a very good month for San Pedro de Atacama if you stay four or f
 
 <!--more-->
 
-San Pedro sits at about 2,400 metres, and the geysers and lagoons that most visitors come to see lie 1,600 metres or more above it. February is the heart of the *invierno altiplánico*, the "Altiplanic winter", which despite its name is the summer storm season on the high plateau. You can wake in town to a brilliant blue sky and still learn that the road to a lagoon above 4,000 metres is closed for the day.
+San Pedro sits at about 2,400 meters, and the geysers and lagoons that most visitors come to see lie 1,600 meters or more above it. February is the heart of the *invierno altiplánico*, the "Altiplanic winter", which despite its name is the summer storm season on the high plateau. You can wake in town to a brilliant blue sky and still learn that the road to a lagoon above 4,000 meters is closed for the day.
 
 That is no reason to drop a February trip. Valle de la Luna at sunset, flamingos on the salt flat and the rust-red rock of Piedras Rojas look just as good in summer when you can reach them. The trip goes wrong when every day is committed to a single high-altitude excursion with no room to move it.
 
@@ -42,7 +42,7 @@ The main points for a February trip:
 
 ## Is February a good time to visit San Pedro de Atacama? {#february-verdict}
 
-**Yes, if you plan for some uncertainty and don't assume every tour will run on the day you booked.** February suits travellers who want summer warmth and the classic desert scenery, and who can swap the order of their tours. It is a poorer fit for a two-night visit built around one trip above 4,000 metres.
+**Yes, if you plan for some uncertainty and don't assume every tour will run on the day you booked.** February suits travelers who want summer warmth and the classic desert scenery, and who can swap the order of their tours. It is a poorer fit for a two-night visit built around one trip above 4,000 meters.
 
 [Chile's national tourism board](https://chile.travel/en/blog/san-pedro-de-atacama-the-best-time-to-travel-that-few-people-know-about/) names December to March as the Altiplanic winter, when moist air reaches the high plateau and brings rain, thunderstorms and sometimes closed routes to the main sights. Runoff can damage tracks for a day or more after the storm itself. Conditions vary sharply by place, height and day, so a cloudy afternoon in town does not mean tomorrow's tour is off. The road authorities, the reserve managers and your operator decide whether an excursion goes ahead, and a general weather app cannot tell you that.
 
@@ -55,7 +55,7 @@ February suits you if you:
 - Are happy to book weather-sensitive tours with clear cancellation or rebooking terms.
 - Prefer summer heat to the freezing dawns of the Chilean winter.
 
-Consider another month if you have only two days, are travelling only for El Tatio or Piedras Rojas, need a guaranteed night at the telescopes or cannot cope with changes to your plans. No month guarantees clear skies or open roads, but February carries a known seasonal risk. Our [best time to visit San Pedro de Atacama](/best-time-to-visit/) compares every month.
+Consider another month if you have only two days, are traveling only for El Tatio or Piedras Rojas, need a guaranteed night at the telescopes or cannot cope with changes to your plans. No month guarantees clear skies or open roads, but February carries a known seasonal risk. Our [best time to visit San Pedro de Atacama](/best-time-to-visit/) compares every month.
 
 ## Other Atacama trips for a February stay
 
@@ -69,7 +69,7 @@ Between the long highland days, many visitors add the striped hills of Rainbow V
 
 For a visitor, five points matter more than the meteorology:
 
-1. **Rain may fall far from town.** A clear forecast for San Pedro tells you nothing about the plateau at 4,000 metres.
+1. **Rain may fall far from town.** A clear forecast for San Pedro tells you nothing about the plateau at 4,000 meters.
 2. **Road access can change quickly.** Heavy rain, mud, runoff, poor visibility and damaged tracks can all stop a route.
 3. **A site can be closed even when your van is ready.** Reserve managers or local communities may suspend entry, and an agency cannot overrule them.
 4. **The effects can outlast the storm.** A road may stay shut until it has been inspected or repaired.
@@ -81,7 +81,7 @@ Check the forecast for the place you are going, not only for town, and confirm a
 
 ## February weather in town and up high {#february-weather}
 
-In San Pedro itself, expect strong sun, dry air on most days and a clear drop in temperature after sunset. In an average February, the town's afternoon high is about 31 °C and the night-time low about 10 °C. A morning above 4,000 metres can be cold, windy and exposed while the town feels like midsummer by lunchtime, so dressing for only one of the two won't work.
+In San Pedro itself, expect strong sun, dry air on most days and a clear drop in temperature after sunset. In an average February, the town's afternoon high is about 31 °C and the night-time low about 10 °C. A morning above 4,000 meters can be cold, windy and exposed while the town feels like midsummer by lunchtime, so dressing for only one of the two won't work.
 
 | Setting | What to expect | What to wear or do |
 |---|---|---|
@@ -103,19 +103,19 @@ Usually not, if you plan for the heat. Do longer walks and bike rides in the mor
 
 ## Which tours are most affected in February? {#february-tours}
 
-The table compares how exposed each trip is to February weather and road restrictions, not the chance that your booking will be cancelled.
+The table compares how exposed each trip is to February weather and road restrictions, not the chance that your booking will be canceled.
 
 | Tour or place | Typical excursion | February risks | How to plan it | Our pick |
 |---|---|---|---|---|
-| [El Tatio geysers](/el-tatio-geysers-tours/) | Very early pickup; above 4,300 m | High road, cold before dawn; storms or poor visibility can stop access | Book after a day or two of acclimatising and keep another morning free | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,150+ reviews){{< /gyg-link >}} |
-| [Piedras Rojas and the Miscanti and Miñiques lagoons](/piedras-rojas-tours/) | Full day at about 4,000–4,200 m | Highland weather can close the route or the reserve sectors | Don't put it on your last day; check the ticket and refund terms | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 900+ reviews){{< /gyg-link >}} |
-| [Valle de la Luna](/moon-valley-tours/) | Afternoon or sunset, close to town | Easier to reach, but storms, wind and closures are still possible | A good lower-altitude choice; confirm the entry ticket and the sunset viewpoint | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 440+ reviews){{< /gyg-link >}} |
-| [Laguna Cejar](/laguna-cejar-tours/) and Laguna Piedra | Half-day salt-lagoon circuit | Bathing and access rules differ by lagoon and can change | Confirm where bathing is allowed and whether admission is included | {{< gyg-link tour="614772" >}}Cejar Lagoon Tour - Flotation, Cocktail & More! (4.5/5, only 6 reviews so far){{< /gyg-link >}} |
+| [El Tatio geysers](/el-tatio-geysers-tours/) | Very early pickup; above 4,300 m | High road, cold before dawn; storms or poor visibility can stop access | Book after a day or two of acclimatizing and keep another morning free | {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,200+ reviews){{< /gyg-link >}} |
+| [Piedras Rojas and the Miscanti and Miñiques lagoons](/piedras-rojas-tours/) | Full day at about 4,000–4,200 m | Highland weather can close the route or the reserve sectors | Don't put it on your last day; check the ticket and refund terms | {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} |
+| [Valle de la Luna](/moon-valley-tours/) | Afternoon or sunset, close to town | Easier to reach, but storms, wind and closures are still possible | A good lower-altitude choice; confirm the entry ticket and the sunset viewpoint | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (4.6/5 from 450+ reviews){{< /gyg-link >}} |
+| [Laguna Cejar](/laguna-cejar-tours/) and Laguna Piedra | Half-day salt-lagoon circuit | Bathing and access rules differ by lagoon and can change | Confirm where bathing is allowed and whether admission is included | {{< gyg-link tour="472203" >}}Laguna Cejar, Ojos del Salar and Tebinquinche tour (4.4/5 from 92 reviews){{< /gyg-link >}} |
 | [Baltinache hidden lagoons](/baltinache-tours/) | Half day on a gravel road | Bathing is suspended, whatever the weather | Book it as a viewing trip; don't count on floating | {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons (4.6/5 from 160+ reviews){{< /gyg-link >}} |
-| Rainbow Valley and Yerbas Buenas | Half day at mid altitude | Lower than the plateau, but dirt roads and runoff can still close it | A possible alternative once you have checked the road and site | {{< gyg-link tour="435858" >}}San Pedro de Atacama: Rainbow Valley Tour and Petroglyphs (4.9/5 from 90+ reviews){{< /gyg-link >}} |
-| [Puritama hot springs](/puritama-hot-springs-tours/) | Half day at about 3,500 m | Access and bathing can be restricted in bad weather; it sits in a canyon | Confirm entry and road access; never go in during unsafe conditions | {{< gyg-link tour="832294" >}}Puritama Hot Springs: Thermal Bath from San Pedro de Atacama (5.0/5, only 1 review so far){{< /gyg-link >}} |
-| Laguna Chaxa and the Salar de Atacama | Flamingos and salt-flat scenery | Lower down, but access and community operations can still be affected | A good choice for a rebooked day, if open | {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 350+ reviews){{< /gyg-link >}} |
-| [Stargazing](/stargazing-tours/) | Night tour; needs a clear sky | Cloud and moonlight affect what you see | Choose a dark night and read the weather cancellation policy | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 880+ reviews){{< /gyg-link >}} |
+| Rainbow Valley and Yerbas Buenas | Half day at mid altitude | Lower than the plateau, but dirt roads and runoff can still close it | A possible alternative once you have checked the road and site | {{< gyg-link tour="435858" >}}San Pedro de Atacama: Rainbow Valley Tour and Petroglyphs (4.9/5 from 92 reviews){{< /gyg-link >}} |
+| [Puritama hot springs](/puritama-hot-springs-tours/) | Half day at about 3,500 m | Access and bathing can be restricted in bad weather; it sits in a canyon | Confirm entry and road access; never go in during unsafe conditions | {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} |
+| Laguna Chaxa and the Salar de Atacama | Flamingos and salt-flat scenery | Lower down, but access and community operations can still be affected | A good choice for a rebooked day, if open | {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 370+ reviews){{< /gyg-link >}} |
+| [Stargazing](/stargazing-tours/) | Night tour; needs a clear sky | Cloud and moonlight affect what you see | Choose a dark night and read the weather cancellation policy | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
 
 Low altitude does not mean a tour always runs. Sites close to town can close too, and dry desert channels can flood after rain higher up. Use the table to line up alternatives, not to take risks.
 
@@ -123,7 +123,7 @@ Salar de Tara is not in the table: CONAF and the Toconao community closed it to 
 
 ### El Tatio geysers in February
 
-The early trip to El Tatio is one of San Pedro's signature outings: steam rising from a high geothermal field in the cold morning air. It is also demanding. Pickup is usually between about 4:30 and 5:10 am, and the geyser field lies above 4,300 metres. If the authorities close the road, go on another date. Don't look for a driver willing to try it anyway.
+The early trip to El Tatio is one of San Pedro's signature outings: steam rising from a high geothermal field in the cold morning air. It is also demanding. Pickup is usually between about 4:30 and 5:10 am, and the geyser field lies above 4,300 meters. If the authorities close the road, go on another date. Don't look for a driver willing to try it anyway.
 
 Before you book, ask the operator what time it decides whether the tour runs, whether you get a refund or a new date if the road is closed, and whether the entrance fee is included. In an unsettled week, don't schedule El Tatio for the morning before your flight home. Our [El Tatio guide](/el-tatio-geysers-tours/) compares the tours.
 
@@ -137,7 +137,7 @@ Check whether reserve entry is included or bought separately (the featured Piedr
 
 <figure class="editorial-figure"><img src="/images/atacama-valley-1200w.webp" srcset="/images/atacama-valley-800w.webp 800w, /images/atacama-valley-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Sheer red rock cliffs above a sandy track and dunes in Valle de la Luna under a pale sky"><figcaption>Red cliffs and sand in Valle de la Luna, a short drive from San Pedro.</figcaption></figure>
 
-Valle de la Luna makes a good first outing. The sculpted rock and salt formations look otherworldly in the late-afternoon light, and the valley is much closer to San Pedro than the mountain lagoons, so you spend less time in a van and stay far below 4,000 metres.
+Valle de la Luna makes a good first outing. The sculpted rock and salt formations look otherworldly in the late-afternoon light, and the valley is much closer to San Pedro than the mountain lagoons, so you spend less time in a van and stay far below 4,000 meters.
 
 Don't book a tour because it advertises sunset at the Mirador de Ckari: the viewpoint has been closed since 27 May 2026. Ask the operator which viewpoint it uses instead and whether the entry ticket is included. Our [Valle de la Luna guide](/moon-valley-tours/) covers tickets, opening hours and the current sunset spots.
 
@@ -181,13 +181,13 @@ If you can add a fifth night, do, especially if your flights are expensive or yo
 
 ### Only two days in February?
 
-Choose one main experience a day and don't try to fit in both highland trips. Valle de la Luna on the first afternoon and one full-day excursion on the second, if conditions and your acclimatisation allow, makes a practical pair. If the full-day route is closed, a lower trip can still make the visit worthwhile, but two days are not enough to count on every signature sight.
+Choose one main experience a day and don't try to fit in both highland trips. Valle de la Luna on the first afternoon and one full-day excursion on the second, if conditions and your acclimatization allow, makes a practical pair. If the full-day route is closed, a lower trip can still make the visit worthwhile, but two days are not enough to count on every signature sight.
 
 ### Can I do El Tatio and stargazing on the same day?
 
 You can, but it makes for a very long day. El Tatio can mean a pickup before 5 am, and a night tour can finish late. Leave time to recover, and if you have several days, put them on different dates.
 
-## What happens when a February tour is cancelled? {#cancellations}
+## What happens when a February tour is canceled? {#cancellations}
 
 A weather cancellation is inconvenient, but better than an unsafe journey. What you get back depends on the product, the operator, the timing and your booking's terms, so don't assume every cancellation means a full cash refund or that every operator moves you to another date automatically.
 
@@ -202,7 +202,7 @@ Before paying, save the listing and check:
 
 If you get a cancellation, ask what has closed and when the next decision will be made, and keep written confirmations and screenshots. If you have travel insurance, check the wording: a missed sightseeing day and a formal trip-disruption claim are often treated differently.
 
-Don't replace a cancelled tour with a self-drive on a closed mountain road. A tour that can still be booked online is not proof that the protected area is open.
+Don't replace a canceled tour with a self-drive on a closed mountain road. A tour that can still be booked online is not proof that the protected area is open.
 
 ## How to book February tours without locking yourself in
 
@@ -242,19 +242,19 @@ Carry the rain shell and put it on when you need it; wearing it all day in stron
 
 ## Altitude matters more than the February heat
 
-San Pedro sits at about 2,400 metres, while several of the famous trips reach 4,000–4,300 metres or more. Altitude sickness can affect anyone, however fit, in summer as in winter. Headache, nausea, unusual tiredness and dizziness are not ordinary travel fatigue.
+San Pedro sits at about 2,400 meters, while several of the famous trips reach 4,000–4,300 meters or more. Altitude sickness can affect anyone, however fit, in summer as in winter. Headache, nausea, unusual tiredness and dizziness are not ordinary travel fatigue.
 
 Give yourself time to adjust, drink plenty of water, don't overexert yourself and listen to your guide. **If you develop significant symptoms, go no higher: descend and get medical advice.** Confusion, difficulty walking or breathlessness at rest need urgent medical attention. See a travel doctor before the trip if you have health concerns or plan to climb well above the usual sightseeing routes.
 
-There is no single "one day to acclimatise" rule, because people respond differently. Our [altitude guide](/altitude/) gives the height of each excursion and explains the symptoms in more detail.
+There is no single "one day to acclimatize" rule, because people respond differently. Our [altitude guide](/altitude/) gives the height of each excursion and explains the symptoms in more detail.
 
 ## Getting there and getting around in February
 
-The usual gateway is El Loa airport (CJC) in Calama. San Pedro is about 100 km away, roughly 1 to 1.5 hours by road in normal conditions, plus waiting time at the airport. Shared and private transfers vary in price and in the area they serve, so book ahead if you arrive late or are staying outside the centre. Our [Calama airport guide](/calama-airport-to-san-pedro-de-atacama/) compares the options.
+The usual gateway is El Loa airport (CJC) in Calama. San Pedro is about 100 km away, roughly 1 to 1.5 hours by road in normal conditions, plus waiting time at the airport. Shared and private transfers vary in price and in the area they serve, so book ahead if you arrive late or are staying outside the center. Our [Calama airport guide](/calama-airport-to-san-pedro-de-atacama/) compares the options.
 
 You do not need a rental car for the popular guided excursions: the operators handle the long drives, the early departures and the route decisions on the day. If you do rent, confirm your insurance, which roads you are allowed on, whether the vehicle suits them and each site's rules. Never drive a closed route, a water crossing or a storm-damaged track on the assumption that the desert is always dry. Our guide to [San Pedro without a car](/san-pedro-de-atacama-without-car/) covers getting around.
 
-If you fly home internationally, leave a generous buffer: a cancelled tour and a delayed airport transfer are separate risks, and either can squeeze a tight schedule.
+If you fly home internationally, leave a generous buffer: a canceled tour and a delayed airport transfer are separate risks, and either can squeeze a tight schedule.
 
 ## Crossing into Bolivia for the Uyuni salt flat in February
 
@@ -275,7 +275,7 @@ If you can choose freely, April and May are worth a serious look; [Chile's touri
 
 ## Planning your February trip
 
-Travel in February with a plan and the freedom to change it. Go for the desert's colours, the huge landscapes and places that look unlike anywhere else, and treat the high Andes with respect: a bright afternoon in town does not make a road four kilometres up safe.
+Travel in February with a plan and the freedom to change it. Go for the desert's colors, the huge landscapes and places that look unlike anywhere else, and treat the high Andes with respect: a bright afternoon in town does not make a road four kilometers up safe.
 
 Book the experiences you care about, read the cancellation terms, start at a lower altitude and keep a spare day if you can. For most visitors, four or five nights, a flexible highland day and a stargazing night chosen by the Moon make a better February trip than a schedule packed with every tour.
 

@@ -22,13 +22,13 @@ Three full days can cover Moon Valley, stargazing, a lagoon outing and one major
 
 ## The three-day decision
 
-If you want the widest variety of landscapes, choose Piedras Rojas and the Altiplanic Lagoons as your main highland day. Choose El Tatio if sunrise steam is the experience you most want. Doing both is possible on some organised schedules, but it makes for a much more tiring visit.
+If you want the widest variety of landscapes, choose Piedras Rojas and the Altiplanic Lagoons as your main highland day. Choose El Tatio if sunrise steam is the experience you most want. Doing both is possible on some organized schedules, but it makes for a much more tiring visit.
 
-This is a DIY schedule. The cards above are separate bookings; for one supplier coordinating several departures, compare the [multi-day packages](/multi-day-tours/). A package may use a different order and does not automatically include an acclimatisation day.
+This is a DIY schedule. The cards above are separate bookings; for one supplier coordinating several departures, compare the [multi-day packages](/multi-day-tours/). A package may use a different order and does not automatically include an acclimatization day.
 
 | Day | Morning | Afternoon | Evening |
 |---|---|---|---|
-| 1 | Settle in and organise tickets | Moon Valley | Flexible dinner and rest |
+| 1 | Settle in and organize tickets | Moon Valley | Flexible dinner and rest |
 | 2 | Easy morning in town | Cejar or Baltinache, if timing fits | Stargazing with a dinner gap |
 | 3 | Piedras Rojas full day, or El Tatio instead | Continue the full-day trip, or rest after the geysers | Quiet dinner |
 
@@ -66,14 +66,14 @@ Arrange departure transport independently. A flight after a full-day tour is vul
 
 ## A faster version: Rainbow Valley, Cejar and El Tatio
 
-**Best for:** travellers on a 10–14 day Chile trip who want the essentials and are happy with two early starts. **Highest point:** about 4,300 m, on the last day.
+**Best for:** travelers on a 10–14 day Chile trip who want the essentials and are happy with two early starts. **Highest point:** about 4,300 m, on the last day.
 
 This version fills day two with a morning and an afternoon tour, then takes El Tatio on day three. You see more, and you rest less.
 
 **Day 1: Valle de la Luna**
 
 - Arrive in the morning, have lunch and rest.
-- 15:00–20:00: the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$35, 4.7/5 from 360+ reviews){{< /gyg-link >}} at sunset.
+- 15:00–20:00: the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$36 4.6/5 from 450+ reviews){{< /gyg-link >}} at sunset.
 - An early night.
 
 **Day 2: Rainbow Valley and Laguna Cejar, the classic double**
@@ -85,7 +85,7 @@ This version fills day two with a morning and an afternoon tour, then takes El T
 
 **Day 3: El Tatio at dawn, then the stars**
 
-- 04:30–05:10: pickup for the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from about US$79, 4.7/5 from 1,150+ reviews){{< /gyg-link >}}. Wear layers: it is often well below freezing at the geysers at sunrise.
+- 04:30–05:10: pickup for the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from about US$78 4.7/5 from 1,200+ reviews){{< /gyg-link >}}. Wear layers: it is often well below freezing at the geysers at sunrise.
 - About 06:30–08:30: the geyser field at sunrise, breakfast on site, and the Putana wetlands and Machuca on the way back.
 - 12:30: back in town for lunch and a two to three hour nap.
 - *Optional:* swap the nap for the [Puritama hot springs](/puritama-hot-springs-tours/) on an afternoon slot if you have the energy.
@@ -97,4 +97,4 @@ This version fills day two with a morning and an afternoon tour, then takes El T
 
 ## If you cannot choose between El Tatio and Piedras Rojas
 
-Add a day if you can. Our [four-day itinerary](/4-day-itinerary/) separates the two major highland departures. If three days are fixed, decide which experience matters more and let the other go. A first visit does not need to reproduce a catalogue of attractions to feel complete.
+Add a day if you can. Our [four-day itinerary](/4-day-itinerary/) separates the two major highland departures. If three days are fixed, decide which experience matters more and let the other go. A first visit does not need to reproduce a catalog of attractions to feel complete.

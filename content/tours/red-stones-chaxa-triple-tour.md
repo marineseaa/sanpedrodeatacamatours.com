@@ -1,56 +1,33 @@
 ---
 title: 'Triple tour: Red stones, highland lagoons and Chaxa Lagoon — Tour Details'
 h1: Red Stones, Highland Lagoons & Chaxa
-description: A second small-group route through the red rocks and flamingo country. Compare the meal wording and entry-fee arrangements with the Ruta Chile trip.
+description: A full day at Piedras Rojas, the highland lagoons and Laguna Chaxa in a small group, with breakfast and snacks.
 url: /tours/red-stones-chaxa-triple-tour/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_red_stones_chaxa_triple_tour
+lastmod: '2026-12-25'
 type: tour
 tourId: '632997'
 hubGroup: around
 ---
 
-A second small-group route through the red rocks and flamingo country. Compare the meal wording and entry-fee arrangements with the Ruta Chile trip. The included food is breakfast and snacks; do not assume a full lunch. Admission paid separately.
+This full-day tour visits the same main places as the [Ruta Chile tour](/tours/piedras-rojas-ruta-chile/): Piedras Rojas, the two highland lagoons and Laguna Chaxa. The differences are the food and the time at each stop.
 
-## A small-group alternative for the classic circuit
+## Triple tour or Ruta Chile?
 
-This is an alternative for travellers who want Piedras Rojas, the highland lagoons and Chaxa in one day. The listing caps the group at 14. That limits group size, but does not turn a shared itinerary into a private trip or guarantee extra time at a particular viewpoint.
+Choose the triple tour if you want longer stops. It plans 80 minutes at Piedras Rojas and an hour at Chaxa. Choose Ruta Chile if you prefer a cooked lunch and pickup at your hotel.
 
-Breakfast and snacks are listed; lunch is not an automatic inclusion. Compare that with the Ruta Chile option before deciding which headline price represents better value for you. Reserve admission is also separate and the listing requests advance payment through the agency.
+With the entry fees added, the two cost almost the same.
 
-## What the advertised price covers
+## What to know about lunch and entry
 
-### Included in the checked listing
+You get breakfast and snacks, but lunch isn't listed. Bring something to eat for the middle of the day. Entry costs CLP 29,000 per person, and you pay it at the company's office before the tour.
 
-- English/Spanish guide
-- Shared transport
-- Breakfast and snacks
+## Who can't join?
 
-### Budget separately
+This tour isn't for children under 10, pregnant women or people with high blood pressure. It goes above 4,000 m, so take it on day three or later.
 
-- Park admission
+## If the weather is bad
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
+Wind, snow or storms can close one of the stops. Ask the company what happens then, and keep a free day after the tour in case it moves. Don't book a flight for the same evening.
 
-## Meeting point and return
-
-Pickup point in San Pedro; confirm your accommodation and exact meeting arrangements.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-Leave a full day for the route and avoid booking a flight immediately after the expected return. If a particular lagoon is essential to your trip, ask how the operator handles closures or road restrictions before paying.
-
-## Eligibility and details to confirm
-
-Listed as unsuitable for under-10s, pregnant travellers and people with high blood pressure.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/triple-tour-red-stones-highland-lagoons-and-chaxa-lagoon-t632997/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/piedras-rojas-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+Our [Piedras Rojas guide](/piedras-rojas-tours/) has tickets, driving times and what to pack.

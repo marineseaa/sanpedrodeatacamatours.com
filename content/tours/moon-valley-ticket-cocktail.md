@@ -1,57 +1,33 @@
 ---
 title: Valle de la Luna — Tour Details
 h1: Moon Valley with Entry & Cocktail
-description: An easier-to-budget alternative with the Valle de la Luna entrance ticket, snacks and a cocktail included. The itinerary covers the dunes, salt formations and s
+description: An afternoon in Valle de la Luna with hotel pickup, the entry ticket, snacks and a cocktail in one price.
 url: /tours/moon-valley-ticket-cocktail/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_moon_valley_ticket_cocktail
+lastmod: '2026-12-25'
 type: tour
 tourId: '471706'
 hubGroup: around
 ---
 
-An easier-to-budget alternative with the Valle de la Luna entrance ticket, snacks and a cocktail included. The itinerary covers the dunes, salt formations and sunset viewpoint. Compare the included entrance ticket with cheaper transport-and-guide-only options.
+This Valle de la Luna tour is the easy option. The company buys your entry ticket, picks you up at your hotel, and serves snacks and a cocktail.
 
-## Moon Valley with admission and a cocktail
+## Is it worth the extra money?
 
-This option is for travellers who want the reserve ticket bundled with sightseeing, snacks and a cocktail. Compare its total against the cheaper shared outing after adding that other product’s admission cost and your transport to its agency meeting point.
+Yes, if you value the pickup or don't want to buy a ticket online. The [shared tour](/tours/moon-valley-shared-sightseeing/) costs about US$16 less once you add its ticket, but you walk to the agency and bring your own water.
 
-Hotel pickup and drop-off appear in the inclusions, while another part of the description mentions a central return. If a hotel return matters, obtain a clear written answer for your address. A named inclusion is useful evidence, but it does not resolve contradictory logistics elsewhere in the listing.
+The landscape is the same on both. Don't pay more only for the cocktail.
 
-## What the advertised price covers
+## Will the van take you back to your hotel?
 
-### Included in the checked listing
+Drop-off is listed as included, but another part of the description mentions the center. Send a message with your address if you are staying outside town.
 
-- Guide
-- Hotel pickup and drop-off
-- Reserve entry
-- Snacks and cocktail
+## What to ask about sunset
 
-### Budget separately
+The Ckari viewpoint is closed, so companies use other places. Ask which one this tour uses. You can also see the sunset on your own from [Mars Valley](/mars-valley-sandboarding/#sunset), just outside town.
 
+## Can you go stargazing afterward?
 
+Yes, if there is time for dinner between the two. The tour ends after dark, so choose a late [stargazing session](/stargazing-tours/) or a different evening.
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
-
-## Meeting point and return
-
-Hotel pickup listed; confirm the exact return arrangement, as the description also mentions the town centre.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-Give the outing its own afternoon. A sunset tour followed by stargazing can work only when the finish time, dinner break and astronomy meeting point genuinely fit. Do not assume that the two operators coordinate their schedules.
-
-## Eligibility and details to confirm
-
-Listing excludes babies under 1, adults over 95 and people with recent surgery. Terrain still requires walking.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/san-pedro-de-atacama-valle-de-la-luna-guided-tour-t471706/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/moon-valley-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+This tour isn't suitable for people who have had recent surgery. Everyone else should still expect short walks on sand and uneven ground. Our [Valle de la Luna guide](/moon-valley-tours/) describes each stop.

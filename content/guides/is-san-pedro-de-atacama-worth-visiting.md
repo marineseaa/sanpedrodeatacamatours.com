@@ -22,7 +22,7 @@ San Pedro is worth considering if you want dramatic desert landscapes, highland 
 
 ## Who will get the most from the visit?
 
-Landscape-focused travellers have a strong reason to come: [Moon Valley](/moon-valley-tours/), [Piedras Rojas](/piedras-rojas-tours/) and [El Tatio](/el-tatio-geysers-tours/) provide different scenes rather than variations of one city tour. [Stargazing](/stargazing-tours/) adds an evening experience that works differently from the daytime outings. Our [full list of things to do](/things-to-do/) adds lagoons, rock art, hot springs and the town itself.
+Landscape-focused travelers have a strong reason to come: [Moon Valley](/moon-valley-tours/), [Piedras Rojas](/piedras-rojas-tours/) and [El Tatio](/el-tatio-geysers-tours/) provide different scenes rather than variations of one city tour. [Stargazing](/stargazing-tours/) adds an evening experience that works differently from the daytime outings. Our [full list of things to do](/things-to-do/) adds lagoons, rock art, hot springs and the town itself.
 
 You do not need to be a serious hiker to compare the standard vehicle-based tours, but you still need to consider walking, sun, cold and altitude. A van between stops does not make every excursion suitable for everyone.
 

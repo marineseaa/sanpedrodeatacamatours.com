@@ -1,0 +1,26 @@
+overline: In the Valley
+title: What to See in Valle de la Luna
+subtitle: Most tours stop at the first three places.
+numbered: false
+factLabel: 'Good to know:'
+items:
+- name: Duna Mayor
+  image: /images/gyg/466455-g1.webp
+  alt: Long dark dune below sharp ridges in Valle de la Luna
+  body: The big dune is a smooth wall of sand below sharp ridges. You can't walk on the sand itself, but a path climbs to a viewpoint above it.
+  fact: In summer, the dune closes at 17:00.
+- name: The Amphitheater
+  image: /images/gyg/347041-g2.webp
+  alt: Tilted rock wall above rippled sand in Valle de la Luna
+  body: Layers of rock and salt stand on their side in a long curve, like the seats of a huge theater.
+  fact: Late light brings out the ridges best.
+- name: Las Tres Marías
+  image: /images/gyg/347041-g3.webp
+  alt: Visitor in a red jacket beside a tall eroded rock figure
+  body: Wind and salt have carved these thin figures. People see three praying women in them, and that is where the name comes from.
+  fact: Stay behind the barrier. One figure has already been broken.
+- name: The valley floor
+  image: /images/gyg/466455-g0.webp
+  alt: White salt crust between rock towers in Valle de la Luna
+  body: A white crust of salt covers the ground between the rocks, so it can look as if it has snowed.
+  fact: 'Listen on a cool evening: the salt cracks as it shrinks.'

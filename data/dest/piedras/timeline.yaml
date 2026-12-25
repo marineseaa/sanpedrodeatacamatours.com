@@ -1,0 +1,46 @@
+overline: How the Day Runs
+title: 'Piedras Rojas Tour from San Pedro: The Day Step by Step'
+narrative: The company lists these stops and times. The order can change, because entry to the lagoons has a fixed time.
+summary:
+- metric: 10 hours
+  label: Pickup to drop-off
+- metric: 1 hour
+  label: At Piedras Rojas
+- metric: 30 minutes
+  label: At each lagoon
+- metric: 2 meals
+  label: Included
+stops:
+- time: Early morning
+  label: Hotel pickup
+  body: The van collects guests in San Pedro and drives south along the salt flat.
+  stay: ''
+  tip: Bring your jacket into the van, not just a sweater.
+- time: Morning
+  label: Miscanti and Miñiques lagoons
+  body: Two deep blue lagoons lie below volcanoes of the same names.
+  stay: 30 minutes each
+  tip: Walk slowly. This is the highest part of the day.
+- time: Middle of the day
+  label: Piedras Rojas
+  body: Walk with the guide beside the red rock and the pale lake.
+  stay: 1 hour
+  tip: Hold on to your hat, because it is usually windy.
+- time: Afternoon
+  label: Socaire and Toconao
+  body: The road back goes through two villages with old stone churches.
+  stay: 30 minutes and 1 hour
+  tip: Buy snacks here and support local families.
+- time: Late afternoon
+  label: Laguna Chaxa
+  body: Look for flamingos feeding in the salt flat before the last drive to town.
+  stay: 30 minutes
+  tip: Bring binoculars or a zoom lens.
+packTitle: Pack for Piedras Rojas
+pack:
+- Windproof jacket
+- Hat and gloves
+- Sunglasses and sunscreen
+- At least one liter of water
+- Closed shoes
+- Pesos or a card for entry

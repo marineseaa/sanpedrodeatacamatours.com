@@ -4,7 +4,7 @@ h1: 'Puritama Hot Springs Tours: Transfers & Entry Explained'
 description: Puritama is the slower-paced option for a thermal-pool visit between desert excursions. The featured reservation covers transport and assistance; the hot-spring
 url: /puritama-hot-springs-tours/
 date: '2026-10-09'
-lastmod: '2026-10-09'
+lastmod: '2026-12-25'
 faqDataKey: faq_puritama_hot_springs_tours
 type: landing
 layout: destination
@@ -13,46 +13,78 @@ hubGroup: places
 weight: 110
 breadcrumb: Puritama Hot Springs
 navTitle: Puritama Hot Springs
-heroImage: /images/product-832294.webp
-heroAlt: Puritama Hot Springs Transfer — operator listing photograph
+heroImage: /images/gyg/643747-g1.webp
+heroAlt: Small waterfall between the pools at Puritama hot springs
 ogImage: /images/puritama-hot-springs-tours-og.jpg
-heroSubtitle: A thermal-pool half day with the transport, admission and practical details kept clear.
+heroSubtitle: At Puritama, a warm river runs through a narrow canyon and fills eight natural pools joined by wooden walkways. You buy your own entry for a morning or an afternoon session, then drive or book a transfer.
+siteTagline: PURITAMA HOT SPRINGS FROM SAN PEDRO
+heroOverline: 19 miles (30 km) northeast of town
+heroCTAPrimary: See How to Get There
+heroCTAPrimaryHref: '#without-a-tour'
+heroCTASecondary: Compare Transfers
+heroCTASecondaryHref: '#comparison'
+trustCards:
+- label: Drive
+  value: About 40 minutes
+  detail: Each way from San Pedro
+- label: Entry
+  value: About CLP 38,000
+  detail: Per adult, booked online
+- label: Height
+  value: About 3,500 m
+  detail: A step up from town
+- label: Water
+  value: Warm, not hot
+  detail: About 28 to 33°C (82 to 91°F)
+galleryTitle: Puritama in Photos
+gallerySubtitle: Pools, walkways and tall grass in the canyon.
+galleryAltBase: Puritama hot springs
+editorialOverline: The Details
+editorialTitle: Planning Your Puritama Visit
+editorialSubtitle: Tickets, sessions, the pools and what to bring.
+comparisonDataKey: comparison_puritama
+comparisonAriaLabel: Comparison of a Puritama transfer and driving yourself
+heroImageAlt: Small waterfall between the pools at Puritama hot springs
 ---
 
-Puritama is the slower-paced option for a thermal-pool visit between desert excursions. The featured reservation covers transport and assistance; the hot-springs entrance ticket is separate, so coordinate both before you book.
+The springs at Puritama come out of the rock and feed a small river at the bottom of a canyon. Reeds and tall grass grow on both sides, so the place feels green after days of sand and salt.
 
-## Choose Puritama for time in warm water
+## What to Expect at the Pools
 
-If you would rather spend a half day soaking than moving between viewpoints, Puritama offers a different rhythm from the standard Atacama sightseeing circuits. The listing describes a developed thermal site with natural pools, changing facilities and terraces. It is a bathing visit, not the geothermal sunrise experience sold as [El Tatio](/el-tatio-geysers-tours/).
+The eight pools follow one another down the canyon. Wooden walkways and steps join them, and there are changing rooms and terraces. The upper pools are usually the warmest and the busiest. Walk to the lower ones if you want more space.
 
-The selected product has limited written review evidence. We present its service and conditions without turning its small rating sample into a sweeping quality claim. Read the current operator information and ask questions where your requirements are specific.
+Bring everything you need. Towels, food and drinks aren't included in the transfer or in the entry fee.
 
-## A transfer price is not the total visit price
+## Is Puritama Good on Arrival Day?
 
-The listing includes San Pedro pickup and drop-off, round-trip transportation, a guide and assistance. It **excludes entry to Puritama**, as well as towels, meals and drinks. An attractive transport price therefore needs a second line in your budget for admission.
+It is better on day two or later. The pools are about 1,100 m higher than San Pedro, and a warm bath can make you dizzy if your body isn't used to the height. Don't use it as a cure for altitude sickness. If you have a headache or feel sick, stay in town and read the [altitude guide](/altitude/).
 
-Before reserving, ask whether the supplier helps secure the correct entry slot and which purchase should be made first. Two separately bookable components can have different availability and cancellation conditions. A confirmed van seat should not be interpreted as a reserved pool admission.
+Later in your stay, it is a gentle step between the town and [El Tatio](/el-tatio-geysers-tours/).
 
-## What the half day looks like
+## Puritama, El Tatio and Guatin
 
-The advertised duration is around four and a half hours, including the journey. The description gives time to use the thermal pools and enjoy the surrounding canyon scenery before returning to San Pedro. It does not establish four and a half hours in the water.
+These three names are easy to mix up, because they are on the same side of town.
 
-Plan a light schedule afterwards. If your accommodation is outside the urban area, give the exact address to the provider and clarify pickup coverage. The current listing says hotel pickup and drop-off, but older descriptions used a central return; your dated confirmation should settle the arrangement.
+- **Puritama** is a managed site with pools and an entry ticket.
+- **El Tatio** is a geyser field. Its own pool is closed.
+- **Guatin** is a canyon of tall cacti where companies run hikes. It isn't a spa.
 
-## Puritama, Purilibre or Cejar?
+You may also see tours to "Puri Libre" or "Purilibre". That is a different place on the river, so check the name before you pay.
 
-These names are not interchangeable. Puritama is the developed thermal-pool visit described here. A product marketed as Purilibre or a river trek can involve a different location, access and amount of walking. Check the destination before treating a cheaper similarly named trip as the same booking.
+## Steps and Access
 
-[Cejar](/laguna-cejar-tours/) is a salt-lagoon outing where floating and the wider salt-flat circuit are the purpose. Choose Puritama for warm-water soaking; choose Cejar for saltwater buoyancy and lagoon scenery. A cocktail or snack inclusion should be secondary to that basic difference.
+There are steps between the pools, and the path from the parking area is steep. We found no clear information about step-free access. If you have trouble walking, ask the site before you buy a ticket.
 
-## Ask about access rather than assuming an easy day
+## What to Pack for Puritama
 
-A relaxed activity can still involve uneven approaches, steps and walking between pools. The scraped listing did not supply a detailed suitability panel, so we cannot certify step-free access or infer that it suits every medical condition. Describe your needs to the provider and ask about both the vehicle and the site.
+- Swimsuit and towel
+- Sandals or water shoes with grip
+- Drinking water and a snack
+- Sun hat and a warm layer
+- Your ticket, saved on your phone
 
-Likewise, thermal water is not a treatment for altitude illness. If you are unwell after arrival, reconsider the outing and seek appropriate advice rather than using a pool visit as a remedy. Our [altitude guide](/altitude/) explains why how you feel should influence your plans.
+Ask at the entrance before you use sunscreen or lotion in the pools.
 
-## What to pack
+## Where Puritama Fits in Your Trip
 
-Take your own towel and swimwear, water, suitable footwear for changing areas and dry clothes for the return. Bring a warm layer even on a sunny day. Ask about the site’s current bathing and personal-care-product rules before entering the water.
-
-In a [four-day itinerary](/4-day-itinerary/), Puritama works as an alternative to an additional lagoon tour. You do not have to complete every excursion on the catalogue: leaving time for a slower half day may make the highland days more enjoyable.
+It works well as the rest day in a [four-day itinerary](/4-day-itinerary/). If you would rather save money, spend that half day walking in [Mars Valley](/mars-valley-sandboarding/) or cycling near town.

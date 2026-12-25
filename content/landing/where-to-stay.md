@@ -1,10 +1,19 @@
 ---
 title: 'Where to Stay in San Pedro de Atacama: Best Areas and Hotels'
 h1: 'Where to Stay in San Pedro de Atacama: Best Areas and Hotels'
-description: Stay in or next to San Pedro's walkable centre unless you book an all-inclusive lodge. The areas compared, hotels by budget, lodges and the pickup rules to check.
+description: Stay in or next to San Pedro's walkable center unless you book an all-inclusive lodge. The areas compared, hotels by budget, lodges and the pickup rules to check.
 url: /where-to-stay/
 date: '2026-10-09'
-lastmod: '2026-10-09'
+lastmod: '2026-12-25'
+stayAddress: 'San Pedro de Atacama, Chile'
+tourId: '345946'
+dataKey: atacama_offers
+heroCTAPrimary: See Three Good Hotels
+heroCTAPrimaryHref: '#picks'
+heroCTASecondary: Compare the Areas
+heroCTASecondaryHref: '#areas'
+hideHeroPrice: true
+hideTourTrust: true
 faqDataKey: faq_where_to_stay
 type: landing
 layout: stay
@@ -12,12 +21,18 @@ hubGroup: planning
 heroImage: /images/atacama-oasis.webp
 heroAlt: Green vegetation in an Atacama oasis
 ogImage: /images/where-to-stay-og.jpg
-heroSubtitle: The walkable centre against the quiet ayllus, hotels from hostels to all-inclusive lodges, and the pickup boundary to check before you pay.
+heroSubtitle: The walkable center against the quiet ayllus, hotels from hostels to all-inclusive lodges, and the pickup boundary to check before you pay.
 ---
 
-For a first visit without a car, stay in or right next to the walkable centre around Caracoles and the plaza. That one decision avoids most first-trip problems, from missed tour pickups to long walks home on dark dirt roads. Outlying lodges and ayllu cabins give you quiet and darker skies, but confirm excursion pickups and late-night returns before you trade walking convenience for distance.
+For a first visit without a car, stay in or right next to the walkable center around Caracoles and the plaza. That one decision avoids most first-trip problems, from missed tour pickups to long walks home on dark dirt roads. Outlying lodges and ayllu cabins give you quiet and darker skies, but confirm excursion pickups and late-night returns before you trade walking convenience for distance.
 
-## Choose the area around your tour logistics
+We checked the three hotels below on Booking.com on December 25, 2026. Hotel links on this page are affiliate links, so we may earn a commission if you book, at no extra cost to you.
+
+## Our three picks for day tours {#picks}
+
+{{< stay-cards >}}
+
+## Choose the area around your tours {#areas}
 
 The best location works before dawn and after dark as well as at midday. A central stay lets you walk to agencies, dinner and meeting points. An outlying lodge may be attractive for space and quiet, but then transport becomes part of the accommodation decision.
 
@@ -25,8 +40,8 @@ San Pedro has two zones. The town core is a grid of dirt streets around the plaz
 
 | Area | Distance to the plaza | Feel | Good points | Drawbacks | Suits |
 |---|---|---|---|---|---|
-| Centre: Caracoles, the plaza, Gustavo Le Paige, Tocopilla | 0–5 minutes' walk | Lively, touristy, dusty | Walk to restaurants and tour offices; easy pickups; no car needed | Bar noise and live music some nights; small rooms; light pollution | First visits, short stays, no car |
-| Edge of the centre: Domingo Atienza, Toconao, Licancabur streets, Solcor | 5–15 minutes' walk | Quieter, residential | Still walkable; bigger gardens and pools; calmer nights | A dark walk home; dogs at night | Couples, mid-range and boutique stays |
+| Center: Caracoles, the plaza, Gustavo Le Paige, Tocopilla | 0–5 minutes' walk | Lively, touristy, dusty | Walk to restaurants and tour offices; easy pickups; no car needed | Bar noise and live music some nights; small rooms; light pollution | First visits, short stays, no car |
+| Edge of the center: Domingo Atienza, Toconao, Licancabur streets, Solcor | 5–15 minutes' walk | Quieter, residential | Still walkable; bigger gardens and pools; calmer nights | A dark walk home; dogs at night | Couples, mid-range and boutique stays |
 | Ayllus of Larache, Yaye and Séquitor (south-west) | 1–3 km | Rural oasis, lodges | Space, gardens, volcano views; home to explora, Tierra Atacama and Cumbres | Too far to walk comfortably at night; hotel shuttle or bike | Luxury and all-inclusive stays |
 | Ayllu de Quitor and the Catarpe valley (north) | About 3 km | Canyon, very quiet | Dark skies, river valley, near Pukará de Quitor | Isolated without hotel transport | Nayara Alto Atacama guests, stargazers |
 | Ayllus of Solor, Coyo and Cúcuter (south) | 4–8 km | Open desert, cabins, glamping | Darker skies near town, views of Licancabur, holiday cabins | A car is essential; some tour vans will not collect here | Self-drivers, families in cabins, glamping |
@@ -35,8 +50,8 @@ To see what is available, search {{< hotel-link "area_centre" >}}all stays in ce
 
 How to choose:
 
-- No car and booking group tours? Stay in the centre or within about 10 minutes' walk of it. Many shared tours collect only from central addresses or a meeting point, so ask your operator before booking anywhere out in the ayllus.
-- Renting a car? An ayllu cabin or lodge gives you the quiet, the stars and free parking. The [stargazing guide](/stargazing-tours/) explains why even a few kilometres from town makes a visible difference to the sky.
+- No car and booking group tours? Stay in the center or within about 10 minutes' walk of it. Many shared tours collect only from central addresses or a meeting point, so ask your operator before booking anywhere out in the ayllus.
+- Renting a car? An ayllu cabin or lodge gives you the quiet, the stars and free parking. The [stargazing guide](/stargazing-tours/) explains why even a few kilometers from town makes a visible difference to the sky.
 - Going all-inclusive? Location matters much less, because the lodge drives you everywhere.
 
 ## Tours to book once your bed is settled
@@ -47,7 +62,7 @@ Whichever area you choose, you will want sunset at **Valle de la Luna**, the daw
 
 | Question | Answer |
 |---|---|
-| Best area for most visitors | The centre and the streets off Caracoles: walkable, with tour pickups and restaurants |
+| Best area for most visitors | The center and the streets off Caracoles: walkable, with tour pickups and restaurants |
 | Best areas for quiet and stars | The ayllus of Solor, Séquitor, Coyo, Larache, Quitor and Catarpe, with a car or a hotel shuttle |
 | All-inclusive lodges | {{< hotel-link "explora" >}}explora Atacama{{< /hotel-link >}} for the widest excursion choice, {{< hotel-link "awasi" >}}Awasi Atacama{{< /hotel-link >}} for fully private guiding |
 | Design-led luxury | {{< hotel-link "tierra_atacama" >}}Tierra Atacama{{< /hotel-link >}}, reopened in 2025 |
@@ -56,19 +71,19 @@ Whichever area you choose, you will want sunset at **Valle de la Luna**, the daw
 | Budget hostel | {{< hotel-link "backpackers" >}}Backpackers San Pedro{{< /hotel-link >}} |
 | Glamping | {{< hotel-link "unai" >}}UNAI Atacama Luxury Tents{{< /hotel-link >}} in Ayllu de Solor |
 | How long to stay | Three to four nights at least; explora and Awasi require three |
-| How far ahead to book | For December–February, July, Easter and Chilean holidays, two to four months, and earlier for the favourite boutique hotels |
+| How far ahead to book | For December–February, July, Easter and Chilean holidays, two to four months, and earlier for the favorite boutique hotels |
 
 ## Central San Pedro: the practical default
 
-Staying within easy walking distance of the centre helps most if you book the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.7/5 from 360+ reviews){{< /gyg-link >}}, which departs from an agency at Tocopilla 418. It also helps when a tour finishes centrally instead of returning to your hotel.
+Staying within easy walking distance of the center helps most if you book the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}}, which departs from an agency at Tocopilla 418. It also helps when a tour finishes centrally instead of returning to your hotel.
 
-Check the property's actual entrance, not only the neighbourhood label. Ask about the walking surface, lighting, luggage access and whether staff are available for your arrival time. A short map distance can still be awkward with bags or after a late session.
+Check the property's actual entrance, not only the neighborhood label. Ask about the walking surface, lighting, luggage access and whether staff are available for your arrival time. A short map distance can still be awkward with bags or after a late session.
 
 Caracoles and the plaza are useful reference points for food and agencies. If quiet matters, ask where the room faces and whether it is close to a busy street or a shared courtyard; rooms near the Caracoles bars can hear live music until after midnight. For a tour-heavy visit, put reliable rest ahead of amenities you will barely use. Hot water, heating or warm bedding, an early breakfast arrangement and somewhere to store luggage affect your trip more than a decorative pool photograph.
 
 ## Outlying properties: confirm the transport in writing
 
-Several featured excursions explicitly exclude the surrounding ayllus from pickup or drop-off. The {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (4.7/5 from 1,150+ reviews){{< /gyg-link >}} collects only within urban San Pedro and excludes locations including Quitor, Yaye, Checar, Séquitor, Solor and Coyo; the [El Tatio guide](/el-tatio-geysers-tours/) has the details. The {{< gyg-link tour="542449" >}}Llama Stargazing Experience (4.7/5 from 810+ reviews){{< /gyg-link >}} also excludes outlying ayllus from its returns; see the [stargazing guide](/stargazing-tours/).
+Several featured excursions explicitly exclude the surrounding ayllus from pickup or drop-off. The {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (4.7/5 from 1,200+ reviews){{< /gyg-link >}} collects only within urban San Pedro and excludes locations including Quitor, Yaye, Checar, Séquitor, Solor and Coyo; the [El Tatio guide](/el-tatio-geysers-tours/) has the details. The {{< gyg-link tour="542449" >}}Llama Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} also excludes outlying ayllus from its returns; see the [stargazing guide](/stargazing-tours/).
 
 Ask the accommodation how you will get to a very early pickup and back from a late astronomy session. Then ask the excursion operator separately. "Tours available from the hotel" does not mean an independently purchased GetYourGuide booking includes the hotel's own transfer service.
 
@@ -78,28 +93,30 @@ Violent crime is very rare in San Pedro. The real hazards are unlit dirt roads a
 
 ## Hotels by budget compared
 
-We do not list room prices or review scores: both change with your dates. Use the links to check live rates and the property's own description.
+Prices change with your dates, so open the links for current rates.
+
+{{< stay-map address="San Pedro de Atacama, Chile" zoom="14" label="San Pedro de Atacama" >}}
 
 | Hotel | Budget level | Location | What it offers | Suits |
 |---|---|---|---|---|
-| explora Atacama | All-inclusive luxury | Ayllu de Larache, about 10 minutes' walk from town | 50 rooms on 17 hectares, more than 40 guided explorations in groups of up to eight, its own observatory, pools, horses; three-night minimum | Active travellers, stargazers |
+| explora Atacama | All-inclusive luxury | Ayllu de Larache, about 10 minutes' walk from town | 50 rooms on 17 hectares, more than 40 guided explorations in groups of up to eight, its own observatory, pools, horses; three-night minimum | Active travelers, stargazers |
 | Awasi Atacama (Relais & Châteaux) | All-inclusive luxury | Edge of town | A private guide and 4x4 for each room, adobe casitas with patios; three-night minimum | Honeymoons, privacy |
 | Tierra Atacama | All-inclusive luxury | Ayllu de Yaye and Séquitor, about 10 minutes' stroll from town | Reopened in 2025 after a full refurbishment, 28 rooms, views of Licancabur, spa | Design lovers, food lovers |
 | {{< hotel-link "nayara" >}}Nayara Alto Atacama{{< /hotel-link >}} | All-inclusive luxury, or bed and breakfast | Catarpe valley, Ayllu de Quitor, about 3 km out | 42 rooms, several pools, spa, observatory; one full-day or two half-day excursions per night on the all-inclusive plan | Wellness, dark skies, families |
 | UNAI Atacama Luxury Tents | Luxury glamping | Ayllu de Solor, about 5 km out | Five tents of 40–60 m², hot tubs on the larger tents, solar power; plans from bed and breakfast to all-inclusive; no pool | Couples, families (tents sleep up to five) |
 | {{< hotel-link "cumbres" >}}Hotel Cumbres San Pedro de Atacama{{< /hotel-link >}} (formerly Kunza) | Upscale, with an all-inclusive option | Las Chilcas, about 2 km out | 60 bungalow rooms, several pools, spa; all-inclusive excursions are shared with other guests | Families, all-inclusive on a smaller budget |
-| Hotel Desertica | Boutique | Caracoles 455, centre | 12 rooms in a former Atacameño orchard, pool, restaurant | Couples who want a calm central base |
+| Hotel Desertica | Boutique | Caracoles 455, center | 12 rooms in a former Atacameño orchard, pool, restaurant | Couples who want a calm central base |
 | Hotel Terrantai | Boutique | Tocopilla 411, about 100 m from the plaza | Adobe and river-stone rooms, small pool (no under-14s), wine tastings | Couples, location first |
 | Hotel Pascual Andino | Boutique | Gustavo Le Paige 150, about 100 m from Caracoles | 10 rooms with private patios, breakfast boxes for early tours, free parking | An all-round central base |
 | {{< hotel-link "casa_solcor" >}}Casa Solcor Boutique Bed & Breakfast{{< /hotel-link >}} | Boutique bed and breakfast | Ayllu de Solcor, about 10 minutes' walk | Pools, hot tubs, gardens | Couples who want space |
 | {{< hotel-link "altiplanico" >}}Altiplanico Atacama{{< /hotel-link >}} (sold as Our Habitas Atacama for a time) | Upscale | Domingo Atienza 282, about 10 minutes' walk | Adobe village design, pool, spa | Style seekers who accept uneven service |
 | {{< hotel-link "noi" >}}NOI Casa Atacama{{< /hotel-link >}} | Upscale | Tocopilla, about 5 minutes south of Caracoles | Solar-heated pool, spa, large rooms | Families, pool time |
-| La Casa de Don Tomás | Mid-range | Edge of the centre | Pool, classic rooms | Value seekers |
-| Hotel Don Raúl | Mid-range | Centre | Simple, central | Budget couples |
-| Backpackers San Pedro | Budget | About 500 m from the centre | Dorms and private rooms, a social atmosphere | Solo travellers |
+| La Casa de Don Tomás | Mid-range | Edge of the center | Pool, classic rooms | Value seekers |
+| Hotel Don Raúl | Mid-range | Center | Simple, central | Budget couples |
+| Backpackers San Pedro | Budget | About 500 m from the center | Dorms and private rooms, a social atmosphere | Solo travelers |
 | {{< hotel-link "mamatierra" >}}Hostal Mamatierra{{< /hotel-link >}} | Budget | Town | Calm and well run | Quieter backpackers |
-| {{< hotel-link "casa_voyage" >}}Casa Voyage Hostel{{< /hotel-link >}} | Budget | About 700 m from the centre | Family-friendly hostel | Families on a budget |
-| {{< hotel-link "campo_base" >}}Hostal Campo Base{{< /hotel-link >}} | Budget | Town | Small hostel | Solo travellers |
+| {{< hotel-link "casa_voyage" >}}Casa Voyage Hostel{{< /hotel-link >}} | Budget | About 700 m from the center | Family-friendly hostel | Families on a budget |
+| {{< hotel-link "campo_base" >}}Hostal Campo Base{{< /hotel-link >}} | Budget | Town | Small hostel | Solo travelers |
 | {{< hotel-link "aji_verde" >}}Aji Verde Hostel San Pedro{{< /hotel-link >}} | Budget | Town | Parking, private rooms | Couples on a budget |
 
 ## Our hotel picks
@@ -126,7 +143,7 @@ It suits couples and honeymoons on a budget below the lodges.
 
 {{< hotel-link "explora" >}}explora Atacama{{< /hotel-link >}} was the first upscale lodge in San Pedro and still suits people who want to hike, ride and cycle. It offers more than 40 guided explorations in groups of eight or fewer, and its own observatory, opened in 2008, has a 40 cm (16-inch) Meade telescope with sessions for guests. The 50 rooms sit on 17 hectares in Ayllu de Larache, about a 10-minute walk from town. Meals, an open bar, airport transfers, excursions and spa access are included, with a three-night minimum. The lodge is social and active, not the most opulent; standard rooms are simpler than the price suggests, and the suites are a big step up.
 
-Active travellers, stargazers and solo travellers who like company will get the most from it.
+Active travelers, stargazers and solo travelers who like company will get the most from it.
 
 ### Private guiding for each room: Awasi Atacama
 
@@ -148,7 +165,7 @@ It suits spa-and-stars couples and families; guests praise the guides with child
 
 ### All-inclusive with shared excursions: Hotel Cumbres
 
-Hotel Cumbres San Pedro de Atacama is the former Hotel Kunza, which no longer trades under that name. It has 60 bungalow-style rooms on a large property about 2 km from town, with several pools and a spa. Its all-inclusive excursions run with other guests, not privately. The programme is priced for two or more people, so single travellers pay a supplement, and with only a few rooms booked transfers may be a shared regular service or cost extra for a private one. Service gets mixed reviews.
+Hotel Cumbres San Pedro de Atacama is the former Hotel Kunza, which no longer trades under that name. It has 60 bungalow-style rooms on a large property about 2 km from town, with several pools and a spa. Its all-inclusive excursions run with other guests, not privately. The program is priced for two or more people, so single travelers pay a supplement, and with only a few rooms booked transfers may be a shared regular service or cost extra for a private one. Service gets mixed reviews.
 
 It suits families and value-minded all-inclusive buyers.
 
@@ -162,11 +179,11 @@ It suits couples and families (family tents sleep up to five) who want something
 
 {{< hotel-link "backpackers" >}}Backpackers San Pedro{{< /hotel-link >}} is consistently one of the best-reviewed hostels in town, with dorms and private rooms, a social atmosphere and staff who book tours and suggest places to eat. Quieter alternatives are Hostal Mamatierra, the small Hostal Campo Base and Casa Voyage Hostel, which suits budget families.
 
-It suits solo travellers and backpackers heading for Uyuni.
+It suits solo travelers and backpackers heading for Uyuni.
 
 ### Mid-range value
 
-{{< hotel-link "don_tomas" >}}La Casa de Don Tomás{{< /hotel-link >}} has a pool and sits at the edge of the centre, so you still walk to dinner. It is nothing fancy, but reliably comfortable. If you would rather be fully central, consider {{< hotel-link "don_raul" >}}Hotel Don Raúl{{< /hotel-link >}}.
+{{< hotel-link "don_tomas" >}}La Casa de Don Tomás{{< /hotel-link >}} has a pool and sits at the edge of the center, so you still walk to dinner. It is nothing fancy, but reliably comfortable. If you would rather be fully central, consider {{< hotel-link "don_raul" >}}Hotel Don Raúl{{< /hotel-link >}}.
 
 ### Also considered
 
@@ -174,7 +191,7 @@ It suits solo travellers and backpackers heading for Uyuni.
 - NOI Casa Atacama has a good location and a pool, but guests rate its value for money lower than most hotels in town.
 - {{< hotel-link "quelana" >}}Lodge Quelana{{< /hotel-link >}}, in Solor, is popular with families. You will need a car.
 
-## Best by traveller type
+## Best by traveler type
 
 | You are… | Stay at | Why |
 |---|---|---|
@@ -183,25 +200,25 @@ It suits solo travellers and backpackers heading for Uyuni.
 | Stargazers | explora or Nayara (both with observatories), UNAI or a Solor cabin | Darker skies, astronomy on site |
 | Pool lovers | Nayara, Cumbres or Casa Solcor | Larger pool areas; many in-town pools are tiny |
 | Lower-impact travel | UNAI (solar powered) or explora (17 ha of conservation land) | Lower-impact operations |
-| Solo travellers | Backpackers San Pedro, Campo Base or explora | Social, safe, central |
+| Solo travelers | Backpackers San Pedro, Campo Base or explora | Social, safe, central |
 | Self-drivers | Ayllu cabins in Solor, Coyo or Séquitor, or Pascual Andino (free parking) | Parking, quiet |
 | One night before or after Uyuni | Any central hostel | Early border-tour pickups are central |
 
 ## All-inclusive or book your own tours?
 
-An all-inclusive lodge charges a premium for the way you see the desert. A trip where you book your own room and shared tours covers the same headline sights for much less per person. The lodges earn their price with small-group or private guiding, flexible timing that avoids the crowds, excellent food and not having to organise anything.
+An all-inclusive lodge charges a premium for the way you see the desert. A trip where you book your own room and shared tours covers the same headline sights for much less per person. The lodges earn their price with small-group or private guiding, flexible timing that avoids the crowds, excellent food and not having to organize anything.
 
-Booking it yourself, a typical three-night plan pairs a central room with four shared tours: the {{< gyg-link tour="471706" >}}Valle de la Luna tour with entry and cocktail (4.5/5 from 440+ reviews){{< /gyg-link >}}, El Tatio at sunrise, the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 850+ reviews){{< /gyg-link >}} and the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}, plus an evening of stargazing. Add the reserve entry fees, a shared [Calama airport transfer](/calama-airport-to-san-pedro-de-atacama/) and meals. If you want fewer bookings, the {{< gyg-link tour="374134" >}}Best of Atacama: 4 Tours in 3 Days combo (4.7/5 from 340+ reviews){{< /gyg-link >}} bundles the main trips. The [tours guide](/tours/) compares the options.
+Booking it yourself, a typical three-night plan pairs a central room with four shared tours: the {{< gyg-link tour="471706" >}}Valle de la Luna tour with entry and cocktail (4.5/5 from 460+ reviews){{< /gyg-link >}}, El Tatio at sunrise, the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} and the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}, plus an evening of stargazing. Add the reserve entry fees, a shared [Calama airport transfer](/calama-airport-to-san-pedro-de-atacama/) and meals. If you want fewer bookings, the {{< gyg-link tour="374134" >}}Best of Atacama: 4 Tours in 3 Days combo (4.7/5 from 360+ reviews){{< /gyg-link >}} bundles the main trips. The [tours guide](/tours/) compares the options.
 
 | Lodge | Style of excursions |
 |---|---|
-| Hotel Cumbres (all-inclusive programme) | Shared with other guests |
+| Hotel Cumbres (all-inclusive program) | Shared with other guests |
 | Nayara Alto Atacama | Small groups, flexible |
 | explora Atacama | Groups of up to eight, more than 40 options |
 | Tierra Atacama | Small groups |
 | Awasi Atacama | A private guide and 4x4 for each room |
 
-Go all-inclusive if you have three or four nights and a generous budget, dislike early-morning bus convoys, want hikes, horse rides or bike routes that group agencies do not run, or are celebrating something. Book your own tours if you are on a budget, travelling solo (all-inclusive single travellers pay supplements), want maximum flexibility or are heading on to Uyuni. A middle path is a boutique hotel in town plus one private tour for the day that matters most, such as El Tatio or the altiplanic lagoons.
+Go all-inclusive if you have three or four nights and a generous budget, dislike early-morning bus convoys, want hikes, horse rides or bike routes that group agencies do not run, or are celebrating something. Book your own tours if you are on a budget, traveling solo (all-inclusive single travelers pay supplements), want maximum flexibility or are heading on to Uyuni. A middle path is a boutique hotel in town plus one private tour for the day that matters most, such as El Tatio or the altiplanic lagoons.
 
 ## What to expect from hotels in San Pedro
 
@@ -226,7 +243,7 @@ If accessibility matters, expect dirt streets, adobe thresholds and steps. Very 
 1. Save 19% with the IVA exemption. Under Article 12, letter E, No. 17 of Decree-Law 825, non-resident foreign tourists do not pay Chile's 19% VAT on lodging if they pay in foreign currency and show their passport and PDI tourist entry slip. Diario Financiero reported that Chile's tax service (SII) told the consumer agency Sernac that hotels cannot insist on US dollars: "basta con que el pago se realice en moneda extranjera" (it is enough that payment is made in a foreign currency). The hotel then issues an export invoice. Only SII-registered hotels can offer it, they are not obliged to, and it does not apply after 59 days in Chile. Some booking sites show prices without IVA and charge it at the hotel if you do not qualify, so keep the PDI slip safe.
 2. Book early for peak dates. December to February, the July winter holidays, Easter, New Year and Chilean long weekends fill the top boutique hotels first. The [best time to visit](/best-time-to-visit/) guide covers the seasons.
 3. Choose free cancellation where it is offered. Flights to Calama and plans for the Bolivian border change often.
-4. Check minimum stays. explora and Awasi require three nights, and the Cumbres all-inclusive programme is priced for two people.
+4. Check minimum stays. explora and Awasi require three nights, and the Cumbres all-inclusive program is priced for two people.
 5. Ask about tour pickup before booking an ayllu hotel. If your tour operator will not come to you, you pay for taxis.
 6. Bring some cash in pesos. Several entry fees and small businesses take cash only, and the town's ATMs can run dry on busy weekends.
 7. Compare booking sites with booking direct. All-inclusive lodges rarely show live prices online, so email them; boutique hotels sometimes add extras such as transfers or breakfast boxes when you book direct.
@@ -239,7 +256,7 @@ If accessibility matters, expect dirt streets, adobe thresholds and steps. Very 
 | Barking dogs and walking home in the dark | Edge of town, ayllus | Stay central, carry a torch, ask for a transfer |
 | Bar and music noise | Rooms facing Caracoles | Request an interior or garden room |
 | Missing breakfast every day | Everywhere | Order breakfast boxes ahead |
-| "Too expensive for what you get" | Mid-range and upscale in town | San Pedro is pricey across the board; prioritise location and recent reviews over stars |
+| "Too expensive for what you get" | Mid-range and upscale in town | San Pedro is pricey across the board; prioritize location and recent reviews over stars |
 | Billing errors and duplicate charges | Several boutique hotels | Check card statements; get the export invoice if you claim the IVA exemption |
 | Hotel "far from everything" | Ayllu properties | Book only with a car or an all-inclusive plan |
 

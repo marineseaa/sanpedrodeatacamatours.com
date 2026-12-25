@@ -1,0 +1,24 @@
+overline: Is It for You?
+title: Is Puritama Worth the Price?
+subtitle: It is one of the more expensive half days here. You pay for quiet and warm water, not for big scenery.
+book:
+  label: Puritama is a good fit if…
+  items:
+  - text: You want a slow morning or afternoon between long tours.
+  - text: You have a car, or are happy to add a transfer.
+  - text: You want to get used to the height before El Tatio.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You have only two days.
+    link:
+      url: /2-day-itinerary/
+      label: See the two-day plan
+  - text: You want hot water, not warm.
+    link:
+      url: /things-to-do/
+      label: See other things to do
+  - text: You are watching your budget.
+    link:
+      url: /mars-valley-sandboarding/#without-a-tour
+      label: See Mars Valley on foot

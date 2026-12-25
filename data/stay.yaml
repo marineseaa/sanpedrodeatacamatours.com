@@ -1,6 +1,57 @@
-# data/stay.yaml -- hotel lookup for the hotel-link shortcode (inline mode).
-# No `title` and no `areas`: the homepage section stays inert by design.
-# Every url is a plain Booking.com hotel page, verified with audit_stay.py --verify-hotels.
+# Hotel cards read on Booking.com December 25, 2026. Prices: lowest private double with free cancellation, two adults, March 17-18, 2027.
+# Walks: OpenStreetMap foot router to the plaza (643 m, 838 m, 318 m).
+overline: "Where to Stay"
+title: "Where to Stay in San Pedro de Atacama for Day Tours"
+subtitle: "Stay in or near the center. Most tours start there or pick up only from hotels in town."
+page: "/where-to-stay/"
+cta: "Compare areas and hotels"
+homeText: "Choose a room **within about 10 minutes' walk of the plaza** if you don't have a car. You can walk to the tour offices and restaurants, and you are inside the pickup area for the early trips."
+cardsCta: "View Prices & Availability"
+cardsSource: "Booking.com"
+cardsChecked: "Lowest price for a private double room with free cancellation, two adults, March 17–18, 2027, including taxes and fees; checked December 25, 2026. Prices can change."
+cardsNote: "We haven't stayed at these places. Scores and review counts come from guests, so read recent reviews before you book."
+mapLead: "Going on other dates? See what is available in San Pedro on the map."
+map: { address: "San Pedro de Atacama, Chile", zoom: 15, label: "Places to stay in central San Pedro de Atacama" }
+cards:
+  - key: don_tomas
+    style: "Best all-round choice"
+    image: "/images/stay/don_tomas.webp"
+    alt: "Low adobe building and shady courtyard at Hotel La Casa de Don Tomás"
+    area: "South end of Tocopilla"
+    distance: "About 9 minutes' walk to the plaza"
+    score: "9.1"
+    reviews: "3,141"
+    price: "US$210"
+    points:
+      - "Outdoor pool and garden for free afternoons"
+      - "Breakfast is included in this price"
+      - "The Valle de la Luna tour starts on the same street"
+  - key: casa_voyage
+    style: "Best on a budget"
+    image: "/images/stay/casa_voyage.webp"
+    alt: "Small pool with yellow loungers in the garden of Casa Voyage Hostel"
+    area: "Láscar street"
+    distance: "About 11 minutes' walk to the plaza"
+    score: "9.0"
+    reviews: "1,199"
+    price: "US$56"
+    points:
+      - "This price is for a private double; a dorm bed was US$19"
+      - "Shared kitchen, handy before early tours"
+      - "Garden with a small pool and hammocks"
+  - key: desertica
+    style: "Best for a special trip"
+    image: "/images/stay/desertica.webp"
+    alt: "Lit garden path beside round adobe rooms at Hotel Desertica"
+    area: "Caracoles, the main street"
+    distance: "About 4 minutes' walk to the plaza"
+    score: "9.6"
+    reviews: "445"
+    price: "US$430"
+    points:
+      - "Adults only, with a pool and a quiet garden"
+      - "Breakfast is included in this price"
+      - "A cheaper rate was available without free cancellation"
 hotels:
   pascual_andino: { name: "Hotel Pascual Andino", url: "https://www.booking.com/hotel/cl/pascual-andino.html", tier: "upper", area: "centre", note: "Gustavo Le Paige 150, a short walk from Caracoles." }
   terrantai: { name: "Hotel Terrantai", url: "https://www.booking.com/hotel/cl/terrantai-lodge.html", tier: "upper", area: "centre", note: "Tocopilla 411, near the plaza." }

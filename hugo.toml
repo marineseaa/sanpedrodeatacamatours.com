@@ -33,6 +33,10 @@ stay22Campaign = "sanpedrodeatacamatours"
 stay22Provider = "booking"
 stay22Currency = "USD"
 twinNoun = "tour"
+reviewsSource = "reviews"
+reviewsDisclaimer = ""
+reviewsTitle = "Guest Reviews"
+guidesListDescription = "Guides to day trips from San Pedro de Atacama: which to choose, in what order, what they cost and when to go."
 heroOverline = "San Pedro de Atacama, Chile"
 heroImage = "/images/atacama-red-stones.webp"
 heroAlt = "Red rock beside a blue highland salt lagoon in the Atacama"
@@ -60,7 +64,7 @@ ctaBody = "Start with a trip close to town, then go higher once you have had a d
 footerTagline = "Atacama day trips, compared by place"
 footerDescription = "An independent guide to day trips from San Pedro de Atacama: where to go, what each trip costs and how high it takes you."
 footerSEOTitle = "Atacama Planning Guides"
-sitePriceFrom = "US$35"
+sitePriceFrom = "US$33"
 comparisonAriaLabel = "Comparison of day tours from San Pedro de Atacama"
 toursBreadcrumbLabel = "Tours"
 tourBackLinkText = "← All tours"
@@ -188,3 +192,24 @@ href = "/where-to-stay/"
 [[params.footerSEOLinks]]
 label = "Calama Airport Transfer"
 href = "/calama-airport-to-san-pedro-de-atacama/"
+
+# Fact cards: heights from official pages, lengths and prices from data/atacama_offers.json, December 25, 2026.
+[[params.trustCards]]
+label = "Closest place"
+value = "A few minutes"
+detail = "Mars Valley, just outside town"
+
+[[params.trustCards]]
+label = "Longest day trip"
+value = "10 hours"
+detail = "Piedras Rojas and the lagoons"
+
+[[params.trustCards]]
+label = "Shared tours"
+value = "From US$33"
+detail = "Per person; entry is often extra"
+
+[[params.trustCards]]
+label = "Highest day tours"
+value = "Above 4,000 m"
+detail = "Wait until day three or later"

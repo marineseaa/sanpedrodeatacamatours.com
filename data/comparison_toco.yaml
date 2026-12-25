@@ -1,0 +1,54 @@
+title: Cerro Toco or an Easier High Trip?
+subtitle: All three take you above 4,000 m. Only one is a climb.
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: Cerro Toco Climb
+  tourId: '983965'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: El Tatio at Sunrise
+  tourId: '345946'
+  highlight: false
+  cta: Check Availability
+- label: Piedras Rojas and Lagoons
+  tourId: '190853'
+  highlight: false
+  cta: Check Availability
+rows:
+- label: Price per person
+  values:
+  - From US$110
+  - From US$78
+  - From US$86
+- label: Highest point
+  values:
+  - 5,604 m
+  - About 4,300 m
+  - About 4,100 m
+- label: Walking
+  values:
+  - About 2 hours uphill, then down
+  - A short, mostly flat walk
+  - Short walks at each stop
+- label: Length
+  values:
+  - 7 hours
+  - 6 hours
+  - 10 hours
+- label: Entry
+  values:
+  - No fee found
+  - Included
+  - About CLP 29,000 extra
+- label: Nights in San Pedro first
+  values:
+  - At least 2 to 3; we suggest 4
+  - '2'
+  - '2'
+- label: Minimum age
+  values:
+  - 14 years
+  - 9 years
+  - 8 years

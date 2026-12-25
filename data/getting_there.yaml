@@ -1,0 +1,22 @@
+# Listings (pickup and meeting points); calama-airport guide.
+overline: "Getting There"
+title: "How to Get to San Pedro de Atacama and Where Tours Start"
+subtitle: "San Pedro has no airport for scheduled flights. You fly to Calama and finish the journey by road."
+arrival:
+  - title: "By shared transfer"
+    bestFor: "you are alone or in a couple."
+    points:
+      - "The drive takes about 1 hour 30 minutes. Shared seats start at US$30 per person each way."
+      - "Book at least two days ahead with your flight number. See the [airport transfer guide](/calama-airport-to-san-pedro-de-atacama/)."
+  - title: "By rental car"
+    bestFor: "you want to drive to the sights yourself."
+    points:
+      - "Pick the car up at Calama airport. The road to San Pedro is paved."
+      - "Many sights are on gravel roads, so read the rental rules about unpaved roads first."
+items:
+  - label: "Tours with pickup"
+    text: "The El Tatio, Piedras Rojas, Cejar, Rainbow Valley, sandboarding and Cerro Toco tours we compare collect you in San Pedro. Hotels outside the center are often excluded, so check your address before you pay."
+  - label: "Tours with a meeting point"
+    text: "The Valle de la Luna shared tour starts at Tocopilla 418, in the center. Arrive 10 minutes early."
+  - label: "Getting around town"
+    text: "You can walk across the center in about 10 minutes. Stay there if you don't have a car, because pickups are simpler. See [where to stay](/where-to-stay/)."

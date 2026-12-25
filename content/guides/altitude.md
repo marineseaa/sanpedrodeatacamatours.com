@@ -16,13 +16,13 @@ ogImage: /images/altitude-og.jpg
 navTitle: San Pedro altitude guide
 ---
 
-San Pedro is at about 2,400 metres, where most people sleep fine. The high day trips climb to between 4,000 and 4,900 metres within a couple of hours and then bring you back to town. Book your tours from lowest to highest, spend at least two nights in town before El Tatio or the altiplanic lagoons (more is better; the two can then go in either order), and do not go higher while you have symptoms, whatever you have prepaid.
+San Pedro is at about 2,400 meters, where most people sleep fine. The high day trips climb to between 4,000 and 4,900 meters within a couple of hours and then bring you back to town. Book your tours from lowest to highest, spend at least two nights in town before El Tatio or the altiplanic lagoons (more is better; the two can then go in either order), and do not go higher while you have symptoms, whatever you have prepaid.
 
 <!--more-->
 
 ## How high is San Pedro de Atacama?
 
-San Pedro de Atacama sits at about 2,400 metres (7,900 ft). The commonly cited figure is 2,407 m; other sources give 2,436–2,450 m, and the town's small airstrip is listed at 2,426 m. The oasis slopes gently down towards the Salar de Atacama, so the number depends on where you stand. That is about 280 m higher than Juf, the highest permanently inhabited village in the Alps, and about 800 m higher than Denver.
+San Pedro de Atacama sits at about 2,400 meters (7,900 ft). The commonly cited figure is 2,407 m; other sources give 2,436–2,450 m, and the town's small airstrip is listed at 2,426 m. The oasis slopes gently down towards the Salar de Atacama, so the number depends on where you stand. That is about 280 m higher than Juf, the highest permanently inhabited village in the Alps, and about 800 m higher than Denver.
 
 | Fact | Answer |
 |---|---|
@@ -38,7 +38,7 @@ San Pedro de Atacama sits at about 2,400 metres (7,900 ft). The commonly cited f
 | Water boils at | About 92 °C in town and 86 °C at El Tatio |
 | Emergency numbers in Chile | 131 ambulance (SAMU), 133 police (Carabineros), 132 fire |
 
-Is that high altitude? Technically, yes. The [CDC Yellow Book](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html) puts any unacclimatised traveller sleeping at 2,450 m or above, "and sometimes lower", at risk, and San Pedro sits right on that line. On your first night expect a mild headache, shorter breath on stairs and so-so sleep, not serious illness.
+Is that high altitude? Technically, yes. The [CDC Yellow Book](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html) puts any unacclimatised traveler sleeping at 2,450 m or above, "and sometimes lower", at risk, and San Pedro sits right on that line. On your first night expect a mild headache, shorter breath on stairs and so-so sleep, not serious illness.
 
 Calama, where you land, is at about 2,260 m, and the El Loa airport is listed at 2,326 m (some aviation databases give 2,299 m). A two-hour flight from Santiago takes you from near sea level to above 2,000 m, which is why your arrival day should be easy. The [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) and [getting there](/getting-there/) cover the trip into town.
 
@@ -48,7 +48,7 @@ For the first 48 hours, stay close to town altitude: sunset at **Valle de la Lun
 
 ## The town and the excursions are different exposures
 
-Staying in San Pedro does not put every tour at the same elevation. The featured Piedras Rojas listings describe stops at about 4,200 metres, and the El Tatio listing places the geyser field above 4,300 metres. The Uyuni crossing reaches about 4,900 metres at Sol de Mañana and includes overnight stays in the Bolivian highlands. Conditions on these high days also vary by season, so check the [best time to visit](/best-time-to-visit/) before you fix the order.
+Staying in San Pedro does not put every tour at the same elevation. The featured Piedras Rojas listings describe stops at about 4,200 meters, and the El Tatio listing places the geyser field above 4,300 meters. The Uyuni crossing reaches about 4,900 meters at Sol de Mañana and includes overnight stays in the Bolivian highlands. Conditions on these high days also vary by season, so check the [best time to visit](/best-time-to-visit/) before you fix the order.
 
 Will you get altitude sickness? Probably not badly in town, but quite possibly on the high tours. The CDC calls acute mountain sickness (AMS) "the most common form of altitude illness, affecting, for example, 25% of all visitors sleeping at altitudes >2,450 m (>8,000 ft) in Colorado." San Pedro sits at that threshold, so mild symptoms on night one are common and serious illness in town is rare.
 
@@ -91,7 +91,7 @@ Levels used below: low means close to town altitude; moderate is 3,000–3,900 m
 | Valle del Arcoíris (Rainbow Valley) | About 3,200–3,500 | About 10,500–11,500 | Moderate | Operators and guides give figures in this range |
 | Socaire | About 3,200–3,300 | About 10,500–10,800 | Moderate | Village stop on the lagoons day |
 | Termas de Puritama | About 3,500 | About 11,500 | Moderate | A good step-up day; see the [Puritama guide](/puritama-hot-springs-tours/) |
-| Piedras Rojas (Salar de Aguas Calientes) | About 4,000–4,200 | About 13,100–13,800 | High | See the [Piedras Rojas guide](/piedras-rojas-tours/) |
+| Piedras Rojas (Salar de Aguas Calientes) | About 3,940 | About 12,930 | High | See the [Piedras Rojas guide](/piedras-rojas-tours/) |
 | Laguna Tuyajto | About 4,000 | About 13,100 | High | Only on extended lagoon days |
 | Machuca village | About 4,000 | About 13,100 | High | El Tatio return stop; one source gives 3,814 m |
 | Monjes de la Pacana | About 4,100 | About 13,450 | High | The route crosses passes at about 4,800 m |
@@ -106,7 +106,7 @@ Levels used below: low means close to town altitude; moderate is 3,000–3,900 m
 | Sol de Mañana geysers (Bolivia) | About 4,900 | About 16,100 | Very high | Highest point of the standard Uyuni crossing |
 | Chajnantor plateau (ALMA array) | About 5,000–5,050 | About 16,400 | Very high | Not open to visitors |
 | Láscar summit | 5,592 | 18,346 | Very high | Active volcano; access varies with its activity |
-| Cerro Toco summit | 5,604 | 18,386 | Very high | Guided day climb from a trailhead at about 5,000 m |
+| Cerro Toco summit | 5,604 | 18,386 | Very high | Guided climb of about 7 hours from a trailhead at 5,000 to 5,200 m |
 | Licancabur summit | 5,916 | 19,409 | Very high | Expedition, usually from Bolivia |
 | Sairecabur summit | 5,971 | 19,590 | Very high | Some operators quote about 6,040 m |
 | Salar de Uyuni and Uyuni town | 3,656 | 11,995 | Moderate | End of the Uyuni crossing |
@@ -115,13 +115,13 @@ Most altitudes for natural sites are rounded and change with where you measure.
 
 Here is how the main bookable trips line up from low to high. Piedras Rojas and El Tatio are close in height and both return you to town for the night, so after two nights in San Pedro either can come first; our [guide to which tours to do first](/atacama-tour-order/) has full tour-order plans for 2 to 5 days:
 
-- Day 1, about 2,500 m: the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.7/5 from 360+ reviews){{< /gyg-link >}} goes out for sunset and returns you to town the same evening.
-- Low and gentle, about 2,300 m: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}} and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons excursion (4.5/5 from 140+ reviews){{< /gyg-link >}} both stay on the salt flat.
-- Night, close to town altitude: the {{< gyg-link tour="542449" >}}Llama Stargazing Experience (4.7/5 from 810+ reviews){{< /gyg-link >}} is an evening outside town, so book an early slot before a dawn trip.
+- Day 1, about 2,500 m: the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}} goes out for sunset and returns you to town the same evening.
+- Low and gentle, about 2,300 m: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}} and the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons excursion (4.6/5 from 160+ reviews){{< /gyg-link >}} both stay on the salt flat.
+- Night, close to town altitude: the {{< gyg-link tour="542449" >}}Llama Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} is an evening outside town, so book an early slot before a dawn trip.
 - Step up to about 3,500 m: the {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 35 reviews){{< /viator-link >}}, or the Puritama hot springs, which have no well-reviewed tour listing yet, so buy the official pool entry and arrange transport.
-- High, about 4,200 m: the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.7/5 from 850+ reviews){{< /gyg-link >}} reaches Miscanti, Miñiques and Piedras Rojas.
-- High and fast, about 4,320 m: {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,150+ reviews){{< /gyg-link >}} collects you before dawn.
-- Highest and sleeping high, about 4,900 m: the {{< gyg-link tour="774308" >}}4-Day Uyuni Salt Flats Tour (4.5/5 from 88 reviews){{< /gyg-link >}} should come last.
+- High, about 4,200 m: the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} reaches Miscanti, Miñiques and Piedras Rojas.
+- High and fast, about 4,320 m: {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise (4.7/5 from 1,200+ reviews){{< /gyg-link >}} collects you before dawn.
+- Highest and sleeping high, about 4,900 m: the {{< gyg-link tour="774308" >}}4-Day Uyuni Salt Flats Tour (4.6/5 from 100+ reviews){{< /gyg-link >}} should come last.
 
 ## How San Pedro compares with famous high places
 
@@ -149,7 +149,7 @@ You may read that El Tatio is higher than Mont Blanc. It is not: Mont Blanc is a
 |---|---|---|---|
 | AMS (acute mountain sickness, *soroche* or *puna*) | Your body has not yet adjusted to less oxygen. Common and usually mild. | A headache plus one or more of nausea, loss of appetite, dizziness or fatigue. The CDC says it "feels like a hangover". It usually starts 2–12 hours after arrival or ascent. | Do not go higher. Rest, use simple painkillers and skip the next high tour. It usually clears in 12–48 hours; descending 300 m or more helps quickly. |
 | HACE (high-altitude cerebral edema) | Swelling of the brain, the end stage of AMS. Rare below 4,300 m. | Confusion, stumbling or poor balance (ataxia), drowsiness, as if drunk | Emergency. Descend immediately and get oxygen and medical care. Without treatment, coma can follow within 12–24 hours of ataxia. |
-| HAPE (high-altitude pulmonary edema) | Fluid in the lungs. Affects up to 1 in 100 travellers above 4,300 m (CDC). | Breathlessness out of proportion to effort, then breathlessness at rest, cough, chest congestion, sometimes pink or bloody sputum | Emergency. Descend urgently and get oxygen. It can kill faster than HACE. |
+| HAPE (high-altitude pulmonary edema) | Fluid in the lungs. Affects up to 1 in 100 travelers above 4,300 m (CDC). | Breathlessness out of proportion to effort, then breathlessness at rest, cough, chest congestion, sometimes pink or bloody sputum | Emergency. Descend urgently and get oxygen. It can kill faster than HACE. |
 
 A new headache after ascent, particularly with nausea, dizziness, fatigue or reduced appetite, may be AMS. Tell your guide and do not go higher while symptoms continue. Get a medical assessment, and do not put symptoms down to a lack of fitness.
 
@@ -166,7 +166,7 @@ Get help now, and call 131, if you or a companion has:
 - confusion, slurred speech or cannot walk a straight heel-to-toe line
 - breathlessness at rest, or a rattly, wet cough
 - a severe headache that painkillers do not touch, or repeated vomiting
-- unusual drowsiness or a change in behaviour
+- unusual drowsiness or a change in behavior
 
 Remote excursions can be far from care, so know how your operator communicates and responds. Do not wait to see whether tomorrow's itinerary feels easier.
 
@@ -207,7 +207,7 @@ El Tatio on day 3 means only two nights in town, which is the minimum. Go easy a
 
 Planning the Uyuni crossing or Cerro Toco? Put them last, after a 4,000 m day without symptoms. Cerro Toco (5,604 m) only makes sense after several high days, and the [tours guide](/tours/) covers the climb.
 
-Arriving from Bolivia or Peru? If you have spent several days around 3,500 m or higher (Cusco, La Paz, Uyuni), you are already acclimatised. You can do El Tatio early, and San Pedro will feel like a holiday from altitude. Acclimatisation fades over days to weeks back at low altitude, so this only works if you came straight from altitude.
+Arriving from Bolivia or Peru? If you have spent several days around 3,500 m or higher (Cusco, La Paz, Uyuni), you are already acclimatized. You can do El Tatio early, and San Pedro will feel like a holiday from altitude. Acclimatization fades over days to weeks back at low altitude, so this only works if you came straight from altitude.
 
 ## Prevention checklist
 
@@ -233,14 +233,14 @@ This is not medical advice. Discuss any medication with your doctor or a travel 
 
 | Medication | Role | Published dose (CDC/WMS) | Key notes | Availability |
 |---|---|---|---|---|
-| Acetazolamide (Diamox) | Prevention, with the best evidence; also treats AMS | 125 mg every 12 hours, from the day before ascent through the first two days at altitude; 250 mg twice daily as treatment | Tingling fingers and toes, more urination, fizzy drinks taste flat. It shortens the usual 3–5 days of acclimatisation to about one. The CDC says a cross-reaction with sulfa antibiotic allergy "has not been reported", but take care with a history of anaphylaxis or several drug allergies. | Prescription in the US and UK, and a prescription (*receta médica simple*) in Chile; stock in Chilean pharmacies can be patchy |
+| Acetazolamide (Diamox) | Prevention, with the best evidence; also treats AMS | 125 mg every 12 hours, from the day before ascent through the first two days at altitude; 250 mg twice daily as treatment | Tingling fingers and toes, more urination, fizzy drinks taste flat. It shortens the usual 3–5 days of acclimatization to about one. The CDC says a cross-reaction with sulfa antibiotic allergy "has not been reported", but take care with a history of anaphylaxis or several drug allergies. | Prescription in the US and UK, and a prescription (*receta médica simple*) in Chile; stock in Chilean pharmacies can be patchy |
 | Ibuprofen | Prevention alternative; headache relief | 600 mg every 8 hours | Less effective than acetazolamide (the WMS cites two positive trials and one smaller trial with no benefit). Take with food; avoid with stomach or kidney problems. | Over the counter |
 | Paracetamol (acetaminophen) | Headache relief | 500 mg every 8 hours (CDC example) | Treats symptoms, does not prevent them | Over the counter |
 | Ondansetron | Nausea | 4 mg dissolving tablet | Symptom relief | Prescription in most countries |
 | Dexamethasone | Treatment of moderate to severe AMS or HACE | 4 mg every 6 hours (AMS) | Not for routine tourist prevention; a rescue drug for remote or high-risk trips, carried on a doctor's advice | Prescription |
 | Nifedipine | HAPE prevention and treatment in susceptible people | 30 mg slow-release every 12 hours | Only for people who have had HAPE before, on medical advice | Prescription |
 
-When does acetazolamide make sense for an Atacama trip? By the CDC risk table, sleeping at San Pedro's altitude on day one is low risk, and for low-risk travellers prophylaxis "is not indicated", although carrying it to treat early AMS is reasonable. Ask your clinician about prevention if you have had moderate or severe AMS before, if you are doing the Uyuni crossing (sleeping at 4,200 m or higher), or if you plan to climb Cerro Toco or Licancabur. Get it at home before you fly: pharmacies in Santiago and the north do not always stock it, and you need a prescription.
+When does acetazolamide make sense for an Atacama trip? By the CDC risk table, sleeping at San Pedro's altitude on day one is low risk, and for low-risk travelers prophylaxis "is not indicated", although carrying it to treat early AMS is reasonable. Ask your clinician about prevention if you have had moderate or severe AMS before, if you are doing the Uyuni crossing (sleeping at 4,200 m or higher), or if you plan to climb Cerro Toco or Licancabur. Get it at home before you fly: pharmacies in Santiago and the north do not always stock it, and you need a prescription.
 
 ## Coca leaves, coca tea and local herbal remedies
 
@@ -254,7 +254,7 @@ When does acetazolamide make sense for an Atacama trip? By the CDC risk table, s
 
 Many El Tatio and lagoon operators carry an oxygen cylinder; ask when you book. That is real medical oxygen and it helps in an emergency. The handheld oxygen cans sold in pharmacies and shops hold "5 L at most" and give only "brief relief", according to the CDC. They are fine for comfort but no substitute for descending, and "oxygen included" on a listing is not a guarantee that a rapid ascent suits you.
 
-Pulse oximeters cost under US$30, according to the CDC, and can help you track acclimatisation. At about 3,050 m, a saturation of 88–91% is normal on arrival, so expect high 80s to low 90s in San Pedro and lower at El Tatio. Cold fingers, nail polish and movement all affect the reading, and how you feel matters more than the number. With HAPE, readings of 50–70% are common, at least 10 points below healthy people at the same altitude.
+Pulse oximeters cost under US$30, according to the CDC, and can help you track acclimatization. At about 3,050 m, a saturation of 88–91% is normal on arrival, so expect high 80s to low 90s in San Pedro and lower at El Tatio. Cold fingers, nail polish and movement all affect the reading, and how you feel matters more than the number. With HAPE, readings of 50–70% are common, at least 10 points below healthy people at the same altitude.
 
 ## If symptoms appear
 
@@ -264,14 +264,14 @@ Pulse oximeters cost under US$30, according to the CDC, and can help you track a
 
 Medical care near San Pedro:
 
-- CESFAM San Pedro de Atacama is the public family health centre, with an emergency unit. It [coordinates with the rural health posts](https://hospitalcalama.gob.cl/cesfam-de-san-pedro-realiza-rondas-medicas-especiales-en-localidades-del-interior/) in Toconao, Peine, Socaire and Río Grande.
+- CESFAM San Pedro de Atacama is the public family health center, with an emergency unit. It [coordinates with the rural health posts](https://hospitalcalama.gob.cl/cesfam-de-san-pedro-realiza-rondas-medicas-especiales-en-localidades-del-interior/) in Toconao, Peine, Socaire and Río Grande.
 - Hospital Dr. Carlos Cisternas in Calama is the regional public hospital, about 100 km and 1.5 hours away, and receives transfers from San Pedro.
 - Clínica Andes Salud El Loa in Calama is a private clinic with an emergency department.
 - Check that your travel insurance covers altitude without an exclusion below your planned maximum. Some policies exclude anything above 3,000–4,500 m, or "mountaineering", which may catch Cerro Toco. It should also cover medical evacuation from remote areas, including Bolivia if you are doing the Uyuni crossing.
 
 ## Product restrictions and special groups
 
-The El Tatio park's [own fee page](https://eltatio.net/tarifas-geysers-del-tatio/) sets the site rules: children aged 0–7 are not admitted and the general ticket starts at age 9, pregnant visitors are not permitted, visitors over 60 should tell staff, and the visit is not recommended for people over 70. The featured [El Tatio tour](/el-tatio-geysers-tours/) adds its own, stricter limit and excludes under-9s and over-60s, along with specified conditions. The [Piedras Rojas options](/piedras-rojas-tours/) use different age limits. These are conditions of the selected products, so check them for your exact reservation.
+The El Tatio park's [own fee page](https://eltatio.net/tarifas-geysers-del-tatio/) sets the site rules: children aged 0–7 are not admitted and the general ticket starts at age 8, pregnant visitors are not permitted, visitors over 60 should tell staff, and the visit is not recommended for people over 70. The featured [El Tatio tour](/el-tatio-geysers-tours/) adds its own, stricter limit and excludes under-9s and over-60s, along with specified conditions. The [Piedras Rojas options](/piedras-rojas-tours/) use different age limits. These are conditions of the selected products, so check them for your exact reservation.
 
 Do not look for a less explicit listing merely to get around a restriction. Ask the operator about the actual route, highest point, time spent high, walking and arrangements for someone who needs to turn back.
 
@@ -282,12 +282,12 @@ Do not look for a less explicit listing merely to get around a restriction. Ask 
 - Low tours such as Valle de la Luna, Cejar, Tulor and stargazing usually suit families. For under-9s, Puritama, at about 3,500 m, is a sensible high point.
 - Paediatric acetazolamide dosing exists and should only be given under a doctor's direction.
 
-### Pregnant travellers
+### Pregnant travelers
 
 - The CDC lists a low-risk pregnancy as "likely no extra risk" and a high-risk pregnancy as a contraindication. It suggests it may be prudent not to sleep above 3,050 m, which is well above San Pedro.
 - El Tatio does not admit pregnant visitors. The wider concerns are distance from obstetric care and very rough roads, so discuss your plans with your obstetrician.
 
-### Older travellers
+### Older travelers
 
 - People over 50 have slightly lower AMS risk, and the CDC lists the elderly as "likely no extra risk". Underlying heart or lung disease matters more than age.
 - The El Tatio park does not recommend the visit for over-70s, and some operators ask over-70s for a medical certificate.
@@ -305,7 +305,7 @@ The CDC Yellow Book groups conditions as follows:
 
 - Bad sleep. The CDC calls it "the most common complaint" at altitude. Periodic breathing, with pauses followed by gasps, is near universal above about 2,700 m. Avoid alcohol and opioids as sleep aids.
 - Sunburn in minutes. The [WHO](https://www.who.int/news-room/questions-and-answers/item/radiation-ultraviolet-(uv)) says "with every 1000 m in altitude, UV levels increase by approximately 10 per cent." Add near-cloudless skies and you need SPF 50+, a hat and UV-blocking sunglasses even in winter.
-- Dry air and nosebleeds. The air in San Pedro is very dry for most of the year. Bring saline nasal spray, lip balm and moisturiser.
+- Dry air and nosebleeds. The air in San Pedro is very dry for most of the year. Bring saline nasal spray, lip balm and moisturizer.
 - Contact lenses. Dry, dusty air irritates eyes, so bring glasses and rewetting drops.
 - Cold. El Tatio at dawn is often well below freezing, while town afternoons can pass 30 °C in summer. Pack layers.
 - Appetite and digestion. Reduced appetite and wind are common, so eat little and often.
@@ -319,20 +319,20 @@ The full [packing list](/what-to-pack/) covers clothes for every season. For alt
 
 - prescription medicines (acetazolamide if prescribed), ibuprofen or paracetamol, and anti-nausea tablets
 - a pulse oximeter, if you want one
-- a reusable water bottle, 1–1.5 litres for tours
+- a reusable water bottle, 1–1.5 liters for tours
 - SPF 50+ sunscreen, SPF lip balm, a wide-brimmed hat and category 3–4 sunglasses
 - warm layers for El Tatio: a thermal base layer, fleece, down jacket, hat, gloves and warm socks
 - a swimsuit and quick-dry towel for Puritama and Cejar
-- saline nasal spray, eye drops and moisturiser
+- saline nasal spray, eye drops and moisturizer
 - light snacks such as nuts, crackers and dried fruit
 - travel insurance documents, including any altitude or evacuation clause
 - earplugs and an eye mask for early nights before a 04:30 pickup
 
-## What travellers ask about altitude
+## What travelers ask about altitude
 
 - Will I feel it just walking around town? Most people notice mild breathlessness on stairs and perhaps a light headache on the first night. Few feel genuinely ill.
-- Which tours make people sick? Traveller reports cluster around El Tatio (fast climb, cold, early start) and the Miscanti and Miñiques stop on the lagoons day. The first night of the Uyuni crossing is the classic rough one when you start from San Pedro.
-- Can I buy Diamox in San Pedro? Do not count on it. Travellers report Santiago pharmacies running out, and Chile requires a prescription.
+- Which tours make people sick? Traveler reports cluster around El Tatio (fast climb, cold, early start) and the Miscanti and Miñiques stop on the lagoons day. The first night of the Uyuni crossing is the classic rough one when you start from San Pedro.
+- Can I buy Diamox in San Pedro? Do not count on it. Travelers report Santiago pharmacies running out, and Chile requires a prescription.
 - Should I do El Tatio before Uyuni? Yes. El Tatio tests how you handle about 4,300 m before you commit to sleeping above 4,000 m.
 
 ## What to ask before booking
@@ -341,4 +341,4 @@ Ask where you sleep, the maximum route altitude, how quickly the vehicle climbs,
 
 If a high excursion is unsuitable, consider the [Moon Valley options](/moon-valley-tours/) or a less intensive stay around town, with professional advice where needed. You do not need to visit every high-altitude sight to enjoy the Atacama.
 
-This is general trip-planning information and does not replace individual medical advice; altitude affects everyone differently, so see your doctor or a travel medicine clinic before your trip, especially if you are pregnant, travelling with children, or have heart, lung or other chronic conditions.
+This is general trip-planning information and does not replace individual medical advice; altitude affects everyone differently, so see your doctor or a travel medicine clinic before your trip, especially if you are pregnant, traveling with children, or have heart, lung or other chronic conditions.

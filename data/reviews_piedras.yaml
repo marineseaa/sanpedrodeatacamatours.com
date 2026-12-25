@@ -1,0 +1,47 @@
+# Cards word for word from tour 190853. Counts: _rebuild/reviews/tally_piedras.json
+summary:
+  answer: Yes, if you are happy to spend ten hours seeing as much as possible.
+  text: 'About 85% of the 79 written reviews we analyzed praise the guide or driver, and around 30% praise the meals. The main drawback is the morning pickup: five reviewers describe a vague time, a long wait or, in one case, a van that never came.'
+  questions:
+  - q: Does the day feel too long?
+    a: Not for most guests. One says that the ten hours flew by, and another points out that there is a lot of driving and little walking. If you are the last to be picked up, you may get a tight seat at the back.
+  - q: What is the food like?
+    a: Better than many expect. Reviewers describe a hot breakfast and a cooked lunch, and two say that the team handled a special diet. Lunch can be late, so bring a snack.
+  - q: What happens in bad weather?
+    a: Stops can be missed. Snow kept one group away from the salt lake, and another tour ended after Chaxa, followed by a long argument about a refund. Ask about this before you pay.
+  - q: Is it worth the extra entry fees?
+    a: Most reviewers think so, but one calls the total expensive. Add the fees before you [compare it with the other tour](#comparison).
+  note: Based on our analysis of 79 written guest reviews in English, posted from February to December 2026. Ratings and review counts can change.
+items:
+- author: Verified guest
+  date: '2026-09-12'
+  rating: 5
+  text: Brilliant trip! Watching the sunrise in the desert with breakfast was really nice. The places we visited were beautiful. Our guides were really good at making sure we got the photos we wanted, and explaining about the history of the places. Our driver was so lovely and stopped multiple times on the journey so we could look at various animals we saw along the way. The flamingo lagoon was amazing! And the lunch at the end was also really good.
+- author: Verified guest
+  date: '2026-11-09'
+  rating: 4
+  text: Guide, food, sights and scenery excellent. The mini bus was full with 14 guests. As last pickup the seats at back very uncomfortable squashed in for a long day day. Really dont think is reasonable for price and time in van. Everything else great
+- author: Verified guest
+  date: '2026-03-31'
+  rating: 5
+  text: Really nice trip, all cool places, very experience guide, perfect english knows a lot abut history and geology, recommend this tour to everyone plus breakfast and lunch was delicious
+- author: Verified guest
+  date: '2026-02-14'
+  rating: 1
+  text: Nobody picked me up, nobody answers my questions in the app and in WhatsApp, nobody wrote me the day before. I was waiting outside in a cold from 6 to 8 am (time of picking up is 6-6:40), nobody came!!!!!
+- author: Verified guest
+  date: '2026-11-13'
+  rating: 5
+  text: We really enjoyed the tour. Our guide Ilian was so knowledgeable and gave us lots of insights at each place we visited. The breakfast at sunrise and lunch were amazing too. The tour operator was clear about what to pack/bring for the day, but I would advise bringing a snack so you are not too hungry since the lunch is served a little later than expected. Overall a great tour. Thank you Ilian for making the day so memorable!
+- author: Verified guest
+  date: '2026-05-29'
+  rating: 5
+  text: Probably the best day tour in San Pedro. Informative and fun guide, good breakfast and lunch and beautiful views. Lot of travelling and little walking but it’s okay. Pickup time could be communicated more precisely the night before instead of just saying “between 6/6:40”. But overall nice tour! Recommended.
+- author: Verified guest
+  date: '2026-03-08'
+  rating: 5
+  text: 'Pros: • Friendly and knowledgeable guide. • Saw the most important Altiplano lagoons, including the flamingo lagoon that might dry out within the next few years (due to climate change and lithium extraction). Cons: • The food was good, but the portions were a bit limited for the whole group. • Overall quite expensive, especially since the entrance fees are paid separately – in total it adds up to around €100.'
+- author: Verified guest
+  date: '2026-09-03'
+  rating: 5
+  text: Absolutely fantastic day! Even though we couldn’t get to Salar due to snow, we still saw lots of places. Our tour guide was so fun and knowledgeable too. Would recommend!

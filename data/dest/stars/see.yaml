@@ -1,0 +1,26 @@
+overline: In the Night Sky
+title: What You See on a Stargazing Tour
+subtitle: What is visible changes with the month, the hour and the Moon.
+numbered: false
+factLabel: 'Good to know:'
+items:
+- name: The Milky Way
+  image: /images/gyg/542449-g7.webp
+  alt: Bright band of the Milky Way across a dark sky
+  body: The brightest part of our galaxy passes high over San Pedro in winter. From June to August, you see it early in the evening.
+  fact: It looks paler to your eyes than in photos.
+- name: The southern sky
+  image: /images/gyg/542449-g3.webp
+  alt: Milky Way above the dark outline of a tree
+  body: The guide points out the Southern Cross, nearby stars and two small galaxies that you can't see from most of the northern hemisphere.
+  fact: You don't need a telescope for any of these.
+- name: Planets and star clusters
+  image: /images/gyg/542449-g5.webp
+  alt: Telescope under the Milky Way
+  body: You take turns at the telescopes. Guests often mention seeing Saturn, Venus or bright groups of stars.
+  fact: Ask which planets are up on your date.
+- name: Your photo under the stars
+  image: /images/gyg/542449-g1.webp
+  alt: Five guests wrapped in blankets under the Milky Way
+  body: The guide takes a picture of you with a long exposure, so keep still for several seconds.
+  fact: The number of photos per person is limited.

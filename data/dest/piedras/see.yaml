@@ -1,0 +1,26 @@
+overline: On the Route
+title: What to See on the Piedras Rojas Tour
+subtitle: The full-day tour links four very different places.
+numbered: false
+factLabel: 'Good to know:'
+items:
+- name: Piedras Rojas
+  image: /images/gyg/190853-g4.webp
+  alt: Visitor on a round red rock beside a pale green lake at Piedras Rojas
+  body: Smooth red rock curves down to a pale lake, with snow on the volcanoes behind it. A marked path keeps you off the most fragile parts.
+  fact: The wind is usually weakest in the morning.
+- name: Miscanti Lagoon
+  image: /images/gyg/632997-g5.webp
+  alt: Deep blue Miscanti Lagoon below a snow-covered volcano
+  body: This is the larger of the two Altiplanic Lagoons. Dark blue water, yellow grass and a snowy volcano make it the classic photo of the day.
+  fact: At 4,120 m, it is the highest stop.
+- name: Miñiques Lagoon
+  image: /images/gyg/190853-g6.webp
+  alt: Small blue lagoon and bare hills under a clear sky
+  body: Miñiques is smaller and quieter. Look for birds near the edge, and for vicuñas on the slopes above the road.
+  fact: Both lagoons are on the same ticket as Piedras Rojas.
+- name: Laguna Chaxa
+  image: /images/gyg/632997-g3.webp
+  alt: Flamingos flying over the shallow water of a salt lagoon
+  body: The day ends among flamingos in the Atacama salt flat. They walk slowly through the shallow water with their heads down, looking for tiny shrimp.
+  fact: Keep quiet, because noise makes them fly away.

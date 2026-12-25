@@ -1,56 +1,33 @@
 ---
 title: 'Calama Airport: Transfer to/from San Pedro de Atacama — Tour Details'
 h1: Calama Airport Transfer
-description: A shared or private transfer between El Loa Airport and your San Pedro accommodation. Reserve the correct direction and provide your flight and hotel details.
+description: Shared or private transfer between Calama airport and your hotel in San Pedro de Atacama.
 url: /tours/calama-airport-transfer/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_calama_airport_transfer
+lastmod: '2026-12-25'
 type: tour
 tourId: '190838'
 hubGroup: around
 ---
 
-A shared or private transfer between El Loa Airport and your San Pedro accommodation. Reserve the correct direction and provide your flight and hotel details. The starting price is the listing minimum, not a private-vehicle quote. Choose the option and direction before paying.
+San Pedro has no airport. You fly to Calama and travel by road for about an hour and a half. This transfer runs in both directions, shared or private.
 
-## A road transfer that bridges the airport and town
+## Shared or private?
 
-This listing offers both shared and private transfer options between Calama airport and San Pedro. Its lowest displayed price should be read as a starting point across options, not as a quote for your own private vehicle. Select the direction, party size and vehicle option before comparing totals.
+The lowest price is for a seat in a shared van. It stops at several hotels, so the trip can take longer. A private car costs more, but it leaves when you are ready, which helps if you land late or have children with you.
 
-The advertised journey takes about one and a half hours. Air conditioning and taxes are included, with one suitcase and one carry-on per traveller listed. Oversized luggage and wheelchair access are excluded; arrange a different confirmed service if those are essential.
+Choose the right direction when you book. You need two bookings if you want a ride both ways.
 
-## What the advertised price covers
+## Arriving at Calama airport
 
-### Included in the checked listing
+Look for the driver with a name board near the arrivals exit. Give your flight number when you book, so the company can follow delays. Drivers usually speak Spanish, so save your hotel's name and address on your phone.
 
-- Air-conditioned vehicle
-- Taxes and handling fees
-- One suitcase and one carry-on per person
+## Going back to the airport
 
-### Budget separately
+The van collects you at least three hours before your flight. Don't plan a morning tour on the same day unless your flight leaves in the evening.
 
-- Optional tips
+## Luggage and access
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
+Each person can bring one suitcase and one carry-on. Oversized bags aren't allowed, and the vehicles aren't adapted for wheelchairs. If you need either, look for another service before you book.
 
-## Meeting point and return
-
-Airport arrivals exit/name board, or hotel pickup for departures. Driver language listed as Spanish.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-For airport arrivals the description uses a name board near the exit. For departures it generally schedules collection at least three hours before the flight, but the confirmed pickup message controls. Provide the correct flight number and accommodation address and ask how delays affect a shared departure.
-
-## Eligibility and details to confirm
-
-Not wheelchair accessible in the current listing. Oversize luggage is not allowed.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/calama-airport-transfer-tofrom-san-pedro-de-atacama-t190838/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/calama-airport-to-san-pedro-de-atacama/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+Our [airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) compares this transfer with the public bus, a taxi and a rental car.

@@ -1,0 +1,35 @@
+title: Puritama Transfers and Driving Compared
+subtitle: Entry is a separate ticket in every case.
+checked: Prices checked December 25, 2026 and can change.
+highlight_column: 0
+columns:
+- label: Transfer Tour
+  tourId: '643747'
+  highlight: false
+  cta: Check Availability
+- label: Drive Yourself
+  highlight: false
+  notATour: true
+  url: '#without-a-tour'
+  cta: See the Road and Prices
+rows:
+- label: Transport price per person
+  values:
+  - From US$39
+  - Fuel and the car
+- label: Entry
+  values:
+  - Extra
+  - Buy it online
+- label: Pickup
+  values:
+  - Your accommodation in San Pedro
+  - None
+- label: Length
+  values:
+  - 5 hours
+  - Your session, plus about 1 hour 20 minutes of driving
+- label: Reviews
+  values:
+  - Only 8 so far
+  - —

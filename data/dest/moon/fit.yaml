@@ -1,0 +1,29 @@
+overline: Is It for You?
+title: Is Valle de la Luna Worth Visiting?
+subtitle: Yes for most first trips. It is close, low and very different from the lagoons and geysers.
+book:
+  label: Valle de la Luna is a good fit if…
+  items:
+  - text: It is your first or second day in San Pedro.
+  - text: You want a sunset without a long drive.
+  - text: You can walk on sand and up short slopes.
+  - text: You like landscapes more than wildlife.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You want to do something more active.
+    link:
+      url: /mars-valley-sandboarding/
+      label: See Sandboarding
+  - text: You are looking for water.
+    link:
+      url: /laguna-cejar-tours/
+      label: See Laguna Cejar
+  - text: You want to avoid busy sunset stops.
+    link:
+      url: /rainbow-valley-tours/
+      label: See Rainbow Valley
+  - text: You are traveling with a child under 8 and want a tour.
+    link:
+      url: /laguna-cejar-tours/
+      label: See Laguna Cejar

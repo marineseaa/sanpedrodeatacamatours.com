@@ -41,7 +41,7 @@ Eating out is not cheap here, because almost everything is trucked in across the
 | **Best vegetarian / vegan** | Estrella Negra (vegan) | Karavan, Tierra Todo Natural |
 | **Best craft beer** | Cervecería St. Peter | Chela Cabur |
 | **Best for a drink without dinner** | Chela Cabur | Agua Loca |
-| **Best food experience outside town** | Ayllu wine tasting, Toconao | Llama anticuchos at Machuca, on the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from US$79, 4.7/5 from 1,150+ reviews){{< /gyg-link >}} |
+| **Best food experience outside town** | Ayllu wine tasting, Toconao | Llama anticuchos at Machuca, on the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from US$78 4.7/5 from 1,200+ reviews){{< /gyg-link >}} |
 
 ## Other experiences you might enjoy
 
@@ -59,7 +59,7 @@ Between meals, most visitors fill their days with sunset at **Valle de la Luna**
 | **Baltinache restaurant** | Atacameño-Mapuche fusion, set menu | $$$ | Indigenous ingredients, small & intimate | Set menu: guanaco anticuchos, rica-rica sauces, chañar mousse | Domingo Atienza 2 | Some listings show it temporarily closed; confirm by WhatsApp or Instagram |
 | **La Picada del Indio** | Chilean, brew pub | $ | Cheapest good sit-down meal | Menú del día, Plato del Indio | Tocopilla 418 | Usually open for lunch and dinner with a break mid-afternoon |
 | **La Casona** | Traditional Chilean | $$–$$$ | Chilean classics, vegan versions | Pastel de choclo (vegan option), plateada | Caracoles 195 | Check on the day |
-| **Las Delicias de Carmen** | Chilean home cooking | $$ | Hearty portions, guide favourite | Ceviche & empanada platter, rica-rica pisco sour | Calama 360 | Check on the day |
+| **Las Delicias de Carmen** | Chilean home cooking | $$ | Hearty portions, guide favorite | Ceviche & empanada platter, rica-rica pisco sour | Calama 360 | Check on the day |
 | **Aura Andina** | Chilean-fusion | $$–$$$ | Families, good value | Lunch menu | Caracoles 362-A | Check on the day |
 | **Inca's Restaurant** | Peruvian | $$–$$$ | Ceviche, lomo saltado | Ceviche | Caracoles 169, Local A | Check on the day |
 | **Rincón de Sal** | Pizza, burgers, bar | $$–$$$ | Casual dinner, takeaway | Burgers, pizza | Central | Long hours on many days; check on the day |
@@ -68,13 +68,13 @@ Between meals, most visitors fill their days with sunset at **Valle de la Luna**
 | **Barros** | Chilean / bar | $–$$ | Two-tier lunch menus | Set lunch menu | Central | Check on the day |
 | **Emporio Andino** | Café, empanadas | $ | Breakfast, tour snacks | Pino or goat-cheese empanada, "Red Vegan" empanada, espresso | Caracoles corner Domingo Atienza | Check on the day |
 | **La Franchuteria** | French bakery-café | $–$$ | Baguettes, pastries | Baguette sandwiches | Gustavo Le Paige 527 | Check on the day |
-| **Heladería Babalú** | Ice cream | $ | Local flavours | Rica-rica, chañar, algarrobo, quinoa | Caracoles 140 (+ branches) | Several branches on Caracoles |
+| **Heladería Babalú** | Ice cream | $ | Local flavors | Rica-rica, chañar, algarrobo, quinoa | Caracoles 140 (+ branches) | Several branches on Caracoles |
 | **Estrella Negra** | Vegan / vegetarian | $–$$ | Plant-based | Organic bowls | Caracoles 362 | Little recent information; check Instagram |
 | **Karavan Restobar** | Brazilian-inspired bar | $$–$$$ | Vegan options, cocktails | Vegan ceviche, falafel | Central | Check on the day |
 | **Tierra Todo Natural** | Healthy / international | $$–$$$ | Juices, veggie menu | Fresh juices | Caracoles 271 | Check on the day |
 | **Chela Cabur** | Beer bar | $ | Beer without food, rock music | Draught beer | Caracoles 212 | Evenings |
 | **Cervecería St. Peter** | Local brewery & taproom | $–$$ | Desert-ingredient craft beer | Rica-rica / chañar beers | Toconao 479 | Little recent information on hours; check Instagram |
-| **UNAI Atacama** | Fine dining Chilean | $$$$ | Special occasion | Tasting menu | Outside centre (Ayllu de Solor) | Dinner only; book ahead |
+| **UNAI Atacama** | Fine dining Chilean | $$$$ | Special occasion | Tasting menu | Outside center (Ayllu de Solor) | Dinner only; book ahead |
 | **Ephedra** | Fusion fine dining | $$$$ | Special occasion | Tasting menu | — | Book ahead |
 | **Kunza** (Hotel Cumbres) | Hotel restaurant | $$$$ | Hotel dinner open to non-guests | — | Av. Las Chilcas s/n | Book ahead as a non-guest |
 
@@ -110,11 +110,11 @@ Emporio Andino is a small café that turns out baked empanadas. Order pino (beef
 
 ### Heladería Babalú: best ice cream
 
-This is the place to taste the desert as ice cream. Flavours include rica-rica, chañar, algarrobo, quinoa, coca leaf and ayrampo (a cactus). Recent reviews quote about CLP 3,500 for a single scoop and CLP 5,000 for a double, and staff let you taste before you choose. It has several branches on Caracoles.
+This is the place to taste the desert as ice cream. Flavors include rica-rica, chañar, algarrobo, quinoa, coca leaf and ayrampo (a cactus). Recent reviews quote about CLP 3,500 for a single scoop and CLP 5,000 for a double, and staff let you taste before you choose. It has several branches on Caracoles.
 
 ### Rincón de Sal: best casual dinner
 
-Rincón de Sal has some of the best-rated burgers and pizza in town on TripAdvisor. It opens early on some days and does takeaway, so it is the easiest option after a sunset tour such as the {{< gyg-link tour="466455" >}}Valle de la Luna shared tour (from US$35, 4.7/5 from 360+ reviews){{< /gyg-link >}}.
+Rincón de Sal has some of the best-rated burgers and pizza in town on TripAdvisor. It opens early on some days and does takeaway, so it is the easiest option after a sunset tour such as the {{< gyg-link tour="466455" >}}Valle de la Luna shared tour (from US$36 4.6/5 from 450+ reviews){{< /gyg-link >}}.
 
 ## Local dishes and drinks to try
 
@@ -163,22 +163,22 @@ Coca tea is offered informally in some places, but coca leaf is a controlled sub
 
 - **Lunch** runs from about 12:30 to 15:30, and that is when set menus are served. Many kitchens close around 15:30–16:00 and reopen for dinner around 18:00–19:30.
 - **Dinner** is usually from about 19:30 to 22:30, and many kitchens stop taking orders between 22:00 and 23:00.
-- **Early tour days:** El Tatio departures are around 04:30–05:10 and most tours include breakfast; the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from US$79, 4.7/5 from 1,150+ reviews){{< /gyg-link >}} also stops at Machuca, where stalls sell llama anticuchos. Buy empanadas the night before. Our [El Tatio geysers guide](/el-tatio-geysers-tours/) compares the departures.
+- **Early tour days:** El Tatio departures are around 04:30–05:10 and most tours include breakfast; the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from US$78 4.7/5 from 1,200+ reviews){{< /gyg-link >}} also stops at Machuca, where stalls sell llama anticuchos. Buy empanadas the night before. Our [El Tatio geysers guide](/el-tatio-geysers-tours/) compares the departures.
 - **Day off:** several restaurants close one weekday, often Monday or Tuesday.
 
 ## Nightlife: best things to do at night in San Pedro de Atacama
 
 Night-time here means stargazing, a long fire-pit dinner and one or two drinks. There are no nightclubs.
 
-- **Why it's quiet:** in 2022 BioBioChile reported that a municipal ordinance stops dancing in night venues. There has been nowhere to dance since 2000, when the town's only dance venue, on the corner of Caracoles and Toconao, closed. A resident quoted in that report said the centre closes at about 1 a.m. from Sunday to Thursday and 2 a.m. on Friday and Saturday. Treat those hours as a guide and check locally, because the municipality sets them under its ordinance on alcohol licences and opening hours.
-- **Alcohol with food:** many licensed restaurants serve alcohol only with a meal. That is why travellers keep asking whether they "have to order chips with a beer". **Chela Cabur** is one of the few places where you can just drink.
+- **Why it's quiet:** in 2022 BioBioChile reported that a municipal ordinance stops dancing in night venues. There has been nowhere to dance since 2000, when the town's only dance venue, on the corner of Caracoles and Toconao, closed. A resident quoted in that report said the center closes at about 1 a.m. from Sunday to Thursday and 2 a.m. on Friday and Saturday. Treat those hours as a guide and check locally, because the municipality sets them under its ordinance on alcohol licences and opening hours.
+- **Alcohol with food:** many licensed restaurants serve alcohol only with a meal. That is why travelers keep asking whether they "have to order chips with a beer". **Chela Cabur** is one of the few places where you can just drink.
 - **Top night-time options:**
-  1. **Stargazing tour.** The town's main night out. The {{< gyg-link tour="209091" >}}Stargazing & Andean Astronomy with Wine tour (from about US$35, 4.7/5 from 790+ reviews){{< /gyg-link >}} adds a glass of wine to the telescope session, and the {{< gyg-link tour="542449" >}}llama stargazing session (from US$33, 4.7/5 from 810+ reviews){{< /gyg-link >}} is the alternative if you would rather meet the llamas. Our [stargazing tours guide](/stargazing-tours/) compares them.
+  1. **Stargazing tour.** The town's main night out. The {{< gyg-link tour="209091" >}}Stargazing & Andean Astronomy with Wine tour (from about US$36 4.7/5 from 840+ reviews){{< /gyg-link >}} adds a glass of wine to the telescope session, and the {{< gyg-link tour="542449" >}}llama stargazing session (from US$33 4.7/5 from 890+ reviews){{< /gyg-link >}} is the alternative if you would rather meet the llamas. Our [stargazing tours guide](/stargazing-tours/) compares them.
   2. **Fire-pit dinner with live Andean music** at Adobe, Ckunna, La Casona or Caracol Bar.
   3. **Happy hour** on Tocopilla (La Picada del Indio) or at Rai.
   4. **Craft beer** at Chela Cabur or St. Peter.
   5. **A night walk to the plaza** to look at the sky. The town keeps its lighting low.
-- **Getting home safely:** streets outside the centre are dark and unpaved, so carry a headlamp. Packs of street dogs are common; walk in company and do not feed them. Do not drink in public. You are at about 2,400 m, where alcohol hits harder; see the [altitude guide](/altitude/).
+- **Getting home safely:** streets outside the center are dark and unpaved, so carry a headlamp. Packs of street dogs are common; walk in company and do not feed them. Do not drink in public. You are at about 2,400 m, where alcohol hits harder; see the [altitude guide](/altitude/).
 
 ## Vegetarian, vegan and gluten-free in San Pedro de Atacama
 
@@ -186,20 +186,20 @@ Night-time here means stargazing, a long fire-pit dinner and one or two drinks. 
 - **Strong vegan options:** La Casona (vegan pastel de choclo, chorrillana, mushroom pil-pil), Karavan (vegan ceviche, falafel, lentil burger), Emporio Andino (vegan empanadas), Tierra Todo Natural (vegetarian section and juices), Ckunna and Adobe (marked options).
 - **Vegetarian set menus:** La Picada del Indio and Sol Inti usually have a meat-free menú del día.
 - **Babalú** has dairy-free sorbets.
-- **Gluten-free:** TripAdvisor lists gluten-free options at Adobe and Ckunna. Coeliac awareness is moderate, so say "*soy celíaco/a, sin gluten*" (I'm coeliac, gluten-free).
+- **Gluten-free:** TripAdvisor lists gluten-free options at Adobe and Ckunna. Celiac awareness is moderate, so say "*soy celíaco/a, sin gluten*" (I'm celiac, gluten-free).
 - **Heads-up:** the Machuca stop on El Tatio tours sells mostly llama meat and cheese empanadas, so bring your own snack if you are vegan.
 
 ## Self-catering, water and food safety
 
 - **Supermarkets:** there are only small minimarkets, and prices are higher than in Calama. If you are self-catering for several days, stock up in Calama on the way in; the [Calama airport transfer guide](/calama-airport-to-san-pedro-de-atacama/) covers the drive.
-- **Water:** tap water is very mineral-heavy, and most visitors drink filtered or bottled water. Many hotels have refill stations, so bring a bottle and drink 2–3 litres a day at altitude.
+- **Water:** tap water is very mineral-heavy, and most visitors drink filtered or bottled water. Many hotels have refill stations, so bring a bottle and drink 2–3 liters a day at altitude.
 - **Food safety:** restaurants here have a good record. Ceviche is fine at busy places. At village stalls, choose cooked food.
 
 ## Food experiences beyond restaurants
 
 - **Ayllu winery, Toconao (about 40 km south):** the Lickanantay high-altitude winegrowers' cooperative makes Ayllu wine from vineyards around Toconao. Its winery tours are sold through Enoticket: the basic visit with three wines starts at about CLP 25,000, and longer tours add a vineyard walk. Transport is not included, so combine it with a Salar de Atacama or lagoons day; our [tour comparison](/tours/) lists those trips.
 - **Culinary walking tour:** Nomades lists a walking food tour from the town plaza, with tastings of local infusions with chañar syrup, Rica Rica Ale and a rica-rica pisco sour. Check its current price when you book.
-- **Machuca village:** the stop on the way back from El Tatio on the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from US$79, 4.7/5 from 1,150+ reviews){{< /gyg-link >}}, with llama anticuchos and goat-cheese empanadas (cash only).
+- **Machuca village:** the stop on the way back from El Tatio on the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from US$78 4.7/5 from 1,200+ reviews){{< /gyg-link >}}, with llama anticuchos and goat-cheese empanadas (cash only).
 - **Fiestas:** the Toconao Vendimia (harvest festival) and village carnivals are the best chance to eat patasca the traditional way.
 
 ## Fine dining and Michelin Keys

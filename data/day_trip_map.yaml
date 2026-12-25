@@ -1,25 +1,23 @@
 # Homepage map. drive: published road times (eltatio.net, operators' itineraries) or a router without traffic for paved roads; ../data/drive.json.
 # easy: true = you can get there on your own by bike, normal car or a short ride (see /san-pedro-de-atacama-without-car/).
-box: { west: -68.75, east: -67.35, south: -24.02, north: -22.22 }
+box: { west: -69.1635, east: -67.0214, south: -24.1083, north: -22.1383 }
 rings:
-  - { label: "30 min", km: 20, bearing: 250 }
-  - { label: "1½ hours", km: 66, bearing: 235 }
-  - { label: "2½ hours", km: 118, bearing: 200 }
+  - { label: "1½ hours", km: 70, bearing: 165 }
+  - { label: "2½ hours", km: 126, bearing: 215 }
 title: "Map of Day Trips from San Pedro de Atacama"
-subtitle: "Choose a place to see how to visit it. The dotted rings show roughly how long the drive takes. Many roads are gravel, so allow extra time."
-start: { name: "San Pedro de Atacama", mapName: "San Pedro", lat: -22.9110, lon: -68.2000, side: "right" }
+subtitle: "Choose a place to see how to visit it. The dotted rings show roughly how long the drive takes. Many roads are gravel, so allow extra time. Mars Valley is just outside town, so it isn't marked."
+start: { name: "San Pedro", lat: -22.9110, lon: -68.2000, side: "above" }
 easyLabel: "Easy on your own"
 tourLabel: "Easier by tour"
 timeLabel: "Drive from San Pedro"
 regions: []
 items:
-  - { name: "Mars Valley (Death Valley)", mapName: "Mars Valley", drive: "10 min", easy: true, lat: -22.8650, lon: -68.2350, side: "left", links: ["/mars-valley-sandboarding/"] }
   - { name: "Valle de la Luna", easy: true, drive: "15 min", lat: -22.9400, lon: -68.3100, side: "left", links: ["/moon-valley-tours/"] }
   - { name: "Laguna Cejar", drive: "30 min", easy: true, lat: -23.0636, lon: -68.2130, side: "right", links: ["/laguna-cejar-tours/"] }
-  - { name: "Puritama Hot Springs", mapName: "Puritama", drive: "45 min", easy: true, lat: -22.7210, lon: -68.0420, side: "right", links: ["/puritama-hot-springs-tours/"] }
-  - { name: "Cerro Toco (drive to the trailhead)", mapName: "Cerro Toco", drive: "1 h 15 min", lat: -22.9500, lon: -67.7750, side: "below", links: ["/cerro-toco-tours/"] }
-  - { name: "Baltinache Hidden Lagoons", mapName: "Baltinache", drive: "1 h 15 min", lat: -23.1316, lon: -68.4946, side: "below", links: ["/baltinache-tours/"] }
+  - { name: "Puritama Hot Springs", mapName: "Puritama", drive: "40 min", easy: true, lat: -22.7210, lon: -68.0420, side: "right", links: ["/puritama-hot-springs-tours/"] }
+  - { name: "Cerro Toco (drive to the trailhead)", mapName: "Cerro Toco", drive: "1 h 30 min", lat: -22.9500, lon: -67.7750, side: "right", links: ["/cerro-toco-tours/"] }
+  - { name: "Baltinache Hidden Lagoons", mapName: "Baltinache", drive: "1 h 15 min", lat: -23.1316, lon: -68.4946, side: "left", links: ["/baltinache-tours/"] }
   - { name: "Rainbow Valley", drive: "1 h 30 min", lat: -22.6340, lon: -68.2790, side: "left", links: ["/rainbow-valley-tours/"] }
   - { name: "El Tatio Geysers", mapName: "El Tatio", drive: "1 h 30 min to 2 h", lat: -22.3353, lon: -68.0130, side: "right", links: ["/el-tatio-geysers-tours/"] }
-  - { name: "Chaxa Lagoon", drive: "1 h", lat: -23.2896, lon: -68.1788, side: "left", links: ["/piedras-rojas-tours/#chaxa"] }
+  - { name: "Chaxa Lagoon", drive: "1 h", lat: -23.2896, lon: -68.1788, side: "right", links: ["/piedras-rojas-tours/#chaxa"] }
   - { name: "Piedras Rojas", drive: "2 h 30 min", lat: -23.9113, lon: -67.6903, side: "left", links: ["/piedras-rojas-tours/"] }

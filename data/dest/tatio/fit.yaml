@@ -1,0 +1,29 @@
+overline: Is It for You?
+title: Is El Tatio Worth Getting Up For?
+subtitle: It is one of the largest geyser fields in the world, but most of the geysers are low. You go for the steam and the light.
+book:
+  label: El Tatio is a good fit if…
+  items:
+  - text: You want to see steam and sunrise in the high Andes.
+  - text: You have already spent two nights in San Pedro.
+  - text: You would like the afternoon free after your tour.
+  - text: You have warm clothes, or room to pack them.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You arrived yesterday from sea level.
+    link:
+      url: /moon-valley-tours/
+      label: See Valle de la Luna
+  - text: You are traveling with a child under 8.
+    link:
+      url: /laguna-cejar-tours/
+      label: See Laguna Cejar
+  - text: You want to bathe in hot water.
+    link:
+      url: /puritama-hot-springs-tours/
+      label: See Puritama
+  - text: You expect tall geysers that erupt on time.
+    link:
+      url: /piedras-rojas-tours/
+      label: See Piedras Rojas

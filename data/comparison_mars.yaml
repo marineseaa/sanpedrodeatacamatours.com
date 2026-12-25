@@ -1,0 +1,44 @@
+title: Sandboarding Tour or Mars Valley on Your Own?
+subtitle: The tour costs more, but it includes the gear, a teacher and the videos.
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: Sandboarding Tour
+  tourId: '831442'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: On Your Own
+  highlight: false
+  notATour: true
+  url: '#without-a-tour'
+  cta: See Hours and Routes
+rows:
+- label: Price per person
+  values:
+  - From US$89
+  - Entry only, about CLP 6,000 to 7,500
+- label: Transport
+  values:
+  - Pickup in San Pedro by 4WD
+  - Walk, cycle or drive
+- label: Gear
+  values:
+  - Board, boots, helmet and goggles
+  - Rent a board in town
+- label: Lesson
+  values:
+  - Included
+  - None
+- label: Photos and videos
+  values:
+  - Videos included
+  - Your own
+- label: Time in the valley
+  values:
+  - About 2.5 hours
+  - Until closing time
+- label: Best for
+  values:
+  - First-timers
+  - Walkers, cyclists and people who can already board

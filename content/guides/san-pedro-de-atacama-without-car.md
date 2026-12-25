@@ -44,7 +44,7 @@ A hotel’s own transfer service may solve the problem, but confirm its hours an
 
 [Moon Valley](/moon-valley-tours/) is straightforward if you can reach the central agency or choose a pickup-inclusive option. [Piedras Rojas](/piedras-rojas-tours/) and [El Tatio](/el-tatio-geysers-tours/) combine the long drives with guiding, but need more care over altitude suitability and the early starts.
 
-[Cejar](/laguna-cejar-tours/) and [Baltinache](/baltinache-tours/) are separately bookable lagoon outings. [Puritama](/puritama-hot-springs-tours/) requires coordinating the transport and pool admission because the selected transfer excludes the ticket. None of these reservations includes getting from Calama to San Pedro unless that service is explicitly named.
+[Cejar](/laguna-cejar-tours/) and [Baltinache](/baltinache-tours/) are separately bookable lagoon outings. [Puritama](/puritama-hot-springs-tours/) requires coordinating the transport and pool admission because the transfer doesn't include the ticket. None of these reservations includes getting from Calama to San Pedro unless that service is explicitly named.
 
 ## Combine departures with a real gap
 

@@ -1,57 +1,47 @@
 ---
 title: Cejar Lagoon Tour - Flotation, Cocktail & More! — Tour Details
 h1: Cejar Lagoon, Ojos & Cocktail
-description: A half-day circuit for saltwater floating and the surrounding lagoon scenery, with Ojos del Salar, Tebinquinche and a closing cocktail.
+description: An afternoon at Laguna Cejar, Ojos del Salar and Tebinquinche, with floating and a sunset cocktail. Entry fees are extra.
 url: /tours/cejar-lagoon-cocktail/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_cejar_lagoon_cocktail
+lastmod: '2026-12-25'
 type: tour
 tourId: '614772'
 hubGroup: around
 ---
 
-A half-day circuit for saltwater floating and the surrounding lagoon scenery, with Ojos del Salar, Tebinquinche and a closing cocktail. Entry fees are extra and collected before departure. Confirm that floating is operating on your date.
+This afternoon tour includes a float in very salty water, two freshwater pools and a sunset drink at Tebinquinche. You go in at Laguna Piedra, which is next to Laguna Cejar.
 
-## Cejar, Ojos del Salar and Tebinquinche in one outing
+## Should you book this one?
 
-This route suits travellers who want a lagoon afternoon with several stops and a cocktail. Floating is advertised for the Cejar visit, but reserve rules and operating conditions still determine water access. Do not infer that every water stop on the route allows swimming.
+It has only a few reviews so far. The [Cejar tour we feature](/laguna-cejar-tours/#availability) follows a similar route, has many more reviews and includes the entry fees. Choose this one if its date or price suits you better, but add the fees before you compare.
 
-Admission is additional and the listing asks for cash payment in advance, with booking at least 24 hours ahead. Confirm the full reserve-ticket total, the payment arrangement and your pickup address. The described finish is Caracoles 600, which may differ from a door-to-door hotel return.
+## What do you pay on the day?
 
-## What the advertised price covers
+Entry to all the stops costs about CLP 21,000 per adult. The company asks for it before the tour, preferably in cash, and wants bookings at least 24 hours ahead.
 
-### Included in the checked listing
+## How the afternoon goes
 
-- Hotel pickup
-- English/Spanish guide
-- Lagoon circuit
-- Cocktail
+You leave San Pedro after lunch and drive about 30 minutes to the salt flat. The float comes first, while the sun is still strong. Rinse off the salt afterward, because it dries white and makes your skin itch.
 
-### Budget separately
+Next are Ojos del Salar, two round pools in the middle of the plain. The last stop is Tebinquinche, a wide, shallow lagoon with a path along the shore. The volcanoes turn pink behind it at sunset, and that is when the drinks come out.
 
-- Park admission
+It gets cold quickly once the sun is gone, even in summer. Keep a jacket in the van.
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
+## What to bring for the water
 
-## Meeting point and return
+Pack a swimsuit, a towel, sandals and dry clothes. Don't put on sunscreen before you swim. You have 20 minutes in the water, and children under 6 can't go in. This tour doesn't take them at all, and it isn't for pregnant women.
 
-San Pedro pickup; current itinerary finishes at Caracoles 600.
+## Is it a good first tour?
 
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
+Yes. The lagoons are at about 2,300 m, slightly lower than San Pedro, so you can go on your first or second day. The walks are short and flat. The next day, try [Valle de la Luna](/moon-valley-tours/) or [Rainbow Valley](/rainbow-valley-tours/) before you go higher.
 
-## Fit this into your trip
+If you can't swim, you can still float, because the salt holds you up. Keep your face out of the water and don't shave that morning. Salt in a small cut stings.
 
-Only six reviews were listed in December 2026. That is a much smaller sample than the established Moon Valley or highland products, so do not over-read the average rating. Compare the route and logistics carefully and read the recent operator messages for practical reassurance.
+If you have a car, you can also go alone. You need a ticket with a time for Cejar, and our guide explains how to buy one.
 
-## Eligibility and details to confirm
+## Where does it end?
 
-Listing excludes under-6s and pregnant travellers.
+The van picks you up at your hotel and finishes at Caracoles 600, in the center. Leave time for a shower if you have stargazing the same evening.
 
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/cejar-lagoon-tour-flotation-sunset-cocktail-more--t614772/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/laguna-cejar-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+Our [Laguna Cejar guide](/laguna-cejar-tours/) has the rules, the opening hours and the way to go without a tour.

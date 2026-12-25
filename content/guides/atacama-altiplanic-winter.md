@@ -66,7 +66,7 @@ Don't confuse the Altiplanic winter with Chile's ordinary winter. June to August
 
 ## When does the rainy season start and end? {#months}
 
-December to March is the best shorthand for travellers. January and February bring the most highland rain, but neither the start nor the end is fixed. [SENAPRED, Chile's disaster-management agency](https://www.senapred.gov.cl/precipitaciones-estivales-altiplanicas/), sets the wider period for summer Altiplanic rain as November to March, and early or out-of-season storms do happen.
+December to March is the best shorthand for travelers. January and February bring the most highland rain, but neither the start nor the end is fixed. [SENAPRED, Chile's disaster-management agency](https://www.senapred.gov.cl/precipitaciones-estivales-altiplanicas/), sets the wider period for summer Altiplanic rain as November to March, and early or out-of-season storms do happen.
 
 | Month | What it usually means for a trip |
 |---|---|
@@ -83,11 +83,11 @@ The table is a planning aid, **not a probability of cancellation**. One January 
 
 Often not, and this is the distinction that matters most when you plan.
 
-San Pedro de Atacama sits at about **2,400 metres (7,900 feet)**. Many of the main excursions climb far higher: the El Tatio geyser field is at about 4,300 metres, and the Miscanti and Miñiques lagoons are at about 4,100 metres. The high plateau gets different moisture, temperatures and wind from the oasis town. Our [altitude guide](/altitude/) covers what those heights mean for your body.
+San Pedro de Atacama sits at about **2,400 meters (7,900 feet)**. Many of the main excursions climb far higher: the El Tatio geyser field is at about 4,300 meters, and the Miscanti and Miñiques lagoons are at about 4,100 meters. The high plateau gets different moisture, temperatures and wind from the oasis town. Our [altitude guide](/altitude/) covers what those heights mean for your body.
 
 <figure class="editorial-figure"><img src="/images/atacama-january-storm-clouds-lagoon-1200w.webp" srcset="/images/atacama-january-storm-clouds-lagoon-800w.webp 800w, /images/atacama-january-storm-clouds-lagoon-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Dark storm clouds over a ridge of volcanic peaks behind a deep blue lagoon edged with white salt in the Andes"><figcaption>Storm clouds gathering over the peaks behind a highland lagoon.</figcaption></figure>
 
-A forecast for San Pedro may show sunshine or a small chance of rain while cloud builds over a route 2,000 metres higher. An unsettled forecast, on the other hand, does not mean every excursion will be cancelled. **Ask about the destination and the road, not only the weather in town.** Heavy rain does reach town occasionally: on 23 January 2026 it flooded several streets in San Pedro.
+A forecast for San Pedro may show sunshine or a small chance of rain while cloud builds over a route 2,000 meters higher. An unsettled forecast, on the other hand, does not mean every excursion will be canceled. **Ask about the destination and the road, not only the weather in town.** Heavy rain does reach town occasionally: on 23 January 2026 it flooded several streets in San Pedro.
 
 The usual risk is not a holiday under an umbrella. A concentrated storm can turn a dry channel into a fast stream, make an unpaved stretch impassable, cut visibility or lead an authority to close a trail.
 
@@ -104,12 +104,12 @@ No official ranking of closure risk exists for every tour. The table is a planni
 | [Valle de la Luna](/moon-valley-tours/) | Lower altitude, but paths can close after rain; CONAF notes occasional summer-rain closures | A sensible alternative to look into, not a guaranteed fallback | {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour{{< /gyg-link >}}, 4.6/5 from 440+ reviews |
 | Laguna Chaxa and the Salar de Atacama | Lower than the high lagoons, but access and local conditions still matter | Check the community or reserve ticketing channel for the site | The triple tour above also stops at Laguna Chaxa |
 | [Laguna Cejar](/laguna-cejar-tours/) and [Baltinache](/baltinache-tours/) | Access depends on each lagoon's rules, route and current restrictions | Confirm that the activity advertised, including floating or swimming, is allowed | {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons{{< /gyg-link >}}, 4.6/5 from 160+ reviews |
-| [Puritama Hot Springs](/puritama-hot-springs-tours/) | Reached on its own road; opening and entry rules can change | Check tickets and the road before using it as Plan B | {{< gyg-link tour="832294" >}}Puritama Hot Springs thermal bath trip{{< /gyg-link >}}, 5.0/5 from a single review so far |
+| [Puritama Hot Springs](/puritama-hot-springs-tours/) | Reached on its own road; opening and entry rules can change | Check tickets and the road before using it as Plan B | {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} |
 | [Stargazing](/stargazing-tours/) | Cloud, lightning and visibility; moonlight is a separate factor | Ask how the operator handles partial cloud, cancellation and rescheduling | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience{{< /gyg-link >}}, 4.7/5 from 880+ reviews |
 
 **A lower-altitude tour is not necessarily open when a high-altitude tour is closed.** Each protected area, community-run site and operator makes its own access decisions.
 
-<figure class="editorial-figure"><img src="/images/altiplano-summer-clouds-vicunas-1200w.webp" srcset="/images/altiplano-summer-clouds-vicunas-800w.webp 800w, /images/altiplano-summer-clouds-vicunas-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Vicuñas walking across a pale salt flat towards a snow-streaked volcano under heavy grey summer clouds in the high Andes"><figcaption>Vicuñas on a high salt flat under grey summer cloud, with fresh snow on the volcano.</figcaption></figure>
+<figure class="editorial-figure"><img src="/images/altiplano-summer-clouds-vicunas-1200w.webp" srcset="/images/altiplano-summer-clouds-vicunas-800w.webp 800w, /images/altiplano-summer-clouds-vicunas-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Vicuñas walking across a pale salt flat towards a snow-streaked volcano under heavy gray summer clouds in the high Andes"><figcaption>Vicuñas on a high salt flat under gray summer cloud, with fresh snow on the volcano.</figcaption></figure>
 
 ### El Tatio: why an early departure is no guarantee
 
@@ -125,7 +125,7 @@ Tour names can be confusing. A product sold as "Piedras Rojas and Altiplanic Lag
 
 ### Valle de la Luna isn't completely weather-proof
 
-The lower-lying Moon Valley is often a useful alternative to a high plateau trip. Yet [CONAF's page for the Los Flamencos reserve](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/) says the Duna Mayor trail can close on occasion because of summer rain. If a highland outing is cancelled, ask about Valle de la Luna, then check its status separately.
+The lower-lying Moon Valley is often a useful alternative to a high plateau trip. Yet [CONAF's page for the Los Flamencos reserve](https://www.conaf.cl/parque_nacionales/reserva-nacional-los-flamencos/) says the Duna Mayor trail can close on occasion because of summer rain. If a highland outing is canceled, ask about Valle de la Luna, then check its status separately.
 
 ## What actually happens when heavy rain arrives? {#heavy-rain}
 
@@ -134,20 +134,20 @@ The problems can be local and sudden:
 1. **Ravines fill.** Dry channels (*quebradas*) can carry fast water, mud and debris, sometimes after rain has fallen uphill and not where you are standing.
 2. **Roads become unsafe.** Mud, washed-out surfaces, poor visibility or an official closure can stop vehicles reaching remote sites.
 3. **Trails and reserve sectors close.** Managers may suspend access to protect visitors and fragile ground.
-4. **Tours are delayed, shortened or cancelled.** A booked pickup does not override a road or park closure.
+4. **Tours are delayed, shortened or canceled.** A booked pickup does not override a road or park closure.
 5. **Clear skies can come back before access does.** A damaged road or a safety inspection can last longer than the storm.
 
 <figure class="editorial-figure"><img src="/images/atacama-quebrada-flash-flood-1200w.webp" srcset="/images/atacama-quebrada-flash-flood-800w.webp 800w, /images/atacama-quebrada-flash-flood-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="900" loading="lazy" decoding="async" alt="Muddy brown floodwater running through a red rocky ravine and over a gravel track, with cloud low over snow-dusted peaks"><figcaption>Muddy water running through a normally dry ravine and over a gravel track after a summer storm.</figcaption></figure>
 
 SENAPRED highlights ravines, sudden rises in streams and debris flows as the main risks of summer Altiplanic rain. Stay out of dry washes during a storm, and don't try to cross moving floodwater in a vehicle or on foot.
 
-## Is the Altiplanic winter dangerous for travellers? {#safety}
+## Is the Altiplanic winter dangerous for travelers? {#safety}
 
 **The season is not a reason to avoid San Pedro, but severe weather needs to be taken seriously.** Most of the time the sensible response is simple: follow official notices and let a reputable operator change the plan. Never press a guide to carry on along a closed road.
 
 The situations that call for particular care are thunderstorms, fast-rising water in ravines, debris flows and exposure at high altitude. In a thunderstorm, move away from exposed ridges and open ground and find proper shelter. Stay out of watercourses and low channels in heavy rain. Follow local emergency instructions, which outrank anything a tour listing says.
 
-Summer storms do not change the altitude either. Going from San Pedro to 4,000 metres and more is a big climb under blue or grey skies. Acclimatise sensibly, don't brush off a persistent headache or worsening symptoms, and see a doctor if you feel unwell. Weather and altitude are two separate reasons not to pack an itinerary too tightly.
+Summer storms do not change the altitude either. Going from San Pedro to 4,000 meters and more is a big climb under blue or gray skies. Acclimatize sensibly, don't brush off a persistent headache or worsening symptoms, and see a doctor if you feel unwell. Weather and altitude are two separate reasons not to pack an itinerary too tightly.
 
 ## How to plan a trip during January or February {#planning}
 
@@ -163,7 +163,7 @@ Put your main highland excursion early, and keep another day for activities you 
 
 ### For a four- or five-day visit
 
-This length is much more forgiving in summer. You can fit an easy lower-altitude afternoon, one or two highland excursions, stargazing on a promising night and a spare slot that absorbs one cancelled departure. **Don't schedule a remote tour on the morning you fly out**, because a delay could cost you the flight. Our guide to [the order to do Atacama tours](/atacama-tour-order/) helps with the sequence.
+This length is much more forgiving in summer. You can fit an easy lower-altitude afternoon, one or two highland excursions, stargazing on a promising night and a spare slot that absorbs one canceled departure. **Don't schedule a remote tour on the morning you fly out**, because a delay could cost you the flight. Our guide to [the order to do Atacama tours](/atacama-tour-order/) helps with the sequence.
 
 ## How to check conditions before booking, and each morning {#check-conditions}
 
@@ -183,9 +183,9 @@ A clear cancellation policy matters more in January or February than a vague pro
 
 Don't assume every weather cancellation produces the same refund: the terms depend on the booking platform, the operator and the circumstances, as our [comparison of refund rules](/atacama-tour-cancellations-weather/) shows. Our rainy-season guide covers [booking terms to check](/atacama-tours-rainy-season/#booking-terms) in detail.
 
-## Good alternatives when a highland tour is cancelled
+## Good alternatives when a highland tour is canceled
 
-If El Tatio or the high lagoons are closed, ask what is open that day before you rush to book the first replacement. Valle de la Luna, Laguna Chaxa and the Salar de Atacama, a cultural visit in or near town, a slow day of cafés and craft shops, or stargazing on another night can all fill the gap, subject to access. Some lagoons, pools and hot springs need tickets in advance or have temporary restrictions, so they are not drop-in alternatives. The rainy-season guide lists [what to do if your tour is cancelled](/atacama-tours-rainy-season/#tour-cancelled).
+If El Tatio or the high lagoons are closed, ask what is open that day before you rush to book the first replacement. Valle de la Luna, Laguna Chaxa and the Salar de Atacama, a cultural visit in or near town, a slow day of cafés and craft shops, or stargazing on another night can all fill the gap, subject to access. Some lagoons, pools and hot springs need tickets in advance or have temporary restrictions, so they are not drop-in alternatives. The rainy-season guide lists [what to do if your tour is canceled](/atacama-tours-rainy-season/#tour-cancelled).
 
 ## Does the rainy season ruin stargazing?
 

@@ -1,0 +1,47 @@
+# Cards word for word from tour 472203. Counts: _rebuild/reviews/tally_cejar.json
+summary:
+  answer: Yes, if floating is the reason you go.
+  text: 'Around half of the 15 written reviews we analyzed praise the floating, and as many praise the guide. The main drawback is organization: three reviewers had trouble with a booking or a pickup, and three found the tour too expensive.'
+  questions:
+  - q: Is the floating as good as it sounds?
+    a: Guests who went in loved it. One compares it to the Dead Sea, and another says that the water feels even better because you go at the hottest time of day.
+  - q: Is the tour really in English?
+    a: Not always. Three reviewers say that the guide spoke mostly Spanish, while another guide switched between three languages. Send a message before you book if this matters to you.
+  - q: What can go wrong with the booking?
+    a: One group missed Cejar because their entry hadn't been reserved. Ask the company to confirm your entry time the day before.
+  - q: Would driving be better?
+    a: One guest wished they had rented a car. It gives you more freedom, but you must [buy a timed ticket yourself](#without-a-tour).
+  note: 'This is a small sample: 15 written guest reviews in English, posted from October 2023 to December 2026. Ratings and review counts can change.'
+items:
+- author: Verified guest
+  date: '2026-10-04'
+  rating: 5
+  text: I had an amazing time. Nico was a great guide. Beautiful landscape, the swim was amazing and we were well taken care of. It was a bilingual tour and Nico took time for everyone.
+- author: Verified guest
+  date: '2026-04-09'
+  rating: 5
+  text: We didn’t end up getting to do the Cejar Lagoon as there was a mix up with our reservation apparently and it wasn’t reserved with the national park… this was disappointing as this is the main thing we were looking forward to. However our guide Juan made up for it by taking us to the rest of the tour and another place that was beautiful, he was very apologetic and advised it was out of his control. We had a small group which made it very enjoyable. I still give it a 5 stars as we really enjoyed our tour.
+- author: Verified guest
+  date: '2023-12-22'
+  rating: 3
+  text: The guide David and the driver Luis were great. However, the tour itself is far too expensive for what is on offer. The snacks were unfortunately disappointing. There was also confusion as to whether we would be picked up or not, in the end we were informed 2 hours in advance that we should come to a meeting point.
+- author: Verified guest
+  date: '2024-05-04'
+  rating: 2
+  text: This tour was advertised as an English speaking tour. The guide only spoke Spanish for the first 15 minutes until we asked. The Spanish speaking customers had a far different/better tour than us. Very expensive compared to what you can get in the town.
+- author: Verified guest
+  date: '2023-12-16'
+  rating: 5
+  text: Great experience in a small group - I highly recommend it to everybody. Alvaro is born in San Pedro de Atacama and knows every story about the region. Top snacks for everybody, excellent rica-rica and swimming in the lagoon is really great - like in Israel in the Dead See.
+- author: Verified guest
+  date: '2023-10-13'
+  rating: 5
+  text: It really is an unmissable tour. Nico is an excellent guide and spoke to everyone (in Spanish, Portuguese and English) about the geography and cultural aspects of the places we visited. We saw some flamingos and dived into the salty lagoon. Simply beautiful, I recommend it to everyone. I visited the lagoons in October. Thanks to Nico and the kind van driver, you were amazing.
+- author: Verified guest
+  date: '2025-03-20'
+  rating: 5
+  text: We really enjoyed this tour. Keep in mind the timing for the tour is during the hottest time of the day, but it makes the swimming/floating in Laguna Cejar extra rewarding!
+- author: Verified guest
+  date: '2023-10-28'
+  rating: 5
+  text: Nice and well organized trip! The van was brand new, the aperitif was good and having a bath in the salty waters of laguna Cejar/Piedritas was so much Fun!

@@ -26,7 +26,7 @@ This itinerary assumes your flights fall outside the four touring days. If they 
 
 | Day | Morning | Afternoon | Evening |
 |---|---|---|---|
-| 1 | Settle in, tickets and water | Moon Valley | Dinner in the centre |
+| 1 | Settle in, tickets and water | Moon Valley | Dinner in the center |
 | 2 | Rest or a short town walk | Cejar, Baltinache or a free afternoon | Stargazing if the times fit |
 | 3 | Piedras Rojas and lagoons | Continue the full-day circuit | Early dinner and sleep |
 | 4 | El Tatio if suitable | Rest, pack and confirm transfer | Quiet final evening |
@@ -53,7 +53,7 @@ Eat dinner centrally after returning and prepare for the next morning before bed
 
 ## Day 4: El Tatio, then stop scheduling
 
-[El Tatio](/el-tatio-geysers-tours/) requires the earliest start and goes above 4,300 metres. Confirm your pickup address, entry payment and eligibility before the night preceding it. The current featured listing has specific age and health restrictions.
+[El Tatio](/el-tatio-geysers-tours/) requires the earliest start and goes above 4,300 meters. Confirm your pickup address, entry payment and eligibility before the night preceding it. The current featured listing has specific age and health restrictions.
 
 After returning, plan lunch and rest. A spare afternoon is useful for packing, a missed lower-desert activity if conditions allow, or simply enjoying the town. Avoid relying on a fixed return minute for a same-day flight; arrange your [airport transfer](/calama-airport-to-san-pedro-de-atacama/) with the provider and airline timing in mind.
 
@@ -64,7 +64,7 @@ After returning, plan lunch and rest. A spare afternoon is useful for packing, a
 **Day 1: arrive and Valle de la Luna (about 2,500 m)**
 
 - Morning: arrive, have lunch and drink plenty of water.
-- 15:00–20:00: the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$35, 4.7/5 from 360+ reviews){{< /gyg-link >}} at sunset.
+- 15:00–20:00: the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$36 4.6/5 from 450+ reviews){{< /gyg-link >}} at sunset.
 - 20:30: dinner on Caracoles, then bed.
 
 **Day 2: Rainbow Valley, Laguna Cejar and stargazing (up to about 3,500 m)**
@@ -72,30 +72,30 @@ After returning, plan lunch and rest. A spare afternoon is useful for packing, a
 - 07:00–12:30: the {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 35 reviews){{< /viator-link >}} with Yerbas Buenas.
 - 12:45–13:45: lunch.
 - 14:00–19:30: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}: Laguna Piedra, the Ojos del Salar and Tebinquiche.
-- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33, 4.7/5 from 810+ reviews){{< /gyg-link >}}. The next pickup is around 07:00, not 04:30, so tonight is the right night for it.
+- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33 4.7/5 from 890+ reviews){{< /gyg-link >}}. The next pickup is around 07:00, not 04:30, so tonight is the right night for it.
 
 **Day 3: Piedras Rojas and the highland lagoons (about 4,200 m)**
 
-- About 06:30–07:00: pickup for the {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons full day (from about US$86, 4.7/5 from 850+ reviews){{< /gyg-link >}}, with a breakfast stop on the way.
+- About 06:30–07:00: pickup for the {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons full day (from about US$86 4.8/5 from 910+ reviews){{< /gyg-link >}}, with a breakfast stop on the way.
 - Laguna Chaxa (flamingos, about 2,300 m), Socaire village, the Miscanti and Miñiques lagoons (about 4,100–4,200 m), then Piedras Rojas and the Salar de Talar.
 - About 17:00–18:00: back in town. A light dinner, and bed by 21:30.
 
 **Day 4: El Tatio and Puritama (about 4,300 m)**
 
-- 04:30–05:10: pickup for the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from about US$79, 4.7/5 from 1,150+ reviews){{< /gyg-link >}}.
+- 04:30–05:10: pickup for the {{< gyg-link tour="345946" >}}El Tatio sunrise tour with breakfast (from about US$78 4.7/5 from 1,200+ reviews){{< /gyg-link >}}.
 - 12:30: back in town for lunch.
 - Afternoon: the [Puritama hot springs](/puritama-hot-springs-tours/) on an afternoon slot with the shuttle, the best way we know to recover from a 04:30 start.
 - Evening: a farewell dinner.
 
 **Day 5:** departure, or the start of the [Uyuni crossing](/uyuni-tours-from-san-pedro-de-atacama/) early in the morning.
 
-**Why this order works:** each day goes a little higher, the two hardest wake-ups do not follow late nights, and El Tatio comes when you are best adapted. If snow or wind cancels a high-altitude tour, you can usually swap days three and four, but you lose your buffer. Winter travellers should consider five days; our guide to [how many days you need](/how-many-days/) has the five-day plan.
+**Why this order works:** each day goes a little higher, the two hardest wake-ups do not follow late nights, and El Tatio comes when you are best adapted. If snow or wind cancels a high-altitude tour, you can usually swap days three and four, but you lose your buffer. Winter travelers should consider five days; our guide to [how many days you need](/how-many-days/) has the five-day plan.
 
-## Four days do not guarantee acclimatisation
+## Four days do not guarantee acclimatization
 
 This order deliberately delays the highest trips, but everyone responds differently. The [altitude guide](/altitude/) explains symptoms and why you should not ascend while unwell. If a highland excursion is unsuitable, replace it with a lower plan rather than assuming that an extra day has removed the risk.
 
-Travelling with children, older adults or mobility needs may require a completely different selection. Check every product’s restriction panel before building the itinerary around it.
+Traveling with children, older adults or mobility needs may require a completely different selection. Check every product’s restriction panel before building the itinerary around it.
 
 ## Package or separate reservations?
 

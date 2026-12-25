@@ -4,7 +4,7 @@ h1: 'Baltinache Hidden Lagoons Tours: Current Floating Update'
 description: Book Baltinache for its turquoise salt-lagoon scenery. As checked on 9 October 2026, the featured operator reports that swimming and floating are temporarily su
 url: /baltinache-tours/
 date: '2026-10-09'
-lastmod: '2026-10-09'
+lastmod: '2026-12-25'
 faqDataKey: faq_baltinache_tours
 type: landing
 layout: destination
@@ -13,45 +13,75 @@ hubGroup: places
 weight: 50
 breadcrumb: Baltinache Hidden Lagoons
 navTitle: Baltinache Hidden Lagoons
-heroImage: /images/atacama-salt-pool.webp
-heroAlt: A turquoise salt pool in the desert
+heroImage: /images/gyg/385614-g1.webp
+heroAlt: Turquoise salt lagoon with a white shore at Baltinache
 ogImage: /images/baltinache-tours-og.jpg
 tourId: '385614'
-heroSubtitle: Turquoise lagoons and desert photographs—with the temporary bathing restriction clearly explained.
+heroSubtitle: Seven bright blue pools lie in a white desert of salt at Baltinache. You can walk beside them, but **you can't swim or float at the moment**. Bathing was suspended on September 29, 2026, and we found no confirmed reopening date. Book this [tour](tour:385614) for the view.
+dataKey: atacama_offers
+siteTagline: BALTINACHE HIDDEN LAGOONS FROM SAN PEDRO
+heroOverline: In the Salt Range, southwest of town
+heroCTAPrimary: Check Availability
+heroCTASecondary: Compare Tours and Driving
+heroCTASecondaryHref: '#comparison'
+trustCards:
+- label: Swimming
+  value: Suspended
+  detail: Since September 29, 2026
+- label: Tour length
+  value: 4.5 to 5 hours
+  detail: Half a day
+- label: Entry fee
+  value: Included
+  detail: On the tour we feature
+- label: Cancellation
+  value: Free
+  detail: Cancel up to 24 hours in advance for a full refund
+bookingOverline: The Tour from San Pedro
+bookingHeading: Baltinache Hidden Lagoons Tour
+bookingPitch: This [Baltinache tour](tour:385614) includes hotel pickup in town, a guide who speaks English and Spanish, and the entry fee. Check the price and the program for your date, because the visit has changed during the swimming ban.
+highlightsOverline: What You Do and Get
+highlightsTitle: 'Baltinache Tour: Highlights and Inclusions'
+highlightsSubtitle: You walk on a marked path of salt from one lagoon to the next.
+galleryTitle: Baltinache in Photos
+gallerySubtitle: Some photos were taken before the swimming ban.
+galleryAltBase: Baltinache Hidden Lagoons tour
+reviewsDataKey: reviews_baltinache
+ctaOverline: Next Step
+ctaTitle: Check Baltinache Tour Dates
+ctaBody: Go for the colors and the quiet. If you want to float, choose Laguna Cejar instead.
+ctaButton: Check Availability
+editorialOverline: The Details
+editorialTitle: Planning Your Baltinache Visit
+editorialSubtitle: The swimming ban, the road and what the visit is like now.
+comparisonDataKey: comparison_baltinache
+comparisonAriaLabel: Comparison of two Baltinache tours and driving yourself
+heroImageAlt: Turquoise salt lagoon with a white shore at Baltinache
+reviewsTitle: Is the Baltinache Tour Worth It? What 62 Written Reviews Reveal
 ---
 
-Book Baltinache for its turquoise salt-lagoon scenery. As checked on 9 October 2026, the featured operator reports that swimming and floating are temporarily suspended; the current excursion is a sightseeing visit with an added Magic Bus stop.
+Baltinache is a line of seven small lagoons in the Salt Range, southwest of San Pedro. Salt water rises from below ground and fills the hollows. The white crust around them makes the water look bright turquoise.
 
-## The floating restriction comes first
+## Can You Swim at Baltinache? {#swimming}
 
-The operator’s current notice says the park administration suspended bathing from **29 September 2026** for protection and maintenance. Tour providers now report an observation-only period through January 2027 (as of November 2026), still without a confirmed reopening day. Treat any date as an expectation, not a bookable reopening.
+**No. When we checked on December 25, 2026, bathing was still suspended.** The ban began on September 29, 2026. A local travel company reported in November that it was planned to last until the end of that month and could be extended. We found no announcement that it had ended.
 
-Older descriptions, images and reviews still describe swimming. Even the itinerary icons on the same listing retain a swimming stop. The newer written closure notice is the more useful instruction for this booking. If floating is the reason for your trip, obtain an explicit update before paying or compare the current [Laguna Cejar option](/laguna-cejar-tours/).
+Before the ban, visitors could float in two of the seven lagoons. The other five were only for looking, and that hasn't changed.
 
-## What the current tour offers
+If floating matters to you, go to [Laguna Cejar](/laguna-cejar-tours/), where you can enter the water for 20 minutes. Our [Baltinache and Cejar comparison](/baltinache-vs-laguna-cejar/) shows the other differences.
 
-The four-and-a-half-hour listing describes the journey from San Pedro across the desert to the seven lagoons, time on paths and viewpoints, and a Magic Bus photo stop while the suspension remains in force. The lagoon colours and salt formations are the reason to choose it now.
+## What Is the Visit Like Now?
 
-The small-group listing states a maximum of 15. AM departures include breakfast; PM departures include a cocktail. Choose the time slot for the experience you want and confirm how the temporary route is allocated. Do not assume both refreshments are part of the same booking.
+You walk from lagoon to lagoon, stop at the viewpoints and take photos. The ground is flat, but there is no shade. Most people need about an hour on site.
 
-## Baltinache or Cejar?
+Some tours have added a stop to make up for the missing swim. One popular addition is the Magic Bus, an old abandoned bus in the desert that people climb around for photos.
 
-Baltinache currently makes most sense for travellers who want unusual scenery and photography and are content staying out of the water. Cejar’s featured product continues to advertise a floating stop, with Ojos del Salar and Tebinquinche on the circuit. Ask whether the bathing area is operating on your date before committing to either.
+## Best Time of Day for Photos
 
-You do not need both lagoons excursions in a short itinerary. Pick one, then keep another afternoon for [Moon Valley](/moon-valley-tours/) or rest. The [Baltinache versus Cejar guide](/baltinache-vs-laguna-cejar/) compares the choice directly.
+The water looks brightest when the sun is high, from late morning to early afternoon. It is also the hottest part of the day. Morning tours are cooler and often quieter, and afternoon tours have softer light on the salt.
 
-## Pickup, road travel and entry fees
+## Where Baltinache Fits in Your Trip
 
-The listing includes hotel pickup and shows a central finish at Caracoles 600. It is not an airport excursion: arrive in San Pedro first and give the supplier your accommodation address. The drive includes rough desert-road travel, so ask about the vehicle if you have back or motion-sickness concerns.
+It is a half-day trip at a similar height to San Pedro, so you can do it early in your stay. Pair it with a quiet evening or a [stargazing tour](/stargazing-tours/).
 
-Park entry is separate. The operator currently publishes a temporary reduced access fee alongside its older normal fee, which makes a copied headline amount especially unreliable. Get the applicable amount and payment instructions for your visit date. The listing asks for advance payment, preferably in cash, and mentions a surcharge for payment links.
-
-## What to pack while bathing is suspended
-
-Prioritise water, sun protection, comfortable walking shoes, a hat and a layer against the wind. A towel and swimsuit will not turn a sightseeing ticket into permission to bathe. Follow the local restrictions even if a previous visitor’s photograph shows people in the water.
-
-The listing excludes children under 6 and pregnant travellers. It also contains a maximum-altitude claim that is not clearly explained by the current route. If altitude is a concern, ask which stops are included rather than assuming a single lagoon elevation represents the whole excursion.
-
-## Fit it into a wider visit
-
-Baltinache can provide a shorter outing between more demanding days, but still involves travel, sun and walking. Our [four-day itinerary](/4-day-itinerary/) keeps a lagoon choice separate from the longest highland circuit. If your dates are fixed during the suspension, decide whether the scenery alone meets your expectations rather than booking on the hope of a last-minute reopening.
+In a short stay, one salt lagoon is enough. With [four days](/4-day-itinerary/), use the other half days for [Valle de la Luna](/moon-valley-tours/) and [Rainbow Valley](/rainbow-valley-tours/), which look completely different.

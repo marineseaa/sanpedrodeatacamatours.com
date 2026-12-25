@@ -30,19 +30,19 @@ This guide compares the trips that leave you useful time for something else, whi
 
 | Experience | Typical total time | Usual departure | Elevation and effort | Why go | Key booking question | Our pick |
 |---|---:|---|---|---|---|---|
-| **Valle de la Luna (Moon Valley)** | About 4–4.5 hours; sunset departures up to about 5 | Afternoon; sometimes other slots | Close to town's altitude; short sandy, uneven walks | Salt ridges, the big dune, changing light | Is the reserve ticket included, and where is sunset viewed while Ckari is closed? | {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.7/5 from 400+ reviews){{< /gyg-link >}} |
+| **Valle de la Luna (Moon Valley)** | About 4–4.5 hours; sunset departures up to about 5 | Afternoon; sometimes other slots | Close to town's altitude; short sandy, uneven walks | Salt ridges, the big dune, changing light | Is the reserve ticket included, and where is sunset viewed while Ckari is closed? | {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}} |
 | **Laguna Cejar, Piedra and Ojos del Salar circuit** | About 4–5.5 hours | Often afternoon | Salt-flat elevation; short walks, possible bathing | Floating in very salty water and salt-flat scenery | Which lagoon allows swimming on your date, and are tickets included? | {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80+ reviews){{< /viator-link >}} |
 | **Puritama Hot Springs** | About 4–5 hours including transfers | Morning or afternoon pool session | About 3,500 m; paths and steps | Warm thermal pools in a canyon | Is pool entry included, or are you booking transport only? | Pool entry from the official site; see our [Puritama guide](/puritama-hot-springs-tours/) |
-| **Rainbow Valley and Yerbas Buenas** | About 5–6 hours | Usually morning; some afternoon trips | About 3,200–3,500 m; some walking | Coloured hills and Indigenous rock art | Are both admissions included, and how long is the drive? | {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 30+ reviews){{< /viator-link >}} |
-| **Baltinache Hidden Lagoons** | About 4–5 hours | Morning or afternoon, by operator | Salt-flat elevation; walking among the lagoons | Electric-blue water and salt-crust photography | Swimming suspended since 29 September 2026: confirm the current rules | {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons (4.5/5 from 150+ reviews){{< /gyg-link >}} |
+| **Rainbow Valley and Yerbas Buenas** | About 5–6 hours | Usually morning; some afternoon trips | About 3,200–3,500 m; some walking | Colored hills and Indigenous rock art | Are both admissions included, and how long is the drive? | {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 30+ reviews){{< /viator-link >}} |
+| **Baltinache Hidden Lagoons** | About 4–5 hours | Morning or afternoon, by operator | Salt-flat elevation; walking among the lagoons | Electric-blue water and salt-crust photography | Swimming suspended since 29 September 2026: confirm the current rules | {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons (4.6/5 from 160+ reviews){{< /gyg-link >}} |
 | **Laguna Chaxa and Toconao** | About 4–5 hours on a dedicated trip | Morning or late afternoon | Lower salt-flat elevation; generally easy | Flamingos, birdwatching and a desert village | Is it a true half-day trip, or part of a much longer highland day? | No dedicated half-day listing; see [things to do](/things-to-do/) |
 | **Valle de Marte (Valle de la Muerte)** | About 2–4 hours, by activity | Varies; sunset outings are common | Close to town; exposed dunes | Sandboarding or an easy desert viewpoint | What is the exact activity, meeting point and sunset access? | Book locally; see [things to do](/things-to-do/) |
 | **Pukará de Quitor and nearby cultural visits** | About 1.5–3 hours on your own | Within the site's opening hours | Close to town; some uphill walking | History, viewpoints and an easy outing | Which trails and archaeological areas are open? | Visit on your own, no tour needed |
-| **Guided stargazing** | About 2–3 hours | Night, after dark | Usually close to town; cold, standing time | Telescopes, constellations, often photographs | Does it run around full Moon, and what is the cloud policy? | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 800+ reviews){{< /gyg-link >}} |
+| **Guided stargazing** | About 2–3 hours | Night, after dark | Usually close to town; cold, standing time | Telescopes, constellations, often photographs | Does it run around full Moon, and what is the cloud policy? | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
 
 *The times are typical planning estimates and can differ on a particular tour. Long summer daylight and seasonal opening hours can shift departure times, so check your operator's meeting and return arrangements before booking.*
 
-**Two trips that don't fit a short half-day:** El Tatio often runs from before dawn until late morning or lunchtime, about six to eight hours in all, on tours such as the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (4.7/5 from 1,100+ reviews){{< /gyg-link >}}. Piedras Rojas with the Altiplanic Lagoons is a full day, as on the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar full-day tour (4.7/5 from 850+ reviews){{< /gyg-link >}}. Both are good trips, but don't squeeze them into a four-hour gap. [Compare the main San Pedro tours](/tours/), or see the [El Tatio](/el-tatio-geysers-tours/) and [Piedras Rojas](/piedras-rojas-tours/) guides.
+**Two trips that don't fit a short half-day:** El Tatio often runs from before dawn until late morning or lunchtime, about six to eight hours in all, on tours such as the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour (4.7/5 from 1,200+ reviews){{< /gyg-link >}}. Piedras Rojas with the Altiplanic Lagoons is a full day, as on the {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons and Salar full-day tour (4.8/5 from 910+ reviews){{< /gyg-link >}}. Both are good trips, but don't squeeze them into a four-hour gap. [Compare the main San Pedro tours](/tours/), or see the [El Tatio](/el-tatio-geysers-tours/) and [Piedras Rojas](/piedras-rojas-tours/) guides.
 
 ## Other San Pedro de Atacama experiences to book
 
@@ -54,11 +54,11 @@ You leave San Pedro's low adobe streets for a landscape that looks folded, dried
 
 **Best for:** first-timers, arrival-day afternoons, landscape photography and anyone who wants a memorable outing without going up to the highest elevations.
 
-**What a typical tour includes:** transport, a guide and stops at the Duna Mayor, Tres Marías and other authorised viewpoints, depending on the day's access. Expect a few short walks and no long trek. Most classic trips last about four hours, and sunset departures can run to about five.
+**What a typical tour includes:** transport, a guide and stops at the Duna Mayor, Tres Marías and other authorized viewpoints, depending on the day's access. Expect a few short walks and no long trek. Most classic trips last about four hours, and sunset departures can run to about five.
 
 **Ticket price:** the Reserva Nacional Los Flamencos access guide lists **CLP 10,800 for general Valle de la Luna admission** and CLP 5,400 for eligible students and seniors, as 2026 reference rates. Some tours include the ticket and others don't. Buy it only through the route your operator specifies, or from [Valle de la Luna's official ticket website](https://valledelaluna.com/) if you go independently.
 
-**Two tours to compare:** the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.7/5 from 400+ reviews){{< /gyg-link >}} costs less, meets in the town centre and leaves the reserve ticket for you to buy. The {{< gyg-link tour="471706" >}}guided Valle de la Luna tour with entry, snacks and a cocktail (4.5/5 from 440+ reviews){{< /gyg-link >}} costs more but includes admission and hotel pickup. Choose the shared tour if you are staying centrally and don't mind buying the ticket yourself, and the guided one if you would like a single total price.
+**Two tours to compare:** the {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}} costs less, meets in the town center and leaves the reserve ticket for you to buy. The {{< gyg-link tour="471706" >}}guided Valle de la Luna tour with entry, snacks and a cocktail (4.5/5 from 460+ reviews){{< /gyg-link >}} costs more but includes admission and hotel pickup. Choose the shared tour if you are staying centrally and don't mind buying the ticket yourself, and the guided one if you would like a single total price.
 
 **Ckari viewpoint closure:** the official Valle de la Luna site says **Mirador de Ckari (Ckary) has been closed since 27 May 2026 until further notice**, after a safety review. Some older listings still promise sunset at Ckari, so ask where the sunset stop takes place before booking. The rest of the valley stays open.
 
@@ -74,9 +74,9 @@ Floating in very salty water is one of the classic Atacama memories, but not eve
 
 Most afternoon circuits cross the Salar de Atacama to some combination of **Laguna Cejar, Laguna Piedra, Ojos del Salar and Laguna Tebinquiche**. The itinerary, access rules and names vary. In some periods the swimming stop is Laguna Piedra, not Cejar itself. Ask which lagoon is designated for bathing on your departure date, and whether there are showers or changing rooms.
 
-**Best for:** travellers who want an unusual salt-flat experience, low-altitude sightseeing and a relaxed afternoon.
+**Best for:** travelers who want an unusual salt-flat experience, low-altitude sightseeing and a relaxed afternoon.
 
-**Allow:** about 4–5.5 hours, depending on the route and the sunset stop. The tour may finish in town instead of at your accommodation. On GetYourGuide, the {{< gyg-link tour="614772" >}}Cejar Lagoon Tour with flotation and a cocktail{{< /gyg-link >}} has only six reviews so far, so the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80+ reviews){{< /viator-link >}} has the longer track record.
+**Allow:** about 4–5.5 hours, depending on the route and the sunset stop. The tour may finish in town instead of at your accommodation. The {{< gyg-link tour="472203" >}}Laguna Cejar, Ojos del Salar and Tebinquinche tour (4.4/5 from 92 reviews){{< /gyg-link >}} includes all entry fees and hotel pickup. The {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80+ reviews){{< /viator-link >}} is another option.
 
 **Before paying, ask:**
 
@@ -98,7 +98,7 @@ The setting matters as much as the water: a narrow green strip of vegetation dee
 
 The springs are about **28 km north of town** on route B-245 and sit well above San Pedro. The official Puritama website gives water temperatures of about **28–31°C**, warm but not hot. It sells a morning session from **09:30** and an afternoon session from **14:30**, each with its own exit time. Go by the time printed on your booking confirmation, because the site's pages have shown slightly different morning exit times.
 
-**The most common mistake:** booking a cheap "Puritama tour" that is transport only, then finding the pool ticket must be bought separately. Each session has a capped number of places, so secure your pool admission before you book a transfer. On GetYourGuide the {{< gyg-link tour="832294" >}}Puritama Hot Springs thermal bath trip{{< /gyg-link >}} has a single review so far, which is too few to judge it on.
+**The most common mistake:** booking a cheap "Puritama tour" that is transport only, then finding the pool ticket must be bought separately. Each session has a capped number of places, so secure your pool admission before you book a transfer. The {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} is one of these, so buy your entry first.
 
 Bring swimwear, a towel, drinking water, sandals that grip on wet surfaces and layers for the drive back. Follow the posted rules on cosmetics in the pools. Some visitors find the paths, steps and altitude harder than the photographs suggest.
 
@@ -106,13 +106,13 @@ Bring swimwear, a towel, drinking water, sandals that grip on wet surfaces and l
 
 Check admission and opening details at [Termas de Puritama](https://termasdepuritama.cl/), and see our [Puritama guide](/puritama-hot-springs-tours/).
 
-## 4. Rainbow Valley and Yerbas Buenas: best for colour and culture
+## 4. Rainbow Valley and Yerbas Buenas: best for color and culture
 
 The rainbow here is in the rock. The hills show streaks of red, green, cream and ochre from their minerals, sometimes in sharp bands. Many tours combine those formations with the **Yerbas Buenas petroglyphs**, carvings that show how long Indigenous communities have lived in the region.
 
-**Best for:** travellers who have already seen Moon Valley, families with older children who can walk in sun and wind, and anyone interested in landscape and archaeology.
+**Best for:** travelers who have already seen Moon Valley, families with older children who can walk in sun and wind, and anyone interested in landscape and archaeology.
 
-**Allow:** five to six hours. Some operators leave around 07:00 and return around midday or early afternoon. You drive beyond the oasis and climb higher than at Moon Valley. The {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 30+ reviews){{< /viator-link >}} follows this pattern, with the petroglyphs and a field breakfast.
+**Allow:** five to six hours. Some operators leave around 07:00 and return around midday or early afternoon. You drive beyond the oasis and climb higher than at Moon Valley. The {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 30+ reviews){{< /viator-link >}} follows this pattern, with the petroglyphs and a field breakfast. Our [Rainbow Valley guide](/rainbow-valley-tours/) compares more tours.
 
 **Check the fees:** confirm that the price covers both the Rainbow Valley and the Yerbas Buenas visits. Some local listings charge **separate entrance fees** for the archaeological and valley sectors, while others include them. Both stops appearing in the tour name doesn't mean both tickets are included.
 
@@ -124,25 +124,25 @@ This trip adds to Moon Valley; it doesn't replace it. You get more varied geolog
 
 The draw is obvious from the first view: startling blue and green water set into white salt crust, with bare mountains behind. The small lagoons are fragile, though, and the old selling point of effortless floating no longer applies.
 
-**Swimming and floating at Baltinache have been suspended since 29 September 2026, with an observation-only period through January 2027 (as of November 2026).** No reopening date has been confirmed, and the rule may be reviewed. Ask your operator for the latest guidance from the community that manages the site before booking.
+**Swimming and floating at Baltinache have been suspended since 29 September 2026.** The lagoons stay open for viewing (checked December 2026). No reopening date has been confirmed, and the rule may be reviewed. Ask your operator for the latest guidance from the community that manages the site before booking.
 
 **Best for:** landscape photographs, salt-flat textures and visitors happy to admire the lagoons from the marked paths.
 
 **Not ideal for:** anyone whose trip will feel incomplete without getting into the water. Book a Cejar or Piedra tour once you have checked that its bathing area is open, or choose Puritama if a warm soak is what you want.
 
-A typical Baltinache trip, such as the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour (4.5/5 from 150+ reviews){{< /gyg-link >}}, takes about four to five hours, and the state of the access road affects how long and how comfortable the drive is. Wear closed shoes that can cope with salt and uneven ground, bring water and stay on the permitted walkways. Your guide may add Vallecito or another nearby stop, so check the exact route; Baltinache tours differ.
+A typical Baltinache trip, such as the {{< gyg-link tour="645617" >}}Baltinache Hidden Lagoons tour (4.6/5 from 160+ reviews){{< /gyg-link >}}, takes about four to five hours, and the state of the access road affects how long and how comfortable the drive is. Wear closed shoes that can cope with salt and uneven ground, bring water and stay on the permitted walkways. Your guide may add Vallecito or another nearby stop, so check the exact route; Baltinache tours differ.
 
 Read the comparison before booking: [Baltinache vs Laguna Cejar](/baltinache-vs-laguna-cejar/), or our [Baltinache tours](/baltinache-tours/) page.
 
 ## 6. Laguna Chaxa and Toconao: best for flamingos and a quieter morning
 
-If the wildlife is your favourite part of a desert, Laguna Chaxa is one of the most rewarding shorter excursions. Flamingos feed in the shallow, briny water of the Salar de Atacama, with the Andes behind them. Some tours add the oasis village of Toconao and its traditional stone buildings.
+If the wildlife is your favorite part of a desert, Laguna Chaxa is one of the most rewarding shorter excursions. Flamingos feed in the shallow, briny water of the Salar de Atacama, with the Andes behind them. Some tours add the oasis village of Toconao and its traditional stone buildings.
 
-**Best for:** birdwatchers, photographers, travellers who dislike high-altitude mornings and visitors who want a quieter outing than the long day tours.
+**Best for:** birdwatchers, photographers, travelers who dislike high-altitude mornings and visitors who want a quieter outing than the long day tours.
 
-**Check the length:** many excursions that list Chaxa are **long combined itineraries** that continue to Miscanti, Miñiques and Piedras Rojas, such as the {{< gyg-link tour="632997" >}}Red Stones, highland lagoons and Chaxa triple tour (4.7/5 from 340+ reviews){{< /gyg-link >}}, a full day. If you only have four to five hours, look for a **dedicated Chaxa and Toconao half-day** with a local agency. There is no well-reviewed half-day listing online, so ask in town; our [things to do guide](/things-to-do/) has more on the area.
+**Check the length:** many excursions that list Chaxa are **long combined itineraries** that continue to Miscanti, Miñiques and Piedras Rojas, such as the {{< gyg-link tour="632997" >}}Red Stones, highland lagoons and Chaxa triple tour (4.8/5 from 370+ reviews){{< /gyg-link >}}, a full day. If you only have four to five hours, look for a **dedicated Chaxa and Toconao half-day** with a local agency. There is no well-reviewed half-day listing online, so ask in town; our [things to do guide](/things-to-do/) has more on the area.
 
-The Los Flamencos reserve information lists Laguna Chaxa as a separately ticketed area managed through the Toconao community, with tickets sold at [comunidadtoconao.cl](https://comunidadtoconao.cl/). Check admission and opening hours when you travel. Flamingos are wild birds, so their numbers and distance from the paths change from day to day.
+The Los Flamencos reserve information lists Laguna Chaxa as a separately ticketed area managed through the Toconao community, with tickets sold on [Ckapin Ticket](https://www.ckapintickets.com/lagunayvalle.php). Check admission and opening hours when you travel. Flamingos are wild birds, so their numbers and distance from the paths change from day to day.
 
 Take binoculars if you have them. The best visits leave time to watch the birds feeding instead of hurrying through ten photographs.
 
@@ -150,7 +150,7 @@ Take binoculars if you have them. The best visits leave time to watch the birds 
 
 Valle de Marte, also called Valle de la Muerte, sits closer to San Pedro than most of the well-known excursions. The dunes are spectacular, and several operators use the area for sandboarding or sunset outings.
 
-**Best for:** a shorter adventure, a spare late afternoon, or travellers who have seen Moon Valley and want a different view of the salt range.
+**Best for:** a shorter adventure, a spare late afternoon, or travelers who have seen Moon Valley and want a different view of the salt range.
 
 Know what you have booked. A **sandboarding lesson**, a **guided sightseeing trip** and an **independent viewpoint visit** are different products, with different equipment and effort. Sandboarding means climbing the dune again and again, so it is not a gentle activity. Wear sun protection, bring water and check that the activity includes safety equipment and instruction. These activities are sold mainly by agencies in town; see our [things to do guide](/things-to-do/).
 
@@ -160,7 +160,7 @@ If you want to combine Valle de Marte with Moon Valley, check the two separate t
 
 A good half-day doesn't always need a minibus. **Pukará de Quitor**, an archaeological site about **3 km from San Pedro**, fits into a short morning or late afternoon. It reminds you that the desert has long been lived in: communities farmed here and built defensive settlements long before modern tourism.
 
-**Best for:** travellers with two or three free hours, people staying in town, and anyone interested in archaeology or a modest viewpoint walk.
+**Best for:** travelers with two or three free hours, people staying in town, and anyone interested in archaeology or a modest viewpoint walk.
 
 You can usually reach the site by bicycle, on foot or with arranged transport, depending on conditions. Not every archaeological section and viewpoint is always open, so check the visitor circuit and admission fee with the site's administrator, and avoid hard effort in the midday heat.
 
@@ -174,7 +174,7 @@ An astronomy tour can feel like a second half-day, because many sessions run for
 
 **Check before booking:** the Moon phase and where the Moon sits during the session; whether the tour runs around full Moon; the cloud cancellation and rebooking policy; the language; how long you spend at the telescopes; whether the return to your hotel is included; and the clothing advice. Standing still at night gets cold, even after a hot afternoon.
 
-**Two well-reviewed sessions:** the {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 800+ reviews){{< /gyg-link >}} includes telescope viewing and a souvenir night photograph, and the {{< gyg-link tour="209091" >}}Stargazing and Andean Astronomy with Wine session (4.7/5 from 800+ reviews){{< /gyg-link >}} adds Andean sky lore and a glass of wine.
+**Two well-reviewed sessions:** the {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} includes telescope viewing and a souvenir night photograph, and the {{< gyg-link tour="209091" >}}Stargazing and Andean Astronomy with Wine session (4.7/5 from 840+ reviews){{< /gyg-link >}} adds Andean sky lore and a glass of wine.
 
 **Best pairing:** Moon Valley in the afternoon, dinner, then stargazing, if the times leave you a real break. Avoid an astronomy session right before an El Tatio tour with a pre-dawn pickup unless you are happy to lose sleep.
 
@@ -186,7 +186,7 @@ Read our [stargazing tours comparison](/stargazing-tours/) for the full list.
 |---|---|---|
 | First visit, one free afternoon | **Valle de la Luna** | Distinctive scenery, a moderate time commitment, lower than the highland excursions |
 | Just arrived from Calama and tired | **Rest in town, perhaps a short cultural visit** | Leaves margin for transfer delays and helps you settle at altitude |
-| One free morning, keen on geology and history | **Rainbow Valley and Yerbas Buenas** | Colours, petroglyphs and more varied guiding |
+| One free morning, keen on geology and history | **Rainbow Valley and Yerbas Buenas** | Colors, petroglyphs and more varied guiding |
 | You want a warm soak | **Puritama** | A thermal-pool visit, once your session and transfer are secured |
 | You want to float in salt water | **Cejar or Piedra circuit, if the rules allow** | Check the exact bathing lagoon as well as the tour name |
 | You want turquoise-lagoon photos | **Baltinache** | Beautiful without going into the water |
@@ -246,7 +246,7 @@ You can, but two half-days often add up to a full and tiring day once you count 
 
 - **Morning:** a slow breakfast, a walk around San Pedro and perhaps Pukará de Quitor if you feel well.
 - **Afternoon:** Moon Valley or a lower salt-flat outing.
-- **Following days:** El Tatio or Piedras Rojas once you have had time to acclimatise, depending on your health and comfort.
+- **Following days:** El Tatio or Piedras Rojas once you have had time to acclimatize, depending on your health and comfort.
 
 ### If highland rain cancels a planned tour
 

@@ -1,0 +1,24 @@
+overline: Is It for You?
+title: Is a Stargazing Tour Worth It?
+subtitle: Yes on a dark night, even if you know nothing about astronomy.
+book:
+  label: Stargazing is a good fit if…
+  items:
+  - text: Your dates are close to the new moon.
+  - text: You have a free evening with no early start the next day.
+  - text: You enjoy a guide who explains what you see.
+skip:
+  label: Think again if…
+  items:
+  - text: The Moon is nearly full.
+    link:
+      url: /atacama-stargazing-summer/
+      label: See Moon dates
+  - text: El Tatio is the next morning.
+    link:
+      url: /combine-atacama-tours-same-day/
+      label: See tours that fit together
+  - text: You want to visit ALMA.
+    link:
+      url: /things-to-do/
+      label: See what is open

@@ -1,0 +1,46 @@
+overline: How the Morning Runs
+title: 'Rainbow Valley Tour: Stop by Stop'
+narrative: The company lists these stops and times. It confirms the pickup time after you book.
+summary:
+- metric: 6 hours
+  label: Pickup to drop-off
+- metric: 2 hours
+  label: In the valley
+- metric: 1 hour
+  label: At the petroglyphs
+- metric: Breakfast
+  label: Included
+stops:
+- time: Early morning
+  label: Hotel pickup
+  body: The van collects guests in San Pedro and drives toward Río Grande.
+  stay: About 1 hour 40 minutes
+  tip: Have your cash ready in small notes.
+- time: Morning
+  label: Rainbow Valley
+  body: Walk with the guide between the colored hills.
+  stay: 2 hours
+  tip: Wear shoes with grip for the loose stones.
+- time: Mid-morning
+  label: Breakfast outdoors
+  body: The guide sets out breakfast in the valley.
+  stay: 30 minutes
+  tip: Tell the company about food allergies when you book.
+- time: Late morning
+  label: Yerbas Buenas petroglyphs
+  body: Follow the path past the carved rocks.
+  stay: 1 hour
+  tip: Ask your guide to show you the monkey.
+- time: Around lunchtime
+  label: Back in the center
+  body: The tour ends at the company's office.
+  stay: ''
+  tip: Leave two hours free before an afternoon tour.
+packTitle: Pack for Rainbow Valley
+pack:
+- CLP 10,000 in cash
+- Hat and sunscreen
+- Water
+- Light jacket
+- Shoes with grip
+- Tissues

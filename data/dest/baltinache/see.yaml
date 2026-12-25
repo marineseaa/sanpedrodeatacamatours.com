@@ -1,0 +1,21 @@
+overline: At the Lagoons
+title: What to See at Baltinache
+subtitle: The walk links seven lagoons of different sizes.
+numbered: false
+factLabel: 'Good to know:'
+items:
+- name: The blue lagoons
+  image: /images/gyg/645617-g2.webp
+  alt: Three turquoise lagoons in a white salt desert, seen from above
+  body: Each lagoon has its own shade, from pale turquoise to deep blue. The color comes from the depth of the water and the white salt around it.
+  fact: The smaller ones are often the brightest.
+- name: The salt desert
+  image: /images/gyg/385614-g1.webp
+  alt: White salt shore along a turquoise lagoon
+  body: White crust covers the ground in every direction. Up close, you see small crystals and sharp edges.
+  fact: Wear sunglasses, because the ground reflects the light.
+- name: The path between them
+  image: /images/gyg/385614-g3.webp
+  alt: Four visitors on a wooden walkway beside a salt lagoon
+  body: A marked path and wooden walkways keep people off the crust. It is an easy walk.
+  fact: There is no shade at any point.

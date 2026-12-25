@@ -1,0 +1,14 @@
+# Bus: ticket sellers disagree (US$44 to US$80, 10.5 to 12.5 h, 03:30 or 04:00), web search 25 Dec 2026. Unconfirmed by the bus company.
+id: "without-a-tour"
+overline: "On Your Own"
+title: "Getting from San Pedro to Uyuni Without a Tour"
+subtitle: "You can take a direct bus, but it doesn't go through the lagoons. For the colored lakes and geysers, you need a 4x4 tour."
+columns: ["How to get there", "Time", "Price per person", "What you see"]
+rows:
+  - ["Direct bus through Ollagüe", "About 11 to 12 hours", "About US$45 to US$80", "Desert roads only. You still need a [day tour of the salt flat](#alternatives) from Uyuni."]
+  - ["Shared 4x4 tour, one way", "3 days", "From about US$412", "The lagoons, geysers and salt flat, ending in Uyuni."]
+  - ["Shared 4x4 tour, round trip", "4 days", "From US$352", "The same places, plus the drive back to San Pedro."]
+notes:
+  - "**Bus times:** ticket sellers show a departure at about 03:30, and not every day. Check the day, time and price at the San Pedro bus terminal before you plan around it."
+  - "**Rental car:** ask the rental company first. Many Chilean rentals can't cross into Bolivia, and the reserve has no paved roads, fuel or phone signal for long stretches."
+  - "**Roadblocks:** Bolivian buses have been canceled at times in 2026, so keep a spare day."

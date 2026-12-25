@@ -1,0 +1,13 @@
+id: "without-a-tour"
+overline: "On Your Own"
+title: "Stargazing in San Pedro Without a Tour"
+subtitle: "You can see the Milky Way for free on a clear, moonless night. You only need to leave the town lights behind."
+columns: ["How to do it", "Time", "Cost", "Good to know"]
+rows:
+  - ["Walk past the last streetlights", "A few minutes each way", "Free", "Go with someone, stay on the road and use a red light so your eyes stay used to the dark."]
+  - ["Drive a little farther", "A few minutes more", "Your rental car", "Drive slowly, because the roads are unlit and animals cross them."]
+  - ["Shared tour", "2.5 hours", "From US$33", "You get telescopes, a guide, drinks and photos. [Compare the tours](#comparison)."]
+notes:
+  - "**Where not to go:** Valle de la Luna closes in the late afternoon, and the land around the villages is private. Stay out of canyons at night."
+  - "**What you miss:** without a telescope you can't see Saturn's rings or star clusters up close, and it is hard to know what you are looking at."
+  - "**Before you leave:** tell someone where you are going, and take a warm jacket, water and a charged phone."

@@ -152,7 +152,7 @@
             {{ end }}
             {{ with .date }}
             <span class="review-separator" aria-hidden="true">·</span>
-            <time class="review-date">{{ . }}</time>
+            <time class="review-date">{{ if findRE `^\d{4}-\d{2}-\d{2}$` (string .) }}{{ dateFormat "January 2006" . }}{{ else }}{{ . }}{{ end }}</time>
             {{ end }}
           </footer>
 

@@ -1,58 +1,35 @@
 ---
 title: 'San Pedro de Atacama: Valle de la Luna Shared Sightseeing Tour — Tour Details'
 h1: Moon Valley Shared Sightseeing
-description: A lower-price shared excursion to the Amphitheater, Duna Mayor and Tres Marías, with a sunset stop. Best if you can walk to the agency and buy your reserve tick
+description: A shared afternoon tour of Valle de la Luna with Duna Mayor, the Amphitheater, Tres Marías and a sunset stop. The entry ticket is extra.
 url: /tours/moon-valley-shared-sightseeing/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_moon_valley_shared_sightseeing
+lastmod: '2026-12-25'
 type: tour
 tourId: '466455'
 hubGroup: around
 ---
 
-A lower-price shared excursion to the Amphitheater, Duna Mayor and Tres Marías, with a sunset stop. Best if you can walk to the agency and buy your reserve ticket separately. Reserve entry is extra; buy it before departure as instructed. No hotel pickup.
+This shared tour is a simple, low-cost way to see Valle de la Luna without a car. You walk at the main stops with a guide and stop outside the valley for sunset.
 
-## A simpler Moon Valley sightseeing option
+## What do you need to do before the tour?
 
-Choose this shared trip if you can get to the agency meeting point yourself and prefer to compare a lower tour-only price with the reserve ticket added separately. It includes guided sightseeing and transport, rather than a hotel-pickup-and-cocktail package.
+1. Buy your entry ticket on [valledelaluna.com](https://valledelaluna.com/) for the date of your tour. It costs CLP 10,800.
+2. Save the ticket on your phone.
+3. Walk to the agency at Tocopilla 418. There is no hotel pickup.
 
-The listed meeting point is Tocopilla 418. Reserve admission needs to be bought separately in advance; ask which ticket and time slot match the tour. Food and drinks are not listed as included, so carry water and arrange a meal around the outing.
+Bring water too, because no food or drinks are included.
 
-## What the advertised price covers
+## Where do you watch the sunset?
 
-### Included in the checked listing
+Not at the famous Ckari viewpoint, which is closed. Some guests were disappointed by the replacement stop beside the road. If sunset matters most to you, ask for the name of the place before you book.
 
-- Shared sightseeing tour
-- English/Spanish guide
-- Sunset stop
+## This tour or the one with a cocktail?
 
-### Budget separately
+The [tour with entry and cocktail](/tours/moon-valley-ticket-cocktail/) picks you up at your hotel and includes the ticket and snacks. Once you add the ticket to this tour, the difference is about US$16.
 
-- Reserve admission
-- Food and drinks
-- Tips
+## Who can't join?
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
+The tour takes ages 8 to 70. It isn't for pregnant women or people who have trouble walking, because parts of the path are sandy and steep.
 
-## Meeting point and return
-
-Meet at Tocopilla 418, San Pedro town centre; central drop-off. Verify departure time for your date.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-Sunset timing changes through the year. The source’s seasonal departure text is inconsistent, so use the confirmation message for the actual meeting time. Allow time to walk to the agency and keep your onward plans flexible until you know the return point.
-
-## Eligibility and details to confirm
-
-Listing excludes children under 8, adults over 70, pregnant travellers and people with mobility impairments.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/san-pedro-de-atacama-valle-de-la-luna-shared-sightseeing-tour-t466455/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/moon-valley-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+See our [Valle de la Luna guide](/moon-valley-tours/) for opening hours, closures and the best stops.

@@ -111,6 +111,11 @@
           {{- end -}}
         </section>
 
+        {{/* the page's own text (San Pedro 2026-12-25: the kit template dropped the markdown body) */}}
+        {{- with .Content -}}
+        <section class="tour-section prose tour-guide-text">{{ . }}</section>
+        {{- end }}
+
         {{- with $tour.highlights -}}
         <section class="tour-section">
           <h2>Highlights</h2>

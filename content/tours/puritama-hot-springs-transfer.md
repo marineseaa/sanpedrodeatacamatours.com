@@ -1,58 +1,53 @@
 ---
 title: 'Puritama Hot Springs: Thermal Bath from San Pedro de Atacama — Tour Details'
 h1: Puritama Hot Springs Transfer
-description: A transport-led visit to the developed thermal pools at Puritama. Useful when you want a slower half day, but entry is a separate cost.
+description: Transport from San Pedro to Puritama hot springs and back. The entry ticket for the pools is separate.
 url: /tours/puritama-hot-springs-transfer/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_puritama_hot_springs_transfer
+lastmod: '2026-12-25'
 type: tour
 tourId: '832294'
 hubGroup: around
 ---
 
-A transport-led visit to the developed thermal pools at Puritama. Useful when you want a slower half day, but entry is a separate cost. The thermal-pool entrance ticket is not included in the transport price.
+This booking covers the ride to Puritama and back. It doesn't include entry to the pools, towels, food or drinks.
 
-## Transport to the pools, with a separate entry ticket
+## Buy your entry first
 
-This listing provides the journey to Puritama and back, with guide assistance described. Pool admission is explicitly excluded. It is therefore a transport arrangement rather than an all-inclusive hot-springs ticket, and the available vehicle space does not by itself confirm pool availability.
+Puritama sells tickets for a morning or an afternoon session on its [own website](https://termasdepuritama.cl/en/shop/). Buy that ticket first, then choose a ride that matches it. A seat in the van doesn't give you a place at the pools.
 
-Arrange a compatible pool admission session before committing to timings. Towels, food and drinks are not included either. Confirm your pickup and return address, bring your bathing kit and allow time to change before the transport leaves.
+In September 2026, entry cost about CLP 38,000 per adult. Add it to the transport price before you compare this with another half day.
 
-## What the advertised price covers
+## Is there a better transfer?
 
-### Included in the checked listing
+This one has very few reviews. The [transfer on our Puritama page](/puritama-hot-springs-tours/#comparison) costs less and has a few more, though still not many. Read the latest reviews of both.
 
-- Round-trip transport
-- San Pedro pickup and drop-off
-- Guide and assistance
+## Transfer, rental car or taxi?
 
-### Budget separately
+The road to Puritama takes about 40 minutes. If you already have a rental car, drive yourself and save the fare. You can also stop for photos on the way.
 
-- Hot-springs entry
-- Food and drink
-- Towel
+A transfer makes sense if you are on your own or don't want to drive at that height. For three or four people, ask a taxi driver in town for the price of the ride both ways, and agree on the return time before you leave. There is no public bus.
 
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
+## How long should you stay?
 
-## Meeting point and return
+Two to three hours is enough for most people. The pools are linked by wooden walkways, so start with the lower ones and work your way up. Take breaks from the warm water, drink plenty and bring your own snacks. Check that the van leaves after your session ends, not before.
 
-San Pedro hotel or designated point. Confirm urban coverage and the return point.
+## What to bring to Puritama
 
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
+- Swimsuit and towel
+- Sandals with grip
+- Water and a snack
+- A warm layer for the way back
+- Your entry ticket on your phone
 
-## Fit this into your trip
+## When is the best day for Puritama?
 
-The saved listing had one rating and no substantive written review. We have not created a review summary from that empty entry. If mobility or health considerations matter, ask the operator and the pools about the actual paths, steps and facilities; the captured listing does not settle those details.
+Go the day after a long trip, such as [Piedras Rojas](/piedras-rojas-tours/) or [El Tatio](/el-tatio-geysers-tours/). The warm water is a good way to rest your legs. Don't choose your first day, because the springs are about 1,000 m higher than town.
 
-## Eligibility and details to confirm
+Weekends and Chilean holidays are busier.
 
-No detailed suitability panel captured. Ask about slopes, steps, vehicle access and any health restrictions before reserving.
+## Think about access
 
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
+The path from the parking area is steep, and there are steps between the pools. The springs are at about 3,500 m, so take it slowly. Ask the site directly if someone in your group has trouble walking or a health condition.
 
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/transfer-to-puritama-hot-springs-t832294/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/puritama-hot-springs-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+Our [Puritama guide](/puritama-hot-springs-tours/) explains the sessions, the pools and how to drive there.

@@ -1,58 +1,29 @@
 ---
 title: 'Atacama: Stargazing & Andean Astronomy with Wine — Tour Details'
 h1: Stargazing & Andean Astronomy
-description: Choose this format for both telescope viewing and an explanation of Andean interpretations of the sky, including dark constellations in the Milky Way.
+description: Stargazing with a guide who explains the stars and the Andean stories about them, with telescopes, a photo and a warm drink.
 url: /tours/andean-astronomy-stargazing/
 date: '2026-10-09'
-lastmod: '2026-10-09'
-faqDataKey: faq_product_andean_astronomy_stargazing
+lastmod: '2026-12-25'
 type: tour
 tourId: '209091'
 hubGroup: around
 ---
 
-Choose this format for both telescope viewing and an explanation of Andean interpretations of the sky, including dark constellations in the Milky Way. A different interpretive emphasis, not a guarantee of different weather or celestial objects.
+This tour mixes modern astronomy with the way people in the Andes have read the sky for centuries. They saw shapes in the dark parts of the Milky Way, such as a llama, and not only in the stars.
 
-## An astronomy-led evening with telescope viewing
+## Who should choose this tour?
 
-This tour suits travellers who value an explanation of what they are seeing as much as a night-sky photograph. The listing includes a specialist guide, telescope use, a photograph, drinks and a warm poncho. The advertised duration is about two and a half hours.
+Choose it if you like stories and culture as much as telescopes. A guide shows you the sky without equipment first, and then you take turns at the telescope. You get coffee, tea or red wine, a poncho for the cold and a photo sent by email.
 
-Meeting arrangements depend on the selected option. Read the option details before assuming there is hotel collection. The listing marks the experience wheelchair accessible, but travellers who need step-free access should confirm the vehicle, observing surface and telescope setup directly.
+The [Llama stargazing tour](/tours/llama-stargazing-experience/) costs slightly less and adds a snack, pisco sour and hot chocolate. It has less about Andean traditions.
 
-## What the advertised price covers
+## Pickup and the way back
 
-### Included in the checked listing
+The starting point depends on the option you book. Read that line before you pay, and send the company your address if you are staying outside the center. The drive to the site takes about 15 minutes, and the drive back can take 25 because of several stops.
 
-- Astronomy guide
-- Telescopes
-- Courtesy sky photo
-- Hot drink or wine
-- Warm poncho
+## Before you book
 
-### Budget separately
+Check the Moon first. Around the full moon, you see far fewer stars. Wear your own warm layers as well, because a poncho isn't enough in winter. If you use a wheelchair, ask about the vehicle and the ground at the site.
 
-- Tips
-
-Compare the final checkout total for your selected date, option and group. The “from” price above is a rounded USD snapshot, not a fixed quote. Currency, availability and option selection can change the amount.
-
-## Meeting point and return
-
-Meeting and pickup depend on the option booked; confirm your address and return coverage.
-
-Use the operator’s final confirmation for the exact time and address. If your accommodation is outside the centre, send its full address before assuming the advertised collection area covers it.
-
-## Fit this into your trip
-
-Compare the actual session format with the Llama experience, not just the number of inclusions. Moonlight, clouds and the observing time all affect visibility. A warm poncho helps once you arrive but is not a substitute for wearing your own warm layers.
-
-## Eligibility and details to confirm
-
-The listing marks wheelchair accessibility; ask about the specific vehicle and observing-site surface for your needs.
-
-Before booking, check the entry-ticket arrangement, pickup and return point, language, meals and any age or altitude restrictions against your party’s needs. Read the cancellation deadline shown on the option you actually select. A weather-related route change is a separate question from voluntarily cancelling a reservation.
-
-## How we assessed this option
-
-We checked the [GetYourGuide product listing](https://www.getyourguide.com/san-pedro-de-atacama-l1862/san-pedro-de-atacama-etno-stargazing-tour-with-transfer-t209091/) on **9 October 2026**, including its inclusions, restrictions and available review information. This is an editorial assessment of published booking information, not a claim that we personally took the tour. Review summaries below, where available, are paraphrases of named reviews rather than testimonials about our website.
-
-See the [full category comparison](/stargazing-tours/) to weigh this option against other ways to arrange the same part of your trip. For a practical starting sequence, read the [three-day itinerary](/3-day-itinerary/) and adjust it to your actual arrival and departure times.
+Our [stargazing guide](/stargazing-tours/) compares this tour with the others in town and lists the best months.

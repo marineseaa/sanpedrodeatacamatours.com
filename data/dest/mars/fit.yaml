@@ -1,0 +1,25 @@
+overline: Is It for You?
+title: Is Sandboarding in San Pedro Worth It?
+subtitle: Yes, if you want to move after hours in tour vans.
+book:
+  label: The sandboarding tour is a good fit if…
+  items:
+  - text: You like learning something new.
+  - text: You are fit enough to climb a dune several times.
+  - text: You have older children or teenagers with you.
+  - text: You have a free half day and want to stay near town.
+skip:
+  label: Choose something else if…
+  items:
+  - text: You have knee, back or heart problems.
+    link:
+      url: /stargazing-tours/
+      label: See Stargazing
+  - text: You want scenery without the effort.
+    link:
+      url: /moon-valley-tours/
+      label: See Valle de la Luna
+  - text: You would rather swim.
+    link:
+      url: /laguna-cejar-tours/
+      label: See Laguna Cejar

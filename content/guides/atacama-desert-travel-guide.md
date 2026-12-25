@@ -32,7 +32,7 @@ Some weather stations in the Atacama have never recorded rain, NASA has tested M
 | **Area** | About 105,000 km² for the core desert; about 128,000 km² including the barren lower Andean slopes |
 | **Rainfall** | About 15 mm a year across the desert (CONAF); under 2 mm a year in the hyperarid core |
 | **Age of hyperaridity** | At least 40 million years, according to a 2026 *Nature Communications* study |
-| **Main base for travellers** | San Pedro de Atacama, about 2,400 m above sea level |
+| **Main base for travelers** | San Pedro de Atacama, about 2,400 m above sea level |
 | **Nearest airport** | Calama (CJC), about 1.5 hours by road from San Pedro |
 | **Best-known sights** | Valle de la Luna, El Tatio geysers, the Salar de Atacama and Laguna Chaxa, the Altiplanic lagoons, Laguna Cejar, Piedras Rojas, Puritama hot springs |
 | **Currency** | Chilean peso (CLP) |
@@ -80,14 +80,14 @@ The result is a double rain shadow: moisture is cut off from the east by the And
 
 ### How old is the Atacama?
 
-The answer changed in 2026. For decades the standard line was that the core had been hyperarid for about 15 million years. A study by Ritter-Prinz and colleagues at the University of Cologne and the SUERC isotope centre in Glasgow, "Evidence for Eocene aridification of the Atacama Desert's hyperarid core", published in *Nature Communications* in 2026, dated cosmogenic nuclides in quartz pebbles. It concluded that hyperarid conditions began at least 40 million years ago, about 20 million years earlier than previously thought. That supports the common claim that the Atacama is the oldest continuously dry desert on Earth, although the Namib is sometimes put forward as a rival.
+The answer changed in 2026. For decades the standard line was that the core had been hyperarid for about 15 million years. A study by Ritter-Prinz and colleagues at the University of Cologne and the SUERC isotope center in Glasgow, "Evidence for Eocene aridification of the Atacama Desert's hyperarid core", published in *Nature Communications* in 2026, dated cosmogenic nuclides in quartz pebbles. It concluded that hyperarid conditions began at least 40 million years ago, about 20 million years earlier than previously thought. That supports the common claim that the Atacama is the oldest continuously dry desert on Earth, although the Namib is sometimes put forward as a rival.
 
 ### It rains, it snows, it blooms
 
 - **Snow in 2025:** in late June 2025 a rare storm covered much of the high Altiplano in snow. ALMA reported its first measurable snow at the facility in nearly ten years and paused operations, and NASA's Earth Observatory photographed it from orbit.
 - **Snow in 2026:** in August 2026 back-to-back winter storms spread snow across much of northern Chile. ALMA suspended observations again in mid-August, and access to El Tatio and Machuca was restricted.
 - **The flowering desert (*desierto florido*), 2026:** the same winter rains triggered an exceptional bloom in the southern Atacama, around Copiapó, Vallenar, Caldera and Freirina. Flowers began appearing in the second half of August, with the peak expected in October. This is far south of San Pedro, so treat it as a separate trip.
-- **What it means:** climatologist Raúl Cordero of the University of Santiago told AFP after the 2025 snow that it was too early to link single events to climate change, but that climate modelling suggests rain in the Atacama "will likely become more frequent." Treat it as a trend under study, not a settled conclusion.
+- **What it means:** climatologist Raúl Cordero of the University of Santiago told AFP after the 2025 snow that it was too early to link single events to climate change, but that climate modeling suggests rain in the Atacama "will likely become more frequent." Treat it as a trend under study, not a settled conclusion.
 
 ### Fog, oases and life in an "empty" desert
 
@@ -99,7 +99,7 @@ NASA has tested rovers and life-detection instruments in the Atacama since 1997,
 
 ### Salt flats and lithium
 
-The **Salar de Atacama**, about 55 km south of San Pedro at roughly 2,300 m, is Chile's largest salt flat at about 3,000 km² and is often ranked the world's third largest after Uyuni and Argentina's Salinas Grandes. The brine beneath it holds some of the richest lithium deposits in South America's "Lithium Triangle", and Chile's state copper company Codelco and the mining company SQM now run extraction there in partnership. The issue matters for travellers: Lickanantay communities around the salar, such as Peine, have long raised concerns about water use and the flamingo lagoons.
+The **Salar de Atacama**, about 55 km south of San Pedro at roughly 2,300 m, is Chile's largest salt flat at about 3,000 km² and is often ranked the world's third largest after Uyuni and Argentina's Salinas Grandes. The brine beneath it holds some of the richest lithium deposits in South America's "Lithium Triangle", and Chile's state copper company Codelco and the mining company SQM now run extraction there in partnership. The issue matters for travelers: Lickanantay communities around the salar, such as Peine, have long raised concerns about water use and the flamingo lagoons.
 
 ### Copper country
 
@@ -109,7 +109,7 @@ Northern Chile is the world's copper heartland. **Escondida**, operated by BHP a
 
 Thin, dry, stable air, high altitude and very little light pollution make the Atacama the world's leading site for big telescopes:
 
-- **ALMA** (Chajnantor Plateau, about 5,000 m for the array): the world's largest radio-astronomy project. ALMA says its public visit programme is currently suspended, with a limited programme for educational, research and media groups.
+- **ALMA** (Chajnantor Plateau, about 5,000 m for the array): the world's largest radio-astronomy project. ALMA says its public visit program is currently suspended, with a limited program for educational, research and media groups.
 - **ESO's Very Large Telescope (VLT)** at Cerro Paranal, south of Antofagasta.
 - **ESO's Extremely Large Telescope (ELT)**, under construction on Cerro Armazones at 3,046 m. ESO gives it a 39 m main mirror made of 798 segments and plans technical first light for 2029.
 - **How much of the world's astronomy?** A June 2025 statement from the Dark Skies Council (ESO, AURA, Carnegie's Las Campanas Observatory and the Giant Magellan Telescope) said Chile "today concentrates nearly 40% of the world's astronomical observation capacity" and will "exceed 60%" by 2030.
@@ -188,7 +188,7 @@ Distances are approximate road figures; check your route before you drive.
 
 ### How to get there
 
-Fly to **Calama (CJC)** from Santiago, which takes about 2 hours, then take a shared or private transfer of about 1.5 hours to San Pedro. The {{< gyg-link tour="190838" >}}Calama Airport transfer to or from San Pedro de Atacama (4.6/5 from 850+ reviews){{< /gyg-link >}} starts at about US$30. Overnight buses from Santiago or Antofagasta are the budget option. See [Calama airport to San Pedro](/calama-airport-to-san-pedro-de-atacama/) and [getting there](/getting-there/).
+Fly to **Calama (CJC)** from Santiago, which takes about 2 hours, then take a shared or private transfer of about 1.5 hours to San Pedro. The {{< gyg-link tour="190838" >}}Calama Airport transfer to or from San Pedro de Atacama (4.6/5 from 950+ reviews){{< /gyg-link >}} starts at about US$30. Overnight buses from Santiago or Antofagasta are the budget option. See [Calama airport to San Pedro](/calama-airport-to-san-pedro-de-atacama/) and [getting there](/getting-there/).
 
 ### When to go
 
@@ -200,7 +200,7 @@ Any month works. **April and October to November** give the best overall balance
 
 ### Where to stay
 
-Stay in the centre of San Pedro or within walking distance of Calle Caracoles. The options run from dorms and simple adobe guesthouses to all-inclusive lodges with guided excursions. Book early for December to February and Chilean holidays. See [where to stay in San Pedro de Atacama](/where-to-stay/).
+Stay in the center of San Pedro or within walking distance of Calle Caracoles. The options run from dorms and simple adobe guesthouses to all-inclusive lodges with guided excursions. Book early for December to February and Chilean holidays. See [where to stay in San Pedro de Atacama](/where-to-stay/).
 
 ### Tours or self-drive
 
@@ -213,12 +213,12 @@ San Pedro is one of the more expensive places in Chile, because almost everythin
 | Item | What to budget |
 |---|---|
 | Calama airport transfer | {{< gyg-link tour="190838" >}}Shared transfer from about US$30{{< /gyg-link >}} each way |
-| Valle de la Luna | {{< gyg-link tour="466455" >}}Shared tour from about US$35 (4.7/5 from 360+ reviews){{< /gyg-link >}}, plus the CLP 10,800 online entry ticket |
-| Stargazing | {{< gyg-link tour="542449" >}}Telescope session from about US$33 (4.7/5 from 810+ reviews){{< /gyg-link >}} |
-| El Tatio geysers | {{< gyg-link tour="345946" >}}Sunrise tour with breakfast from about US$79 (4.7/5 from 1,150+ reviews){{< /gyg-link >}}, CLP 15,000 entry included |
-| Piedras Rojas and the Altiplanic lagoons | {{< gyg-link tour="190853" >}}Full-day tour from about US$86 (4.7/5 from 850+ reviews){{< /gyg-link >}}, entry fees extra |
+| Valle de la Luna | {{< gyg-link tour="466455" >}}Shared tour from about US$36 (4.6/5 from 450+ reviews){{< /gyg-link >}}, plus the CLP 10,800 online entry ticket |
+| Stargazing | {{< gyg-link tour="542449" >}}Telescope session from about US$33 (4.7/5 from 890+ reviews){{< /gyg-link >}} |
+| El Tatio geysers | {{< gyg-link tour="345946" >}}Sunrise tour with breakfast from about US$78 (4.7/5 from 1,200+ reviews){{< /gyg-link >}}, CLP 15,000 entry included |
+| Piedras Rojas and the Altiplanic lagoons | {{< gyg-link tour="190853" >}}Full-day tour from about US$86 (4.8/5 from 910+ reviews){{< /gyg-link >}}, entry fees extra |
 | Laguna Cejar | CLP 15,000 entry for ages 13–59, plus the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator from about US$86 (5.0/5 from 80 reviews){{< /viator-link >}} or your own transport |
-| Several tours as a package | {{< gyg-link tour="374134" >}}Best of Atacama: 4 tours in 3 days from about US$374 (4.7/5 from 340+ reviews){{< /gyg-link >}} |
+| Several tours as a package | {{< gyg-link tour="374134" >}}Best of Atacama: 4 tours in 3 days from about US$370 (4.7/5 from 360+ reviews){{< /gyg-link >}} |
 | Food | A set lunch (menú del día) in town is the cheapest sit-down meal; dinner on Caracoles costs more. See the [best restaurants in San Pedro](/best-restaurants-san-pedro-de-atacama/) |
 | Accommodation | Compare dorms, guesthouses and lodges on our [where-to-stay guide](/where-to-stay/) |
 
@@ -234,22 +234,22 @@ Many entry fees are paid in cash, and the ATMs in town can run dry, so withdraw 
 | **Money** | Chilean peso (CLP). Cards are widely accepted in San Pedro hotels, restaurants and agencies, but bring cash for some entrance fees, small shops and tips. |
 | **Safety** | San Pedro is generally safe and relaxed. The main risks are altitude, sun, cold and road accidents. Australia's Smartraveller advises a high degree of caution in Chile overall and the US State Department rates it Level 2, mainly because of crime and unrest in the big cities. Watch your bags in Calama and Santiago, and carry a light when you walk at night, because stray dogs are common. |
 | **Altitude** | San Pedro is at about 2,400 m and day trips reach 4,200–4,800 m. Do the low trips first (Valle de la Luna, Cejar), drink plenty of water and skip alcohol on night one. See the [altitude guide](/altitude/). |
-| **Sun and dryness** | UV is extreme. Bring SPF 50, a brimmed hat, sunglasses, lip balm and moisturiser, and drink often in the dry air. |
+| **Sun and dryness** | UV is extreme. Bring SPF 50, a brimmed hat, sunglasses, lip balm and moisturizer, and drink often in the dry air. |
 | **Water** | Tap water is treated but very hard and mineral-heavy, and most visitors and locals do not drink it. Use your hotel's refill station and a reusable bottle. |
 | **Connectivity** | Mobile data works in town and eSIMs are widely sold, but coverage disappears on most excursions. Socaire is the last signal on the lagoons route, so download offline maps. |
 | **Electricity** | 220 V, 50 Hz; Type C and Type L plugs. Bring an adapter. |
 | **Time zone** | Mainland Chile time: UTC−4, and UTC−3 in summer. |
 | **Tipping** | Restaurants usually add a suggested 10% *propina*, and it is polite to pay it. If you are happy with a day tour, tip the guide. |
 | **Language** | Spanish. Useful phrases: *Hola / Gracias / ¿Cuánto cuesta? / ¿Aceptan tarjeta? / La cuenta, por favor / Estoy mareado* (I feel dizzy or altitude-sick). |
-| **Responsible travel** | Stay on marked paths, because desert crusts take decades to recover. Do not swim where it is prohibited, skip sunscreen before lagoon floats where asked, never feed foxes and pay the community site fees. Do not drive off-road: tyre tracks stay for decades. |
+| **Responsible travel** | Stay on marked paths, because desert crusts take decades to recover. Do not swim where it is prohibited, skip sunscreen before lagoon floats where asked, never feed foxes and pay the community site fees. Do not drive off-road: tire tracks stay for decades. |
 
 ### Packing list
 
 - **Layers:** a thermal base layer, fleece and down jacket for the 04:30 El Tatio start, when it can be −10 °C, and a T-shirt for the warm afternoon.
 - **Sun kit:** SPF 50, a wide-brimmed hat, polarised sunglasses and SPF lip balm.
-- **Water:** a 1–2 litre reusable bottle or hydration pack.
+- **Water:** a 1–2 liter reusable bottle or hydration pack.
 - **Feet:** closed trail shoes, plus sandals or water shoes for the lagoons and [Puritama](/puritama-hot-springs-tours/).
-- **Extras:** a swimsuit and quick-dry towel, a head torch with a red-light mode for stargazing, a plug adapter, a buff for dust, moisturiser, saline nasal spray and any altitude medication your doctor recommends.
+- **Extras:** a swimsuit and quick-dry towel, a head torch with a red-light mode for stargazing, a plug adapter, a buff for dust, moisturizer, saline nasal spray and any altitude medication your doctor recommends.
 
 The full list is on our [what to pack](/what-to-pack/) page.
 
@@ -275,6 +275,6 @@ The full list is on our [what to pack](/what-to-pack/) page.
 
 ## Is the Atacama worth it?
 
-Yes, for most travellers who come for landscape and sky. In four or five days, from one walkable base, you get salt flats, geysers, volcanoes, lagoons and dunes, plus night skies that few places match. The trade-offs are high prices by Chilean standards, early starts, altitude and some crowding at the top sites. Go in the shoulder season, book stargazing for a dark night (moon phase permitting), save El Tatio until you have adjusted to the altitude and consider the Uyuni crossing if you want the Bolivian side too.
+Yes, for most travelers who come for landscape and sky. In four or five days, from one walkable base, you get salt flats, geysers, volcanoes, lagoons and dunes, plus night skies that few places match. The trade-offs are high prices by Chilean standards, early starts, altitude and some crowding at the top sites. Go in the shoulder season, book stargazing for a dark night (moon phase permitting), save El Tatio until you have adjusted to the altitude and consider the Uyuni crossing if you want the Bolivian side too.
 
-**Chile side or Bolivia side:** the Chilean side around San Pedro has better hotels, food, roads and stargazing, and suits short trips. The Bolivian side around Uyuni and the Eduardo Avaroa reserve is wilder and cheaper, but it means multi-day 4x4 tours with basic lodging at close to 5,000 m. Many travellers do both: a few nights in San Pedro, then the crossing on the {{< gyg-link tour="774308" >}}4-day Uyuni salt flats tour (4.6/5 from 88 reviews){{< /gyg-link >}} or a one-way trip.
+**Chile side or Bolivia side:** the Chilean side around San Pedro has better hotels, food, roads and stargazing, and suits short trips. The Bolivian side around Uyuni and the Eduardo Avaroa reserve is wilder and cheaper, but it means multi-day 4x4 tours with basic lodging at close to 5,000 m. Many travelers do both: a few nights in San Pedro, then the crossing on the {{< gyg-link tour="774308" >}}4-day Uyuni salt flats tour (4.6/5 from 100+ reviews){{< /gyg-link >}} or a one-way trip.

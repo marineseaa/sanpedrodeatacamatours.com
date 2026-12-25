@@ -1,7 +1,7 @@
 ---
 title: 'What to Pack for the Atacama Desert: Tour-by-Tour Guide'
 h1: 'What to Pack for the Atacama Desert: Tour-by-Tour Guide'
-description: Pack for a cold dawn, a sunny exposed afternoon and a still colder-feeling night outside. The best Atacama bag lets you add and remove layers, with separate ess
+description: Pack for a cold dawn, a sunny exposed afternoon and a cold night outside. The best Atacama bag lets you add and remove layers, with separate ess
 url: /what-to-pack/
 date: '2026-10-09'
 lastmod: '2026-10-09'
@@ -16,13 +16,13 @@ ogImage: /images/what-to-pack-og.jpg
 navTitle: What to pack for Atacama
 ---
 
-Pack for a cold dawn, a sunny exposed afternoon and a still colder-feeling night outside. The best Atacama bag lets you add and remove layers, with separate essentials for the highlands, lagoons and astronomy sessions.
+Pack for a cold dawn, a sunny exposed afternoon and a cold night outside. The best Atacama bag lets you add and remove layers, with separate essentials for the highlands, lagoons and astronomy sessions.
 
 <!--more-->
 
 ## Start with layers you will actually use
 
-A warm insulating layer, a wind-resistant outer layer and a comfortable base layer give you more flexibility than one heavy garment. The selected [El Tatio tour](/el-tatio-geysers-tours/) warns of cold mornings and major temperature changes later. Do not use San Pedro’s afternoon warmth to decide what to wear at sunrise above 4,300 metres.
+A warm insulating layer, a wind-resistant outer layer and a comfortable base layer give you more flexibility than one heavy garment. The [El Tatio tour](/el-tatio-geysers-tours/) warns of cold mornings and major temperature changes later. Do not use San Pedro’s afternoon warmth to decide what to wear at sunrise above 4,300 meters.
 
 Add comfortable closed shoes with grip. Standard excursions may use a vehicle between stops, but you still walk on exposed or uneven ground. A tour described as sightseeing is not automatically a paved, step-free route.
 
@@ -31,6 +31,8 @@ Add comfortable closed shoes with grip. Standard excursions may use a vehicle be
 Carry drinking water, a hat, sunglasses, sunscreen, a warm layer, personal essentials and a charged phone with the confirmation saved offline. Take the identification and payment method requested by your operator. Keep enough room to store layers as the day warms.
 
 Ask the supplier about water and food rather than assuming every van provides them. The [Piedras Rojas options](/piedras-rojas-tours/) differ: one lists breakfast and lunch, another breakfast and snacks. Pack accordingly, including any dietary essentials you have confirmed in advance.
+
+## What to add for each tour
 
 | Activity | Add to the basic bag | Check before leaving |
 |---|---|---|
@@ -49,7 +51,7 @@ For [Cejar](/laguna-cejar-tours/), prepare for changing and follow the site’s 
 
 ## Night-sky sessions are mostly standing, not hiking
 
-Warmth matters when you stand still at telescopes. Both selected [stargazing products](/stargazing-tours/) list a blanket or poncho, but arrive dressed for the night anyway. Ask about toilets and the return point if those details affect your group.
+Warmth matters when you stand still at telescopes. Both main [stargazing tours](/stargazing-tours/) list a blanket or poncho, but arrive dressed for the night anyway. Ask about toilets and the return point if those details affect your group.
 
 Bring your own camera only after checking whether the format allows time and assistance to use it. A souvenir photo included in the tour is not the same as a camera workshop. Keep bright lights and phone screens under control according to the guide’s instructions.
 

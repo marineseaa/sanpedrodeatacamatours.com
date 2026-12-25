@@ -111,7 +111,7 @@ The Moon doesn't rise until about 02:00 on 1 January, so the evening of 31 Decem
 
 A good guide gives your eyes time to adjust, shows you around the southern sky and then moves on to the telescopes. Depending on the date, the hour and the Moon, you may see:
 
-- **The Large and Small Magellanic Clouds:** two neighbouring dwarf galaxies, visible to the naked eye as hazy patches on dark summer evenings.
+- **The Large and Small Magellanic Clouds:** two neighboring dwarf galaxies, visible to the naked eye as hazy patches on dark summer evenings.
 - **Orion and its nebula:** high in the sky on January and February evenings, and upside down if you are used to seeing it from the north.
 - **The Southern Cross:** up late in December, when it rises at around 23:00 or later. By February it is already above the south-eastern horizon when darkness falls.
 - **Star clusters:** often the most impressive sight through a telescope.
@@ -120,15 +120,15 @@ A good guide gives your eyes time to adjust, shows you around the southern sky a
 
 ### Can you see the Milky Way in December, January or February?
 
-Yes, but not its famous bright centre on an evening tour. The summer evening Milky Way is the fainter stretch that runs past Orion and down towards the Southern Cross. The centre is too close to the Sun to see in December. It returns low in the sky before dawn in the second half of January, and by February it is well up in the last two hours before dawn.
+Yes, but not its famous bright center on an evening tour. The summer evening Milky Way is the fainter stretch that runs past Orion and down towards the Southern Cross. The center is too close to the Sun to see in December. It returns low in the sky before dawn in the second half of January, and by February it is well up in the last two hours before dawn.
 
-<figure class="editorial-figure"><img src="/images/gallery/542449-4.webp" srcset="/images/gallery/542449-4-600w.webp 600w, /images/gallery/542449-4.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="800" loading="lazy" decoding="async" alt="Long-exposure photo of the bright centre of the Milky Way above dark trees"><figcaption>The bright centre of the Milky Way in a long-exposure photo. Summer evening tours don't show this part of the sky.</figcaption></figure>
+<figure class="editorial-figure"><img src="/images/gallery/542449-4.webp" srcset="/images/gallery/542449-4-600w.webp 600w, /images/gallery/542449-4.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="800" loading="lazy" decoding="async" alt="Long-exposure photo of the bright center of the Milky Way above dark trees"><figcaption>The bright center of the Milky Way in a long-exposure photo. Summer evening tours don't show this part of the sky.</figcaption></figure>
 
-Many tour photos show that bright centre, because they were taken at other times of year. If you want it in your own picture, ask a photo guide what will be above the horizon during your session.
+Many tour photos show that bright center, because they were taken at other times of year. If you want it in your own picture, ask a photo guide what will be above the horizon during your session.
 
 ### Will telescope views look like NASA images?
 
-Usually not. Cameras collect light over long exposures, and the photos are then processed. Through an eyepiece you may see the stars of a cluster, the rings of Saturn or the faint shape of a nebula, with much less colour. A good guide explains what that grey smudge is and how far its light has travelled.
+Usually not. Cameras collect light over long exposures, and the photos are then processed. Through an eyepiece you may see the stars of a cluster, the rings of Saturn or the faint shape of a nebula, with much less color. A good guide explains what that gray smudge is and how far its light has traveled.
 
 ## How dark does it get in summer, and why do tours start late?
 
@@ -136,18 +136,18 @@ The sun sets at about 20:10 to 20:25 for most of the summer, and the sky isn't f
 
 ### Should you do stargazing the night before El Tatio?
 
-You can, but you'll get very little sleep. A 2.5-hour tour that starts at 21:00 ends at about 23:30, and [El Tatio tours](/el-tatio-geysers-tours/) collect you at about 04:30 for a cold morning at 4,300 metres. Put a normal night's sleep between the two.
+You can, but you'll get very little sleep. A 2.5-hour tour that starts at 21:00 ends at about 23:30, and [El Tatio tours](/el-tatio-geysers-tours/) collect you at about 04:30 for a cold morning at 4,300 meters. Put a normal night's sleep between the two.
 
 ## Which kind of astronomy tour should you book? {#tour-types}
 
 | Tour type | Best for | Ask before booking | Where to look |
 |---|---|---|---|
-| Shared tour with telescopes | First-time visitors and couples | How many telescopes? Which language? What happens if it's cloudy? | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 880+ reviews){{< /gyg-link >}} |
-| Andean astronomy | Travellers interested in how Andean cultures read the sky | How much is storytelling and how much is telescope time? | {{< gyg-link tour="209091" >}}Stargazing & Andean Astronomy with Wine (4.7/5 from 830+ reviews){{< /gyg-link >}} |
-| Small-group or private tour | Travellers who want more telescope time | Group size, total cost, pickup area, duration | [Private options compared](/stargazing-tours/) |
+| Shared tour with telescopes | First-time visitors and couples | How many telescopes? Which language? What happens if it's cloudy? | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
+| Andean astronomy | Travelers interested in how Andean cultures read the sky | How much is storytelling and how much is telescope time? | {{< gyg-link tour="209091" >}}Stargazing & Andean Astronomy with Wine (4.7/5 from 840+ reviews){{< /gyg-link >}} |
+| Small-group or private tour | Travelers who want more telescope time | Group size, total cost, pickup area, duration | [Private options compared](/stargazing-tours/) |
 | Night portrait | Visitors who want a photo under the stars | Is the photo included, and how is it sent? | Included in both tours above |
 | Moon and planets | Anyone in town near a full Moon | Which objects will be up that night? | The Moon format of the {{< gyg-link tour="542449" >}}Stargazing Experience{{< /gyg-link >}} |
-| On your own | Budget travellers with a safe, dark place to stand | Is access allowed after dark, and can you get back safely? | No booking needed |
+| On your own | Budget travelers with a safe, dark place to stand | Is access allowed after dark, and can you get back safely? | No booking needed |
 
 Our [San Pedro stargazing tours guide](/stargazing-tours/) compares the operators, telescopes and group sizes.
 
@@ -157,26 +157,26 @@ Not all of them. SPACE runs no tours on the seven nights around the full Moon, w
 
 1. Is this a dark-sky tour or a Moon-and-planets tour?
 2. Do you stop running around the full Moon, and on which dates?
-3. If it's cloudy, do you cancel, reschedule or change the programme?
+3. If it's cloudy, do you cancel, reschedule or change the program?
 4. Is the refund full or partial, and are booking fees included?
 5. Will I hear before pickup or only at the meeting point?
 
-## How likely is your tour to be cancelled by clouds? {#cloud}
+## How likely is your tour to be canceled by clouds? {#cloud}
 
 Nobody can give you a trustworthy percentage for a summer night. It doesn't have to rain, either: a layer of high cloud is enough to hide what the telescopes are pointed at.
 
-<figure class="editorial-figure"><img src="/images/atacama-sunset-1200w.webp" srcset="/images/atacama-sunset-800w.webp 800w, /images/atacama-sunset-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Layers of cloud lit orange at sunset above red rock cliffs in the Atacama"><figcaption>Cloud like this makes a colourful sunset, but it can stop a telescope tour if it stays after dark</figcaption></figure>
+<figure class="editorial-figure"><img src="/images/atacama-sunset-1200w.webp" srcset="/images/atacama-sunset-800w.webp 800w, /images/atacama-sunset-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="Layers of cloud lit orange at sunset above red rock cliffs in the Atacama"><figcaption>Cloud like this makes a colorful sunset, but it can stop a telescope tour if it stays after dark</figcaption></figure>
 
-Operators often decide close to departure, and they can be caught out. SPACE says it has cancelled a tour and seen a perfectly clear sky an hour later. A photography tour may also accept more cloud than a telescope tour.
+Operators often decide close to departure, and they can be caught out. SPACE says it has canceled a tour and seen a perfectly clear sky an hour later. A photography tour may also accept more cloud than a telescope tour.
 
 Free cancellation on a booking site usually ends 24 hours before the start, while cloud decisions come on the day. That makes the operator's bad-weather policy the one to get in writing. Book your first or second night, leave a later one free, and don't plan onward travel you can't change around the tour.
 
-### What to do if your astronomy tour is cancelled
+### What to do if your astronomy tour is canceled
 
 1. **Ask for the reason.** Cloud, wind, a road closure and too few guests may come under different terms.
 2. **Try to reschedule first** if you have another free night.
 3. **Check the refund** if you can't move the date, including any platform or administration fees.
-4. **Keep the written notice and your receipt** in case the booking platform has to step in. Our guide to [refunds when an Atacama tour is cancelled](/atacama-tour-cancellations-weather/) covers who pays what back.
+4. **Keep the written notice and your receipt** in case the booking platform has to step in. Our guide to [refunds when an Atacama tour is canceled](/atacama-tour-cancellations-weather/) covers who pays what back.
 5. **Don't drive into the desert instead.** Unlit roads, confusing tracks and closed sites are dangerous at night.
 6. **Choose something that doesn't need a clear sky,** such as a long dinner in town.
 
@@ -184,7 +184,7 @@ Free cancellation on a booking site usually ends 24 hours before the start, whil
 
 Yes, and you don't need a telescope. All you need is a dark place with an open horizon and about 20 minutes for your eyes to adjust. Around San Pedro the difficulties are town lights, private land, reserves that close in the evening and getting back safely.
 
-If you're staying outside the centre, ask your hotel whether it has an open area for looking at the sky and dims its outdoor lights. That is safer than cycling along an unlit road. Book a guided tour if you want telescopes, explanations and transport to a darker site.
+If you're staying outside the center, ask your hotel whether it has an open area for looking at the sky and dims its outdoor lights. That is safer than cycling along an unlit road. Book a guided tour if you want telescopes, explanations and transport to a darker site.
 
 ### Can you visit ALMA instead?
 
@@ -201,7 +201,7 @@ When you compare two tours, check:
 - Whether a digital portrait is included.
 - How long you spend at the telescopes.
 - Whether snacks or drinks are included, if they matter to you.
-- Whether the programme changes when the Moon is bright.
+- Whether the program changes when the Moon is bright.
 - What happens if cloud cancels the tour.
 
 For a first visit, put clear weather terms, a guide whose language you understand and confirmed telescope time ahead of the photos.
@@ -212,12 +212,12 @@ You don't need four days to see the stars, but the extra nights give you room to
 
 | Day | Daytime | Evening | Why it works |
 |---|---|---|---|
-| Day 1: arrive | {{< gyg-link tour="190838" >}}Calama airport transfer (4.6/5 from 920+ reviews){{< /gyg-link >}}, a meal and an easy walk | First-choice astronomy tour, if you land early enough and feel well | Leaves the most nights for a new date |
-| Day 2: lower altitude | {{< gyg-link tour="466455" >}}Valle de la Luna shared tour (4.6/5 from 430+ reviews){{< /gyg-link >}} | Backup night | No fixed late commitment |
-| Day 3: highlands | {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip (4.7/5 from 890+ reviews){{< /gyg-link >}}, if you have acclimatised and the road is open | Second backup, if you have the energy | Two nights at 2,400 m before you go high |
+| Day 1: arrive | {{< gyg-link tour="190838" >}}Calama airport transfer (4.6/5 from 950+ reviews){{< /gyg-link >}}, a meal and an easy walk | First-choice astronomy tour, if you land early enough and feel well | Leaves the most nights for a new date |
+| Day 2: lower altitude | {{< gyg-link tour="466455" >}}Valle de la Luna shared tour (4.6/5 from 450+ reviews){{< /gyg-link >}} | Backup night | No fixed late commitment |
+| Day 3: highlands | {{< gyg-link tour="190853" >}}Piedras Rojas and Altiplanic Lagoons day trip (4.8/5 from 910+ reviews){{< /gyg-link >}}, if you have acclimatized and the road is open | Second backup, if you have the energy | Two nights at 2,400 m before you go high |
 | Day 4: leave or stay on | A relaxed morning, or another tour if your flight is late | Only if you stay another night | No rushing between tours |
 
-San Pedro is at about 2,400 metres, and the highland trips go above 4,000 metres. Build up gradually, and change the plan if you have [altitude symptoms](/altitude/). Astronomy tours close to town stay much lower than the highland trips.
+San Pedro is at about 2,400 meters, and the highland trips go above 4,000 meters. Build up gradually, and change the plan if you have [altitude symptoms](/altitude/). Astronomy tours close to town stay much lower than the highland trips.
 
 With only two nights, book the first for astronomy and hold the second as a replacement. Check that the operator has space to move you, especially during the school holidays.
 

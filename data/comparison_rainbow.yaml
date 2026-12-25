@@ -1,0 +1,55 @@
+title: Rainbow Valley Tours and Driving Compared
+subtitle: 'Entry costs the same whichever way you go: CLP 10,000 per adult for both sites.'
+checked: Prices checked December 25, 2026; they can change.
+highlight_column: 0
+columns:
+- label: Six-Hour Tour
+  tourId: '604409'
+  highlight: true
+  badge: THIS PAGE
+  cta: Check Dates
+- label: Five-Hour Tour
+  tourId: '435858'
+  highlight: false
+  cta: Check Availability
+- label: Drive Yourself
+  highlight: false
+  notATour: true
+  url: '#without-a-tour'
+  cta: See the Route
+rows:
+- label: Price per person
+  values:
+  - From US$36
+  - From US$53
+  - Fuel and the car
+- label: Time in Rainbow Valley
+  values:
+  - 2 hours
+  - 1 hour 30 minutes
+  - Your choice
+- label: Time at the petroglyphs
+  values:
+  - 1 hour
+  - 1 hour 30 minutes
+  - Your choice
+- label: Breakfast
+  values:
+  - Included
+  - Included
+  - Bring your own
+- label: Guide
+  values:
+  - Spanish and English; the driver is the guide
+  - Spanish, English and Portuguese
+  - None
+- label: Pickup
+  values:
+  - Your hotel; drop-off in the center
+  - Your hotel in San Pedro
+  - None
+- label: Minimum age
+  values:
+  - 7 years
+  - 6 years
+  - None

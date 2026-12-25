@@ -1,0 +1,29 @@
+overline: Is It for You?
+title: Is the Piedras Rojas Day Trip Right for You?
+subtitle: It has the widest range of scenery of any day trip here, and the most driving.
+book:
+  label: Piedras Rojas is a good fit if…
+  items:
+  - text: You want lagoons, volcanoes, red rock and flamingos in one day.
+  - text: You have been in San Pedro for at least two nights.
+  - text: You prefer short walks to a hike.
+  - text: You don't mind about five hours in a van.
+skip:
+  label: Choose another trip if…
+  items:
+  - text: You have only a half day free.
+    link:
+      url: /rainbow-valley-tours/
+      label: See Rainbow Valley
+  - text: You get carsick on long drives.
+    link:
+      url: /moon-valley-tours/
+      label: See Valle de la Luna
+  - text: You want the trip that ends by midday.
+    link:
+      url: /el-tatio-geysers-tours/
+      label: See El Tatio
+  - text: You are traveling with a child under 8.
+    link:
+      url: /laguna-cejar-tours/
+      label: See Laguna Cejar

@@ -1,7 +1,7 @@
 ---
 title: '2-Day San Pedro de Atacama Itinerary: A Realistic Short Stay'
 h1: '2-Day San Pedro de Atacama Itinerary: A Realistic Short Stay'
-description: With two full days, prioritise Moon Valley, one night-sky session and one lagoon outing. If you have just arrived from low altitude, this lower-desert plan is a more flexible starting point than immediately stacking El Tatio and Piedras Rojas.
+description: With two full days, prioritize Moon Valley, one night-sky session and one lagoon outing. If you have just arrived from low altitude, this lower-desert plan is a more flexible starting point than immediately stacking El Tatio and Piedras Rojas.
 url: /2-day-itinerary/
 date: '2026-10-09'
 lastmod: '2026-10-09'
@@ -16,7 +16,7 @@ ogImage: /images/2-day-itinerary-og.jpg
 navTitle: Two-day Atacama itinerary
 ---
 
-With two full days, prioritise Moon Valley, one night-sky session and one lagoon outing. If you have just arrived from low altitude, this lower-desert plan is a more flexible starting point than immediately stacking El Tatio and Piedras Rojas.
+With two full days, prioritize Moon Valley, one night-sky session and one lagoon outing. If you have just arrived from low altitude, this lower-desert plan is a more flexible starting point than immediately stacking El Tatio and Piedras Rojas.
 
 <!--more-->
 
@@ -28,7 +28,7 @@ The bookable cards above are separate excursions, not one package. Match their d
 
 ## Day 1: settle in, then Moon Valley
 
-**Morning:** take a slow start, organise water and any separately required reserve ticket, and check your operator messages. If arriving that morning, leave time to reach the hotel and eat rather than booking a departure that depends on every connection being on time. With only two days, a central base from the [where-to-stay guide](/where-to-stay/) saves time between departures.
+**Morning:** take a slow start, organize water and any separately required reserve ticket, and check your operator messages. If arriving that morning, leave time to reach the hotel and eat rather than booking a departure that depends on every connection being on time. With only two days, a central base from the [where-to-stay guide](/where-to-stay/) saves time between departures.
 
 **Afternoon:** take the [Moon Valley excursion](/moon-valley-tours/). The shared tour leaves from an agency; the ticket-and-cocktail alternative includes hotel pickup. Decide which makes your day easier and budget for admission if needed.
 
@@ -36,7 +36,7 @@ The bookable cards above are separate excursions, not one package. Match their d
 
 ## Other experiences you might enjoy
 
-Short extras for two days: the flamingos of Laguna Chaxa, the striped hills of Rainbow Valley, or the El Tatio geysers if you arrive acclimatised.
+Short extras for two days: the flamingos of Laguna Chaxa, the striped hills of Rainbow Valley, or the El Tatio geysers if you arrive acclimatized.
 
 ## Day 2: a lagoon choice, then the night sky
 
@@ -44,11 +44,11 @@ Short extras for two days: the flamingos of Laguna Chaxa, the striped hills of R
 
 **Afternoon:** choose [Cejar](/laguna-cejar-tours/) for a floating-focused circuit if bathing is confirmed open. Choose [Baltinache](/baltinache-tours/) for its turquoise scenery, accepting that floating is currently suspended. Booking both makes little sense, so choose the one that fits your main interest.
 
-**Evening:** allow time to change, have a simple dinner in the centre and reach the [stargazing meeting point](/stargazing-tours/). If the lagoon tour and astronomy session do not leave that margin, move stargazing to day one or drop the afternoon outing. A two-day visit has little room to recover from cloud cancellations.
+**Evening:** allow time to change, have a simple dinner in the center and reach the [stargazing meeting point](/stargazing-tours/). If the lagoon tour and astronomy session do not leave that margin, move stargazing to day one or drop the afternoon outing. A two-day visit has little room to recover from cloud cancellations.
 
 ## Hour by hour: the low-altitude version
 
-**Best for:** stopovers, travellers worried about altitude, and anyone who cannot add a third night. **Highest point:** about 3,500 m. **Why no El Tatio:** going from sea level to 4,300 m within 36 hours is the most common way to feel awful on a short trip.
+**Best for:** stopovers, travelers worried about altitude, and anyone who cannot add a third night. **Highest point:** about 3,500 m. **Why no El Tatio:** going from sea level to 4,300 m within 36 hours is the most common way to feel awful on a short trip.
 
 This version swaps the free morning on day two for Rainbow Valley and makes Cejar the lagoon choice.
 
@@ -57,7 +57,7 @@ This version swaps the free morning on day two for Rainbow Valley and makes Ceja
 - 06:00–08:00: fly from Santiago to Calama (a little over two hours).
 - 09:30–11:30: shuttle to San Pedro (about an hour and a half); drop your bags.
 - 12:00–14:30: lunch, water and a slow walk around the plaza and church. No alcohol today.
-- 15:00–20:00: the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$35, 4.7/5 from 360+ reviews){{< /gyg-link >}}: the Duna Mayor viewpoint, the Tres Marías and a sunset stop your guide chooses. Ask where, because the Mirador de Ckari is closed.
+- 15:00–20:00: the {{< gyg-link tour="466455" >}}Valle de la Luna shared sightseeing tour (from about US$36 4.6/5 from 450+ reviews){{< /gyg-link >}}: the Duna Mayor viewpoint, the Tres Marías and a sunset stop your guide chooses. Ask where, because the Mirador de Ckari is closed.
 - 20:30: an early dinner, then bed.
 
 **Day 2: Rainbow Valley, Laguna Cejar and the stars**
@@ -65,7 +65,7 @@ This version swaps the free morning on day two for Rainbow Valley and makes Ceja
 - 07:00–12:30: the {{< viator-link path="San-Pedro-de-Atacama/Rainbow-Valley-Tour-from-San-Pedro-de-Atacama/d5499-6315CJCRAIN" >}}Rainbow Valley Tour on Viator (4.7/5 from 35 reviews){{< /viator-link >}} with the Yerbas Buenas petroglyphs (about 3,500 m; easy walking; breakfast in the field).
 - 12:45–13:45: a quick lunch. Put your swimwear on under your clothes, and leave the sunscreen until after you swim.
 - 14:00–19:30: the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}: float at Laguna Piedra, flamingos at Cejar, the Ojos del Salar and sunset at Laguna Tebinquiche.
-- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33, 4.7/5 from 810+ reviews){{< /gyg-link >}}; choose an early slot if you fly out the next morning.
+- 20:30–23:45: the {{< gyg-link tour="542449" >}}stargazing experience (from about US$33 4.7/5 from 890+ reviews){{< /gyg-link >}}; choose an early slot if you fly out the next morning.
 
 **Day 3:** leave after breakfast.
 
@@ -73,11 +73,11 @@ This version swaps the free morning on day two for Rainbow Valley and makes Ceja
 
 ## Should you substitute a highland day?
 
-If you are already acclimatised and specifically want the highlands, substitute [Piedras Rojas](/piedras-rojas-tours/) for the entire second day. You will lose the lagoon half day and may prefer an early night afterwards. Do not add the full-day circuit on top of the schedule.
+If you are already acclimatized and specifically want the highlands, substitute [Piedras Rojas](/piedras-rojas-tours/) for the entire second day. You will lose the lagoon half day and may prefer an early night afterwards. Do not add the full-day circuit on top of the schedule.
 
 [El Tatio](/el-tatio-geysers-tours/) is another possible priority swap, but its early departure and altitude make it a poor default immediately after arriving from the coast. Two days is not a reason to ignore suitability or operator restrictions. See the [altitude guide](/altitude/) before deciding.
 
-## Meals and costs to organise
+## Meals and costs to organize
 
 Keep breakfast at your accommodation and lunch in town unless a selected tour explicitly supplies them. Ask whether your hotel can provide an early breakfast if you choose a predawn excursion. A cocktail or snack inclusion is not the same as a meal.
 

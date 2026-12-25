@@ -62,10 +62,10 @@ If entry is extra, add it to the tour price before you compare. For a foreign ad
 
 | Site | Who sells entry | What to know |
 |---|---|---|
-| Valle de la Luna | [valledelaluna.com](https://valledelaluna.com/) | The [Los Flamencos reserve](https://reservanacionallosflamencos.cl/acceso-boletos-entradas/) says you cannot enter on foot: you need a vehicle, a bike or an authorised tour |
+| Valle de la Luna | [valledelaluna.com](https://valledelaluna.com/) | The site's own rules say you cannot enter on foot: you need a vehicle, a bike or an authorized tour |
 | Piedras Rojas, Miscanti and Miñiques | The [Socaire community ticket shop](https://cdn1.socairechile.cl/shop/) | A confirmed reservation and check-in at the Socaire control office one hour before your visit |
 | Laguna Cejar and Laguna Piedra | The Solor community at [lagunacejar.com](https://lagunacejar.com/en/) | A QR code on your phone; valid for the booked date and time, with one hour on site |
-| Laguna Chaxa | The Toconao community, through [comunidadtoconao.cl](https://comunidadtoconao.cl/) | Check whether a combined tour includes this fee |
+| Laguna Chaxa | The Toconao community, on [Ckapin Ticket](https://www.ckapintickets.com/lagunayvalle.php) | Check whether a combined tour includes this fee |
 | Puritama hot springs | [Termas de Puritama](https://termasdepuritama.cl/en/) | A morning or afternoon session, each with capped places |
 
 Third-party travel sites can show old prices and dead ticket links, so buy from these or through your operator.
@@ -74,25 +74,25 @@ Third-party travel sites can show old prices and dead ticket links, so buy from 
 
 ### Stargazing: book for the right night
 
-Not every night suits a dark-sky session. A bright Moon washes out faint stars, summer cloud can stop the telescopes, and some operators swap their standard tour for a Moon-and-planets session around the full Moon. Check the Moon phase for your dates, then the operator's programme and its cloud policy.
+Not every night suits a dark-sky session. A bright Moon washes out faint stars, summer cloud can stop the telescopes, and some operators swap their standard tour for a Moon-and-planets session around the full Moon. Check the Moon phase for your dates, then the operator's program and its cloud policy.
 
 <figure class="editorial-figure"><img src="/images/atacama-stargazing-visitors-blankets-1200w.webp" srcset="/images/atacama-stargazing-visitors-blankets-800w.webp 800w, /images/atacama-stargazing-visitors-blankets-1200w.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="663" loading="lazy" decoding="async" alt="A family wrapped in ponchos and blankets standing under the Milky Way at night"><figcaption>Visitors wrapped in ponchos under the Milky Way on a clear Atacama night.</figcaption></figure>
 
-**Book the first or second suitable night of your stay, never the last.** If cloud cancels it, you still have time to move. For holiday dates or a small-group astrophotography workshop, start looking two or three weeks ahead. The {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 880+ reviews){{< /gyg-link >}} is the most-reviewed telescope session on our list; ask any operator whether pickup and a photo are included and what happens if cloud stops the tour. Our [stargazing tour comparison](/stargazing-tours/) and [summer stargazing guide](/atacama-stargazing-summer/) explain the types of session.
+**Book the first or second suitable night of your stay, never the last.** If cloud cancels it, you still have time to move. For holiday dates or a small-group astrophotography workshop, start looking two or three weeks ahead. The {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} is the most-reviewed telescope session on our list; ask any operator whether pickup and a photo are included and what happens if cloud stops the tour. Our [stargazing tour comparison](/stargazing-tours/) and [summer stargazing guide](/atacama-stargazing-summer/) explain the types of session.
 
 ### Puritama hot springs: secure your session first
 
-At Puritama you soak in thermal pools in a canyon about 28 km from town, in a morning or an afternoon session with a capped number of places. Transport and pool entry are often sold separately, and many "Puritama tours" are transfers only, so buy the session first and then the ride. The {{< gyg-link tour="832294" >}}Puritama Hot Springs: Thermal Bath from San Pedro de Atacama (5.0/5, only 1 review so far){{< /gyg-link >}} has too few reviews to judge yet. The springs set their own rules for changing dates, and they may differ from a tour's cancellation terms, so read the [Puritama website](https://termasdepuritama.cl/en/) before you pay.
+At Puritama you soak in thermal pools in a canyon about 28 km from town, in a morning or an afternoon session with a capped number of places. Transport and pool entry are often sold separately, and many "Puritama tours" are transfers only, so buy the session first and then the ride. The {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} covers transport only. The springs set their own rules for changing dates, and they may differ from a tour's cancellation terms, so read the [Puritama website](https://termasdepuritama.cl/en/) before you pay.
 
 ### Piedras Rojas and the Altiplanic Lagoons: the time slot is part of the ticket
 
 This day takes you to the rust-red rock of Piedras Rojas and high lagoons below the volcanoes, and it is the hardest tour to improvise. The [Socaire ticket shop](https://cdn1.socairechile.cl/shop/) says visitors to Miscanti and Miñiques and the Aguas Calientes (Piedras Rojas) sector need a confirmed reservation and must check in at the Socaire control office one hour before the visit. Booked times must be kept and can't be changed at the checkpoint.
 
-If this is your top tour, arrange it and its entry before you arrive, and leave a spare day after it. Ask who handles the Socaire check-in and whether the fee is in the price; our featured {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 900+ reviews){{< /gyg-link >}} excludes reserve entry. The drive is long, the route sits around 4,000 metres and weather can close it, so don't save it for your last morning.
+If this is your top tour, arrange it and its entry before you arrive, and leave a spare day after it. Ask who handles the Socaire check-in and whether the fee is in the price; our featured {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} excludes reserve entry. The drive is long, the route sits around 4,000 meters and weather can close it, so don't save it for your last morning.
 
 ### Valle de la Luna: close to town, but not always a walk-up
 
-Valle de la Luna is a short drive from town, so it is easy to leave until the last minute. If you have one fixed sunset, book a tour or buy entry several days ahead, and ask which viewpoint the tour uses: the Mirador de Ckari has been closed since 27 May 2026, and operators sometimes still advertise it. The {{< gyg-link tour="466455" >}}San Pedro de Atacama: Valle de la Luna Shared Sightseeing Tour (4.6/5 from 440+ reviews){{< /gyg-link >}} is one option; our [Valle de la Luna guide](/moon-valley-tours/) compares the rest. Visiting on your own? Buy the ticket online before you set off, and remember the valley cannot be entered on foot.
+Valle de la Luna is a short drive from town, so it is easy to leave until the last minute. If you have one fixed sunset, book a tour or buy entry several days ahead, and ask which viewpoint the tour uses: the Mirador de Ckari has been closed since 27 May 2026, and operators sometimes still advertise it. The {{< gyg-link tour="466455" >}}San Pedro de Atacama: Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}} is one option; our [Valle de la Luna guide](/moon-valley-tours/) compares the rest. Visiting on your own? Buy the ticket online before you set off, and remember the valley cannot be entered on foot.
 
 ### Laguna Cejar and Laguna Piedra: book the right hour
 
@@ -106,11 +106,11 @@ Cejar tours usually leave in the early afternoon. Our [Laguna Cejar guide](/lagu
 
 ### El Tatio: plan around the altitude and the early start
 
-El Tatio is a long, cold, pre-dawn trip to a geyser field above 4,300 metres, so when you go matters more than the ticket. Book a morning after you have adjusted to San Pedro's altitude, never straight after a late night or a tiring flight, and before your final day so the operator can offer another date if the road closes. Confirm the pickup time, whether entry is included (it is on the tour below) and any age or health limits. The {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise | Breakfast & Incredible Landscapes (4.7/5 from 1,150+ reviews){{< /gyg-link >}} is the most-reviewed El Tatio tour on our list.
+El Tatio is a long, cold, pre-dawn trip to a geyser field above 4,300 meters, so when you go matters more than the ticket. Book a morning after you have adjusted to San Pedro's altitude, never straight after a late night or a tiring flight, and before your final day so the operator can offer another date if the road closes. Confirm the pickup time, whether entry is included (it is on the tour below) and any age or health limits. The {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise | Breakfast & Incredible Landscapes (4.7/5 from 1,200+ reviews){{< /gyg-link >}} is the most-reviewed El Tatio tour on our list.
 
 ### Chaxa and private tours
 
-Laguna Chaxa usually comes inside a longer itinerary, such as the {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 350+ reviews){{< /gyg-link >}}; check that the Toconao fee is covered and the stop is long enough for the flamingos. For a private tour, the limit is usually a particular guide or language, so ask weeks ahead.
+Laguna Chaxa usually comes inside a longer itinerary, such as the {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 370+ reviews){{< /gyg-link >}}; check that the Toconao fee is covered and the stop is long enough for the flamingos. For a private tour, the limit is usually a particular guide or language, so ask weeks ahead.
 
 ## Book online or after you arrive? {#online-or-in-town}
 
@@ -161,8 +161,8 @@ With four days, rest on day 1, take Valle de la Luna or Cejar and Piedra on day 
 Not always: weigh a confirmed seat against the chance that your dates change. In the listing itself, look for:
 
 - The exact free-cancellation deadline, in local time, and whether reserve now, pay later is offered for that product.
-- Whether you can move the date, and whether a separate entry ticket can be cancelled or moved.
-- Who refunds you if the operator cancels or the site closes, and [what happens when a tour is cancelled](/atacama-tour-cancellations-weather/) or turns back early.
+- Whether you can move the date, and whether a separate entry ticket can be canceled or moved.
+- Who refunds you if the operator cancels or the site closes, and [what happens when a tour is canceled](/atacama-tour-cancellations-weather/) or turns back early.
 - Any non-refundable booking fee or private-guide deposit.
 
 A 24-hour free-cancellation label covers your own change of plan; an entry ticket bought from a community or a reserve follows that seller's refund rules. Chile's consumer agency, [SERNAC](https://www.sernac.cl/portal/607/w3-article-58222.html), advises checking the provider and its cancellation terms before you buy.

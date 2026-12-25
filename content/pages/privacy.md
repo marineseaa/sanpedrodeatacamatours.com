@@ -14,7 +14,7 @@ This static website does not provide a visitor account, checkout or contact form
 
 Pages load GetYourGuide’s analytics and availability services. Those requests can disclose technical information such as your IP address, browser information and the referring page to GetYourGuide. Affiliate links contain this website’s partner and campaign identifiers. GetYourGuide may use cookies or similar technologies according to its own settings and policies. Read [GetYourGuide’s privacy policy](https://www.getyourguide.com/privacy_policy) before using its services.
 
-The design requests fonts from Google Fonts. Your browser contacts Google’s font services to retrieve them, unless a cached copy is available. See [Google’s privacy information](https://policies.google.com/privacy).
+The fonts are stored on this website, so your browser doesn't contact Google to load them.
 
 ## Hosting and browser controls
 

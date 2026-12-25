@@ -1,0 +1,21 @@
+overline: In the Valley
+title: What to See in Mars Valley
+subtitle: You can see the main places in a half day.
+numbered: false
+factLabel: 'Good to know:'
+items:
+- name: The great dune
+  image: /images/gyg/831442-g2.webp
+  alt: Sandboarder at the top of a tall dune above red cliffs
+  body: Watch the boarders or ride it yourself. The path up runs along the edge of the sand.
+  fact: Sandboarding is allowed only on the main dune.
+- name: The red ravine and the ridge
+  image: /images/gyg/347041-g1.webp
+  alt: Red eroded cliffs above a sand slope near San Pedro
+  body: Walk between walls of clay and salt, then along the ridge known as Las Cornisas. On a clear day you see Licancabur volcano.
+  fact: You can walk on the marked paths, but climbing on the rock isn't allowed.
+- name: Late light on the sand
+  image: /images/gyg/831442-g4.webp
+  alt: Three people resting on a dune under an orange evening sky
+  body: In the last hour, the sand turns gold and the shadows get long. It is the best time for photos.
+  fact: Bring a warm layer for the way back.
