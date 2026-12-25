@@ -1,0 +1,51 @@
+{{/* day-plan.html — homepage "How the day runs": the old how-it-works step cards and the
+     narrative timeline merged into one section (Marina 2026-11-15, chiangraidaytripfromchiangmai.com).
+     Each stop: time, how long you get there (`stay`, only when the listing supports it), what
+     happens (`body`) and ONE practical tip (`tip`). Plus summary tiles and a packing list.
+     Old-schema timeline.yaml (label/body only) still renders, just without tips and tiles. Keeps both
+     anchors: the section is #how-it-works, the stop list is #timeline, so header links and
+     the section-order gate still resolve. Data: data/timeline.yaml. */}}
+{{ $tl := (partial "page-data.html" (dict "page" .Page "key" "timeline")) }}
+{{ with $tl }}
+<section class="section plan-section" id="how-it-works" aria-labelledby="plan-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      {{ with .overline }}<p class="section-overline">{{ . }}</p>{{ end }}
+      <h2 class="section-title" id="plan-heading">{{ .title }}</h2>
+      {{ with .narrative }}<p class="section-subtitle">{{ . | safeHTML }}</p>{{ end }}
+    </div>
+
+    {{ with .summary }}
+    <ul class="plan-summary fade-up" role="list">
+      {{ range . }}<li class="plan-summary-item"><span class="plan-summary-metric">{{ .metric }}</span><span class="plan-summary-label">{{ .label }}</span></li>{{ end }}
+    </ul>
+    {{ end }}
+
+    <div class="plan-layout">
+      <ol class="plan-list" id="timeline" role="list">
+        {{ range $i, $s := .stops }}
+        <li class="plan-stop">
+          <span class="plan-num" aria-hidden="true">{{ add $i 1 }}</span>
+          <div class="plan-content">
+            <p class="plan-time">{{ $s.time }}{{ with $s.stay }} <span class="plan-stay">{{ . }}</span>{{ end }}</p>
+            <h3 class="plan-title">{{ $s.label }}</h3>
+            <p class="plan-body">{{ $s.body | safeHTML }}</p>
+            {{ with $s.tip }}<p class="plan-tip"><span class="plan-tip-label">Tip:</span> {{ . | safeHTML }}</p>{{ end }}
+          </div>
+        </li>
+        {{ end }}
+      </ol>
+
+      {{ with .pack }}
+      <aside class="plan-pack fade-up" aria-label="{{ $tl.packTitle | default "Pack for the day" }}">
+        <h3 class="plan-pack-title">{{ $tl.packTitle | default "Pack for the day" }}</h3>
+        <ul class="plan-pack-list" role="list">
+          {{ range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{ with $tl.cta }}<a class="btn-primary plan-pack-btn" href="#availability">{{ . }}</a>{{ end }}
+      </aside>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

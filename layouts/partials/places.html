@@ -1,0 +1,33 @@
+{{/* Places to visit (multi-destination homepage, Marina 2026-12-25). Cards show PLACES, not products. Data: data/places.yaml
+     (title, subtitle, items[]: name, image, alt, text, links[]: label, href). A link renders only when its page exists, and a
+     card with no live link does not render, so a new destination page appears on its card by itself and nothing says "coming soon". */}}
+{{ with (partial "page-data.html" (dict "page" .Page "key" "places")) }}
+{{ $live := slice }}{{ range site.RegularPages }}{{ $live = $live | append .RelPermalink }}{{ end }}
+{{ $cards := slice }}
+{{ range .items }}
+  {{ $links := slice }}{{ range .links }}{{ if in $live (index (split .href "#") 0) }}{{ $links = $links | append . }}{{ end }}{{ end }}
+  {{ if $links }}{{ $cards = $cards | append (dict "item" . "links" $links) }}{{ end }}
+{{ end }}
+<section class="section places-section" id="places" aria-labelledby="places-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2 class="section-title" id="places-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <div class="places-grid places-grid--{{ len $cards }}">
+      {{ range $cards }}{{ $it := .item }}{{ $first := index .links 0 }}
+      <article class="plan-card place-card fade-up">
+        <div class="plan-card-image"><img src="{{ $it.image }}" alt="{{ $it.alt }}" loading="lazy" width="800" height="450"></div>
+        <div class="plan-card-body">
+          <h3 class="plan-card-title"><a href="{{ $first.href }}">{{ $it.name }}</a></h3>
+          <p class="plan-card-text">{{ $it.text }}</p>
+        </div>
+        <ul class="place-links" role="list">
+          {{ range .links }}<li><a href="{{ .href }}"><span>{{ .label }}</span><span aria-hidden="true">›</span></a></li>{{ end }}
+        </ul>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,22 @@
+{{/* Going on your own: how to reach the destination from the base city without a tour (destination pages, Marina 2026-12-25).
+     Sits right above the cards of tours that START at the destination, so visitors see the journey before those tours.
+     Data: data/dest/<dataSet>/own_way.yaml (overline, title, subtitle, columns[], rows[][], notes[]). Inert without the file. */}}
+{{ with (partial "page-data.html" (dict "page" .Page "key" "own_way")) }}
+<section class="section own-way-section" id="{{ .id | default "by-train" }}" aria-labelledby="own-way-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      {{ with .overline }}<p class="section-overline">{{ . }}</p>{{ end }}
+      <h2 class="section-title" id="own-way-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . | markdownify }}</p>{{ end }}
+    </div>
+    {{ $cols := .columns }}
+    <table class="own-way-table">
+      <thead><tr>{{ range $cols }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+      <tbody>
+        {{ range .rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c | markdownify }}</th>{{ else }}<td data-label="{{ index $cols $i }}">{{ $c | markdownify }}</td>{{ end }}{{ end }}</tr>{{ end }}
+      </tbody>
+    </table>
+    {{ range .notes }}<p class="own-way-note">{{ . | markdownify }}</p>{{ end }}
+  </div>
+</section>
+{{ end }}

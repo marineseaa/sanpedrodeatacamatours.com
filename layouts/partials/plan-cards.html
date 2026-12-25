@@ -1,0 +1,26 @@
+{{/* CARDS DESIGN: "plan your visit" row. Three (max four) photo cards, each one planning question answered in
+     30-50 words with a bold link row to the page that covers it. Data: data/plan_cards.yaml (title, subtitle,
+     items[]: title, image, alt, text, link, linkText). Inert without the data file. */}}
+{{ $data := (partial "page-data.html" (dict "page" .Page "key" "plan_cards")) }}
+{{ if and $data $data.items }}
+<section class="section plan-cards-section" id="plan" aria-labelledby="plan-cards-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2 class="section-title" id="plan-cards-heading">{{ $data.title }}</h2>
+      {{ with $data.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <div class="plan-cards-grid plan-cards-grid--{{ len $data.items }}">
+      {{ range $data.items }}
+      <article class="plan-card fade-up">
+        {{ $alt := .alt | default "" }}{{ with .image }}<div class="plan-card-image"><img src="{{ . }}" alt="{{ $alt }}" loading="lazy" width="800" height="442"></div>{{ end }}
+        <div class="plan-card-body">
+          <h3 class="plan-card-title">{{ .title }}</h3>
+          <p class="plan-card-text">{{ .text | markdownify }}</p>
+        </div>
+        {{ if .link }}<a class="plan-card-link" href="{{ .link }}"><span>{{ .linkText }}</span><span aria-hidden="true">›</span></a>{{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,97 @@
+{{/* CARDS DESIGN: "our picks" carousel, directly under the hero. Layout: heading on the left, pager ("1 / 2" and
+     two arrows) on the right, then one row of compact cards that scrolls sideways: photo with the best-for badge,
+     name, rating, facts, free cancellation, regular From price. The whole card is one link. Every card has the SAME
+     fields so the options can be compared before the availability widget. Data: data/picks.yaml (title, subtitle,
+     checked, items[]: id, name, label, facts[], href). Figures (rating, count, price, cancellation)
+     and the photo come from the offers JSON by id, never from the YAML. Inert without the data file. */}}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ $data := (partial "page-data.html" (dict "page" .Page "key" "picks")) }}
+{{ $allTours := index hugo.Data $site.Params.offersDataKey }}
+{{ if and $data $data.items $allTours }}
+<section class="section picks-section" id="picks" aria-labelledby="picks-heading">
+  <div class="container">
+    <div class="picks-head fade-up">
+      <div class="picks-head-text">
+        <h2 class="section-title" id="picks-heading">{{ $data.title }}</h2>
+        {{ with $data.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+      </div>
+      <div class="picks-pager" data-picks-pager hidden>
+        <span class="picks-count" data-picks-count aria-live="polite">1 / 1</span>
+        <button type="button" class="picks-arrow" data-picks-prev aria-label="Previous options">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="picks-arrow" data-picks-next aria-label="Next options">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="picks-track" data-picks-track tabindex="0" role="group" aria-label="{{ $data.title }}">
+      {{ range $item := $data.items }}
+        {{ $tour := dict }}
+        {{ range $allTours }}{{ if eq (string .id) (string $item.id) }}{{ $tour = . }}{{ end }}{{ end }}
+        {{ if $tour }}
+        {{/* href: an on-site page or #anchor; without one the card links the tour's own listing (bare URL, decorated at runtime) */}}
+        {{/* bare listing URL, except Klook, whose ?aid=<AID> IS the affiliate link (asahiyamazootour.com 2026-12-21) */}}
+        {{ $bare := $tour.url | default "" }}{{ if not (in $bare "klook.com") }}{{ $bare = index (split $bare "?") 0 }}{{ end }}
+        {{ $href := $item.href | default $bare }}
+        {{ $attrs := "" }}
+        {{/* network by URL host (aff-attr.html): a Viator listing must never carry data-gyg-href (hallstattandsalzburgfromvienna.com 2026-12-05) */}}
+        {{ if not $item.href }}{{ $net := cond (in $bare "getyourguide.com") "data-gyg-href" (cond (in $bare "klook.com") "data-klook-href" "data-affiliate-href") }}{{ $attrs = printf ` %s="%s" target="_blank" rel="sponsored nofollow noopener"` $net $bare }}{{ end }}
+        {{ $name := $item.name | default $tour.shortTitle | default $tour.title }}
+        {{/* optional per-card photo: `image` + `alt` in picks.yaml, for when the listing's lead photo is a close-up of
+             faces or repeats the hero (ushuaiacatamarantour.com 2026-12-12) */}}
+        {{ $imageURL := $item.image | default (partial "first-image.html" $tour.images) }}
+        {{ $img := partial "img-src.html" (dict "src" $imageURL "alt" ($item.alt | default $tour.title) "Site" $site) }}
+        <article class="pick-card">
+          <div class="pick-media">
+            {{ with $img.src }}<img src="{{ . }}" alt="{{ $img.alt }}" loading="lazy" width="600" height="400">{{ end }}
+            {{ with $item.label }}<span class="pick-label">{{ . }}</span>{{ end }}
+          </div>
+          <div class="pick-body">
+            <h3 class="pick-title"><a href="{{ $href }}"{{ $attrs | safeHTMLAttr }}>{{ $name }}</a></h3>
+            {{ if $tour.rating }}
+            <p class="pick-rating" aria-label="Rated {{ printf "%.1f" $tour.rating }} from {{ partial "review-count.html" $tour.reviewCount }} reviews">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              {{ printf "%.1f" $tour.rating }} <span class="pick-count">({{ partial "review-count.html" $tour.reviewCount }})</span>
+            </p>
+            {{ end }}
+            <ul class="pick-facts" role="list">
+              {{ range $item.facts }}<li>{{ . }}</li>{{ end }}{{ with $item.season }}<li class="pick-season">{{ . }}</li>{{ end }}
+              {{/* O90: free cancellation always carries its deadline (tromsonorthernlightssafari.com 2026-12-05) */}}{{ if $tour.freeCancellation }}{{ $cd := $tour.cancellationDescription | default "" }}{{ $h := "" }}{{ with findRE `\d+ (hours|days)` $cd }}{{ $h = index . 0 }}{{ end }}{{ if and (not $h) (eq ($tour.cancellationPolicy | default "") "STANDARD") }}{{ $h = "24 hours" }}{{ end }}<li class="pick-cancel">{{ with $h }}Cancel up to {{ . }} in advance for a full refund{{ else }}Free cancellation{{ end }}</li>{{ end }}
+            </ul>
+            {{/* A per-group price prints as "for up to N people" (one price for the car, not each traveller): GYG's "per group of up to 3" read as a group-basis claim; any other "per <unit>" reads "for a <unit>" ("for a car of 1 to 3", hallstattandsalzburgfromvienna) on the per-person homepage (price_basis audit, ninhbinhdaytripfromhanoi 2026-12-12). */}}
+            <p class="pick-from">From <strong>{{ $tour.formattedStartingPrice }}</strong>{{/* priceNote: what the starting price leaves out, when the card names more than it buys (2026-12-18) */}}{{ if $item.priceNote }} {{ $item.priceNote }}{{ else }}{{ with $tour.priceCategory }} {{ if eq . "per person" }}{{ . }}{{ else }}{{ replaceRE `^per ` "for a " (replaceRE `^per group (?:of )?up to (\d+)$` "for up to ${1} people" .) }}{{ end }}{{ end }}{{ end }}</p>
+          </div>
+        </article>
+        {{ end }}
+      {{ end }}
+    </div>
+    {{ with $data.checked }}<p class="picks-checked">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<script>
+(function () {
+  var track = document.querySelector('[data-picks-track]'); if (!track) return;
+  var pager = document.querySelector('[data-picks-pager]'), count = pager.querySelector('[data-picks-count]');
+  var prev = pager.querySelector('[data-picks-prev]'), next = pager.querySelector('[data-picks-next]');
+  function update() {
+    var w = track.clientWidth, max = track.scrollWidth - w;
+    var pages = max > 4 ? Math.ceil(track.scrollWidth / w - 0.05) : 1;
+    pager.hidden = pages < 2;
+    var page = max > 4 ? Math.min(pages, Math.round(track.scrollLeft / max * (pages - 1)) + 1) : 1;
+    count.textContent = page + ' / ' + pages;
+    prev.disabled = track.scrollLeft < 4; next.disabled = track.scrollLeft > max - 4;
+  }
+  function go(dir) {
+    var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    track.scrollBy({ left: dir * track.clientWidth, behavior: smooth ? 'smooth' : 'auto' });
+  }
+  prev.addEventListener('click', function () { go(-1); });
+  next.addEventListener('click', function () { go(1); });
+  track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+{{ end }}

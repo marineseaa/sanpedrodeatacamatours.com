@@ -10,10 +10,10 @@
      Comments describe each token's ROLE, not a motif: a niche-flavoured comment
      ships verbatim in public/css/main.css and trips _audit_rendered.py's own
      scaffold-leak scan. (Codified 2026-08-21, niagarariverjetboat.) */
-  --deep-canal:    #0D1B2A;   /* Dark surface + display headings   */
-  --gold:          #C9A84C;   /* Primary CTA — proven gold         */
-  --gold-light:    #DFC06B;   /* Gold gradient end                 */
-  --gold-dark:     #A8893A;   /* Gold pressed state                */
+  --deep-canal:    #302B25;   /* Dark surface + display headings   */
+  --gold:          #8A3F24;   /* Primary CTA — proven gold         */
+  --gold-light:    #A65A3C;   /* Gold gradient end                 */
+  --gold-dark:     #6B2F1A;   /* Gold pressed state                */
   /* Darkened gold for TEXT on a light background: --gold-dark measures 3.16:1
      on --marble-white (fails 4.5:1 AA); this clears 4.70:1. Used by
      .section-overline. Recompute if a niche remaps these tokens.
@@ -28,12 +28,12 @@
      Hugo reports no error; only a computed-style read in a real browser catches
      it. Detector: strip all comments, then assert no terminator survives.
      (picoarierosunrisetours.com 2026-08-16) */
-  --gold-text:     #866D2E;
+  --gold-text:     #8A3F24;
 
   /* Accent text + halo — auto-derive from --gold so a palette swap is safe.
      Set --on-accent to #FFFFFF when --gold is a DARK colour (white text),
      or var(--charcoal) when --gold is LIGHT (dark text). Halo follows --gold. */
-  --on-accent:          var(--charcoal);
+  --on-accent:          #FFFFFF;
   /* Accent ink for anything drawn ON the dark --deep-canal surface (the fixed
      header, the tour-page body, a hero scrim). --dutch-orange and --canal-teal are
      BRIGHT in this scaffold's own palette, so inking them there reads fine here --
@@ -41,7 +41,7 @@
      nothing greps for it (no geo token, no build error, correct-looking source).
      Route every accent-on-dark use through this token instead of a raw accent.
      (buenosairestangoshows.com 2026-08-25.) */
-  --accent-on-dark:     var(--gold-light);
+  --accent-on-dark:     #8A3F24;
   /* Rating stars drawn on the dark --deep-canal surface. Kept SEPARATE from
      --accent-on-dark because the roles differ: accent ink may legitimately be
      a cool colour, but a star must read as a star, so this one wants a warm
@@ -64,12 +64,32 @@
      finds it. Default is deliberately LIGHTER than --accent-on-dark so a clone
      that forgets to remap it degrades toward legible rather than away from it.
 
+     THAT SENTENCE WAS FALSE FOR A YEAR AND THE VALUE BELOW NOW MAKES IT TRUE
+     (dolomitestoursfromvenice.com 2026-09-17). The default used to be
+     `var(--star-on-dark)`, which aliases to --accent-on-dark, which aliases to
+     --gold-light — so the "deliberately lighter" fallback was byte-identical to
+     the token it claimed to be lighter than, and a clone that trusted the
+     comment inherited the failure the comment promised to prevent. It measured
+     3.47:1 over a green-gold alpine meadow. The default below is now a pale
+     warm ink that is genuinely lighter (~5.2:1 over those same pixels).
+
+     IT IS A LITERAL HEX ON PURPOSE — DO NOT "IMPROVE" IT INTO A color-mix().
+     That was tried first, on the same build, because a derived value would
+     follow a palette recolour. Chrome serializes a color-mix() result as
+     0-to-1 floats (`rgb(0.956078, 0.913529, 0.796863)`), and
+     _audit_hero_contrast.py reads rgb() components as 0-to-255 — so a token
+     that renders correctly in the browser measured as near-BLACK and the sweep
+     reported 110 false failures out of 495 runs. A token any audit samples must
+     be a literal. (--accent-halo can stay a color-mix: nothing parses it as a
+     text colour.) Remap this per site when a hero is brighter still; never
+     alias it back to another token, and never make it computed.
+
      MANDATORY per site with a photographic hero: run
      `python _audit_hero_contrast.py <site>` after setting heroImage, and again
      whenever the hero image or the palette changes. A dark accent over a bright
      hero fails here even when it passes everywhere else.
      (lanzarotevolcanotours.com 2026-08-30.) */
-  --accent-on-hero:     var(--star-on-dark);
+  --accent-on-hero:     #FFFFFF;
   --accent-halo:        color-mix(in srgb, var(--gold) 40%, transparent);
   --accent-halo-strong: color-mix(in srgb, var(--gold) 55%, transparent);
 
@@ -89,21 +109,26 @@
   --shadow-tint:         color-mix(in srgb, var(--deep-canal) 12%, transparent);
   --shadow-tint-strong:  color-mix(in srgb, var(--deep-canal) 18%, transparent);
 
-  --dutch-orange:  #E8821C;   /* Urgency / badges only             */
-  --canal-teal:    #E63946;   /* Secondary accent — links, icons   */
-  --canal-light:   #FFD6D9;   /* Pale tint — SURFACE role (rule 45)*/
-  --amber-warm:    #FFF8F0;   /* Warm tint — SURFACE role (rule 45)*/
+  --dutch-orange:  #315C59;   /* Urgency / badges only             */
+  --canal-teal:    #8A3F24;   /* Secondary accent — links, icons   */
+  --canal-light:   #F7F3EA;   /* Pale tint — SURFACE role (rule 45)*/
+  --amber-warm:    #FFFFFF;   /* Warm tint — SURFACE role (rule 45)*/
 
   /* Neutrals */
-  --marble-white:  #FFF8F0;   /* Warm off-white base background    */
-  --charcoal:      #1C1C1E;   /* Near-black primary text           */
-  --slate:         #475569;   /* Secondary text */
+  --marble-white:  #F7F3EA;   /* Warm off-white base background    */
+  /* Decorative accents (icons, rules, borders, connector lines; NEVER text). Default to the
+     accent tokens; a site may remap them to a plan's exact decorative colours, which are often
+     too pale for text (chiangraidaytripfromchiangmai.com 2026-11-15). */
+  --gold-decor:       var(--gold);
+  --terracotta-decor: var(--dutch-orange);
+  --charcoal:      #302B25;   /* Near-black primary text           */
+  --slate:         #544C43;   /* Secondary text */
   /* Darkened from #94A3B8: measured 2.43:1 on marble-white here (fails 4.5:1
      AA) — this clears 5.95:1. Only used as text color sitewide. Recompute
      if a niche remaps marble-white. (/final-check, 2026-07-11) */
-  --stone:         #58616E;   /* Tertiary text  */
-  --silver:        #CBD5E1;   /* Light text     */
-  --mist:          #FFF0E0;   /* Warm cream mist                   */
+  --stone:         #665D52;   /* Tertiary text  */
+  --silver:        #D8CFBF;   /* Light text     */
+  --mist:          #EAF0ED;   /* Warm cream mist                   */
   --white:         #FFFFFF;
 
   /* Gradients */
@@ -183,8 +208,8 @@
      (Reported on lanzarotedolphintours.com 2026-08-30.) */
 
   /* Typography */
-  --font-body:     'Inter', system-ui, -apple-system, sans-serif;
-  --font-display:  'Playfair Display', Georgia, serif;
+  --font-body:     'Manrope', system-ui, -apple-system, sans-serif;
+  --font-display:  'DM Serif Display', Georgia, serif;
 
   /* Spacing (8px grid) */
   --space-1:  4px;
@@ -1570,8 +1595,15 @@ address { font-style: normal; }
   color: var(--gold);
 }
 
-.faq-answer { overflow: visible; }
-.faq-answer[hidden] { display: none !important; }
+.faq-answer {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height var(--transition-slow), padding var(--transition-slow);
+}
+.faq-answer:not([hidden]) {
+  max-height: 500px;
+}
+.faq-answer[hidden] { display: block !important; max-height: 0; } /* override hidden for animation */
 
 .faq-answer-inner {
   padding-bottom: var(--space-5);
@@ -1637,11 +1669,16 @@ address { font-style: normal; }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  /* minmax(0,1fr): a plain 1fr track grows to its widest unbreakable item (a long info@<domain>
+     address held it at 310px on a 320px phone, hallstattandsalzburgfromvienna.com 2026-12-05) */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-10);
   padding-bottom: var(--space-12);
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
+
+.footer-col { min-width: 0; }
+.footer-links a, .footer-link { overflow-wrap: anywhere; word-break: break-word; }
 
 .footer-logo {
   display: flex;
@@ -1682,6 +1719,9 @@ address { font-style: normal; }
 }
 
 .footer-link {
+  /* a long info@<domain> address is one unbreakable word: it made every page scroll at 320px
+     (hallstattandsalzburgfromvienna.com 2026-12-05) */
+  overflow-wrap: anywhere;
   font-size: 0.9375rem;
   color: var(--silver);
   transition: color var(--transition-fast);
@@ -1716,7 +1756,8 @@ address { font-style: normal; }
 
 .footer-legal {
   display: flex;
-  gap: var(--space-5);
+  flex-wrap: wrap;            /* 5 legal/trust links overflow 320px (maui 2026-10-24, levi 2026-10-25; ZZZZ) */
+  gap: var(--space-2) var(--space-5);
 }
 
 .footer-legal-link {
@@ -1813,13 +1854,7 @@ address { font-style: normal; }
    it into view, and .hero-title is the LCP element -- gating it on a deferred
    script measured >800ms at opacity:0 after networkidle. */
 .js .hero-text.fade-up,
-.js .hero-price-badge.fade-up,
-/* The facts strip is inside the hero, so it is above-the-fold content too.
-   Without this it renders as an EMPTY band on desktop: it sits flush with the
-   viewport bottom, and the reveal observer's `rootMargin: 0 0 -40px 0` means an
-   element in the last 40px never intersects -- so it stays at opacity 0 with
-   nothing left to scroll it into view. */
-.js .hero .trust-item.fade-up {
+.js .hero-price-badge.fade-up {
   opacity: 1;
   transform: none;
   transition: none;
@@ -2343,7 +2378,22 @@ address { font-style: normal; }
 .btn-secondary:hover { background: rgba(255,255,255,0.22); }
 .comparison-col--highlight { border-color: var(--canal-teal); }
 
-/* Every compared product stays readable regardless of column position. */
+/* Visually mute the last comparison column (a deliberately weaker
+   alternative comparison variant). MUST be scoped to
+   exclude highlighted cells — otherwise, on any site where
+   `highlight_column` points to the last column, this rule fades the
+   very header/cells that should stand out. Body cells are rescued by
+   `.comparison-cell--highlight { opacity: 1 !important }`, but the
+   header has no analogous rescue, producing an inconsistent 55%-faded
+   badge + label on top of a fully-opaque column body. */
+.comparison-table th:last-child:not(.comparison-col--highlight),
+.comparison-table td:last-child:not(.comparison-cta-cell):not(.comparison-cell--highlight) {
+  opacity: 0.55;
+  font-style: italic;
+}
+.comparison-table th:last-child:not(.comparison-col--highlight) {
+  font-style: normal;
+}
 
 /* Neon glow accent on trust band icons */
 .trust-icon-svg { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--canal-teal) 15%, transparent)); }
@@ -2532,13 +2582,13 @@ address { font-style: normal; }
   color: var(--canal-teal);
 }
 
-/* Responsive table scroll on mobile */
-@media (max-width: 640px) {
-  .prose table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
+/* Table scroll at EVERY width: wide editorial tables overflowed the narrow column at 768
+   (mauiwhalewatchingcruise 2026-10-24) and even at 1024 (levinorthernlightstour 2026-10-25). ZZZZ. */
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 /* ── Editorial section + figure (homepage index.html + kyoto-page spoke/landing pages) ── */
@@ -2923,12 +2973,16 @@ address { font-style: normal; }
 
 @media (max-width: 480px) {
   .logo-tagline { display: none; }
+  /* WRAP, never ellipsis. The old nowrap + text-overflow: ellipsis cut every
+     EMD-length site name mid-word at 390px ("TORRES DEL PAINE FULL DAY TOU...")
+     -- the brand is the one string the header must show whole. Two short lines
+     fit the 50px affixed bar at 320px. (Reported on
+     torresdelpainefulldaytours.com 2026-10-01.) */
   .logo-primary {
-    font-size: 0.95rem;
+    font-size: 0.85rem;
     letter-spacing: 0.02em;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    line-height: 1.15;
+    white-space: normal;
   }
   .footer-seo-link { white-space: normal; }
 }
@@ -2967,708 +3021,6 @@ address { font-style: normal; }
   background: color-mix(in srgb, var(--charcoal) 82%, transparent);
 }
 
-/* ===========================================================================
-   REFERENCE DESIGN GRAMMAR - queenstownhelicoptertours.com
-   ===========================================================================
-   Marina supplied that site as the LAYOUT + STYLING reference for this build:
-   "section structure, spacing, buttons, cards, navigation, and overall styling.
-   Do not copy its colours or content." Colours and fonts come from this
-   project's own fonts-colors.txt instead, so every value below is a token.
-
-   What was measured off the reference's own stylesheet (a Weebly "Adventurous"
-   theme, /files/main_style.css) and is reproduced here:
-
-     .wsite-button .wsite-button-inner   border-radius 1px; padding 10px 14px;
-                                         text-transform uppercase; ls .05em;
-                                         font-weight bold; 13px; 1px solid border
-                                         the same colour as the fill; 250ms
-                                         ease-in; hover = darker fill AND border.
-                                         No shadow, no lift, no gradient.
-     .wsite-button-large ...             padding 12px 20px; 15px.
-     .banner-wrap .container             padding 160px 0 (100px 1.5em 50px mobile)
-     .banner-wrap .banner                text-align center
-     .banner-wrap .banner h2             uppercase; 70px; ls .05em; centred
-                                         (3em tablet, 2.25em mobile)
-     .banner-wrap .banner .paragraph     24px centred (18px mobile)
-     .topbar                             60px tall, transparent over the hero,
-                                         1px bottom hairline; 50px once affixed
-     .desktop-nav li                     padding 15px 10px
-     .desktop-nav li > a.wsite-menu-item uppercase; bold; 14px; ls .04em
-     .logo a                             uppercase; bold; 28px; ls .05em
-     h2                                  32px; ls .03em; line-height 1.3
-     body                                16px / 30px (line-height 1.875)
-     .main-wrap .container               padding 60px 0
-     .footer-wrap .wsite-footer          padding 40px 0; h2 22px; body 13px
-
-   DELIBERATE DEPARTURES, and why:
-
-   1. THE TYPE PAIRING IS INVERTED ON PURPOSE. The reference sets a geometric
-      sans (Josefin Sans) for headings and a serif (Cardo) for body.
-      fonts-colors.txt specifies the opposite - DM Serif Display headings, Inter
-      body - and an explicit brief beats an inferred one. So the reference's
-      uppercase + letter-spaced discipline is applied where it still reads
-      correctly: the sans chrome (nav, buttons, overlines, badges, card CTAs,
-      footer column titles) and the hero display line. Section headings keep
-      near-neutral tracking, because a high-contrast didone at +0.03em reads
-      slack rather than deliberate.
-
-   2. SECTION PADDING-BLOCK IS NOT TOUCHED. The reference runs 60/56/32px; the
-      scaffold's codified rhythm is 48/56/72px - near enough that overriding it
-      buys nothing, and `.section { padding-block }` is redefined inside later
-      @media blocks, so a plain rule down here would beat ALL of them at every
-      width. The spacing signature that actually reads is the 160px hero band
-      and the 30px body measure, and both are reproduced.
-
-   3. THE REFERENCE HAS NO FAQ, COMPARISON TABLE, TRUST BAR, PRICING, REVIEWS OR
-      BOOKING WIDGET - its CTAs are bare text links. Those sections are kept:
-      they carry this site's schema, conversion and exit-gate obligations. It is
-      the visual grammar that is borrowed, not the (much thinner) inventory.
-
-   Appended at the END so it wins on source order over the base rules, but
-   BEFORE the font-synthesis block, which its own comment requires to stay last.
-   Nothing here sets `white-space` - the narrow-viewport `white-space: normal`
-   overrides above must keep winning (checklist V).                          */
-
-/* -- 1. Buttons: square, uppercase, letter-spaced, flat -------------------
-   The single most recognisable trait of the reference. Replaces the scaffold's
-   pill + gradient + halo + hover-lift with a 1px-radius bordered block. */
-.btn-primary,
-.btn-secondary,
-.btn-secondary-dark,
-.btn-outline,
-.nav-cta,
-.comparison-btn,
-.cta-btn {
-  border-radius: 1px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 0.8125rem;              /* 13px - the reference's small button   */
-  padding: 10px 14px;
-  transition: background-color 250ms ease-in, border-color 250ms ease-in,
-              color 250ms ease-in;
-}
-
-.btn-primary {
-  background: var(--gold);           /* flat fill, not --gold-shimmer         */
-  border: 1px solid var(--gold);
-  color: var(--on-accent);
-  box-shadow: none;
-}
-.btn-primary:hover {
-  background: var(--gold-dark);
-  border-color: var(--gold-dark);
-  color: var(--on-accent);
-  transform: none;                   /* the reference does not lift           */
-  box-shadow: none;
-  filter: none;
-}
-.btn-primary:active { transform: none; }
-
-.btn-secondary {
-  background: transparent;
-  border: 1px solid var(--white);
-  color: var(--white);
-}
-.btn-secondary:hover {
-  background: var(--white);
-  color: var(--deep-canal);
-  border-color: var(--white);
-}
-
-.btn-secondary-dark,
-.btn-outline {
-  background: transparent;
-  border: 1px solid var(--deep-canal);
-  color: var(--deep-canal);
-}
-.btn-secondary-dark:hover,
-.btn-outline:hover {
-  background: var(--deep-canal);
-  border-color: var(--deep-canal);
-  color: var(--white);
-  transform: none;
-  box-shadow: none;
-}
-
-/* Large variant - the reference's .wsite-button-large (12px 20px / 15px). */
-.btn-lg { padding: 12px 20px; font-size: 0.9375rem; }
-.btn-sm { padding: 8px 12px;  font-size: 0.75rem;   }
-
-/* -- 2. Header: 60px transparent bar, 50px affixed, uppercase nav ---------*/
-.site-header            { padding-block: 0; }
-.site-header .nav-inner { min-height: 60px; }
-.site-header::after {
-  content: "";
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  height: 1px;
-  background: color-mix(in srgb, var(--white) 15%, transparent);
-}
-.site-header.scrolled,
-.site-header--solid { padding-block: 0; }
-.site-header.scrolled .nav-inner,
-.site-header--solid .nav-inner { min-height: 50px; }
-.site-header.scrolled::after,
-.site-header--solid::after { background: transparent; }
-
-.logo-primary {
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  font-weight: 700;
-}
-.nav-link {
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  font-weight: 700;
-  font-size: 0.875rem;               /* 14px */
-  padding: 15px 10px;
-  border-radius: 0;
-}
-.nav-link:hover { background: transparent; color: var(--accent-on-dark); }
-
-/* -- 3. Hero: centred, uppercase display line, 160px band -----------------*/
-:root {
-  /* The reference's banner is CENTRED, so the scaffold's left-to-right scrim
-     geometry no longer matches the copy - the right half of every centred line
-     would sit unveiled. Replaced with a top-to-bottom wash: same --charcoal
-     token, same color-mix discipline, so no literal ever enters a :root
-     gradient (exit-gate item 18a2). Verified with _audit_hero_contrast.py,
-     which samples the composited pixels behind each glyph run - the only check
-     that can see through a scrim to a photograph.
-
-     DIRECTION: HEAVIEST AT THE TOP, FULLY TRANSPARENT AT THE FOOT.
-     (Marina, 2026-09-04: "starting from dark on the top and going to
-     transparency on the bottom".) Earlier flat builds ran the opposite way,
-     78-86% at the bottom, which buried the lower half of every hero photograph
-     in charcoal. The dark top is doing real work - it is what the transparent
-     header, the overline and the display line sit on - while the foot of the
-     frame is usually the most interesting part of a travel photograph (a boat,
-     a shoreline, a waterline) and is now given back.
-
-     THE MIDDLE STOP IS THE ONE THAT MOVES. It carries the h1, which at 70px is
-     the largest text on the site and is judged against the 3.0 large-text floor
-     rather than 4.5. At a 55% middle it measured 3.23:1 on a bright glacier
-     hero - passing, but on a floor it should not be near. 68/70% gives 4.77:1
-     with the bottom still fully transparent. If a hero fails, raise the TOP and
-     MIDDLE stops; do not reach for the bottom one, which exists to be 0%.
-
-     The facts strip no longer depends on this gradient at all - it carries its
-     own wash in section 10, and the two MUST be changed together. */
-  --hero-overlay: linear-gradient(to bottom,
-                    color-mix(in srgb, var(--charcoal) 88%, transparent)  0%,
-                    color-mix(in srgb, var(--charcoal) 68%, transparent) 50%,
-                    color-mix(in srgb, var(--charcoal)  0%, transparent) 100%);
-  --hero-overlay-narrow: linear-gradient(to bottom,
-                    color-mix(in srgb, var(--charcoal) 90%, transparent)  0%,
-                    color-mix(in srgb, var(--charcoal) 70%, transparent) 50%,
-                    color-mix(in srgb, var(--charcoal)  0%, transparent) 100%);
-}
-
-.hero-content {
-  align-items: center;
-  padding-top: calc(100px + 60px);   /* reference mobile: 100px under a 60px bar */
-  padding-bottom: 50px;
-}
-.hero-text  { max-width: 900px; text-align: center; }
-.hero-title {
-  text-transform: uppercase;
-  letter-spacing: 0.02em;            /* didone caps want air, but not .05em   */
-  font-size: clamp(2.25rem, 6.2vw, 4.375rem);  /* 36px -> 70px, the reference's h2 */
-  line-height: 1.12;
-  margin-bottom: var(--space-6);
-}
-.hero-subtitle {
-  font-size: clamp(1.125rem, 2.4vw, 1.5rem);   /* 18px -> 24px */
-  line-height: 1.5;
-  margin-inline: auto;
-  max-width: 46ch;
-}
-.hero-actions { align-items: center; justify-content: center; }
-.hero-badges  { justify-content: center; }
-
-@media (min-width: 768px) {
-  .hero-content { padding-top: calc(160px + 60px); padding-bottom: 160px; }
-}
-
-/* -- 4. Section headings: the reference's 32px h2 -------------------------*/
-.section-title { letter-spacing: 0.005em; }
-@media (min-width: 768px)  { .section-title { font-size: 2rem;     } }
-@media (min-width: 1024px) { .section-title { font-size: 2.125rem; } }
-
-/* -- 5. Cards: hard edges, hairline border, no hover lift -----------------
-   The reference's cards are image-first blocks with a 1px radius and no
-   elevation; the scaffold's are 16px-radius floating cards. */
-.experience-card,
-.step-card,
-.review-card,
-.guide-card,
-.comparison-table,
-.tour-booking-card,
-.review-card--cta {
-  border-radius: 2px;
-}
-.experience-card,
-.step-card,
-.guide-card {
-  box-shadow: none;
-  border: 1px solid var(--hairline);
-}
-.experience-card:hover,
-.step-card:hover,
-.guide-card:hover,
-.review-card:hover {
-  transform: none;
-  box-shadow: var(--shadow-md);
-}
-.experience-card:hover { border-color: var(--gold); }
-
-/* The card CTA reads as the reference's "more details" text link. */
-.experience-cta-text,
-.guide-card-link {
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  font-weight: 700;
-  font-size: 0.75rem;
-}
-
-/* -- 6. Body measure: the reference's 16px / 30px -------------------------*/
-body { line-height: 1.75; }
-.prose p,
-.editorial-prose p,
-.faq-answer-inner,
-.experience-desc,
-.guide-card-desc,
-.review-text,
-.section-subtitle { line-height: 1.8; }
-
-/* -- 7. Footer: 40px band, uppercase column heads, 13px links -------------*/
-.site-footer      { padding-top: 40px; }
-.footer-col-title { font-size: 0.875rem;  letter-spacing: 0.05em; }
-.footer-link      { font-size: 0.8125rem; }
-.footer-logo-text { text-transform: uppercase; letter-spacing: 0.05em; }
-
-/* -- 8. Badges and pills inherit the same square, uppercase discipline ----*/
-.experience-badge,
-.comparison-badge,
-.hero-badge,
-.trust-label { border-radius: 1px; letter-spacing: 0.05em; }
-
-
-/* -- 9. Square corners, everywhere ----------------------------------------
-   Marina, 2026-09-02: "remove rounded corners on the card", then "check other
-   sections for rounded elements - like the boxes here Keep Exploring".
-
-   The second ask is the useful one. A first pass listed the selectors that came
-   to mind and missed a third of them -- the Explore More / Highlights boxes at
-   16px, the comparison wrapper at 16px, the entire tour-page family at 8-12px,
-   and the gallery arrows still fully circular at 9999px.
-
-   So this list is MEASURED, not remembered. scratchpad/find_rounded.py walks
-   every page type at 1440 and 390, scrolls to the bottom so lazy and
-   scroll-revealed content is laid out, and reports every element whose COMPUTED
-   border-radius is non-zero. Computed, because a radius can arrive from a
-   --rounded-* token, a shorthand, a media query or a later override, and only
-   getComputedStyle sees which one won. Seventeen signatures came back from
-   that first sweep; an eighteenth (.tour-to-bring li) was found by the audit
-   on a later build. All eighteen are below.
-
-   Re-run that script after any design change instead of adding selectors by eye:
-       python scratchpad/find_rounded.py        # expects: 0 signatures
-
-   Two are deliberate and still squared rather than exempted:
-     .gallery-arrow    was a 9999px circle. The reference has no circular
-                       controls; a square arrow button is the consistent choice.
-     .hamburger-line   a 2px radius on a 2px-tall bar. Imperceptible either way,
-                       included so the rule has no exceptions to remember. */
-.experience-card,
-.step-card,
-.review-card,
-.review-card--cta,
-.guide-card,
-.comparison-table,
-.comparison-wrapper,
-.tour-booking-card,
-.highlights-col,
-.booking-social-proof,
-.related-tour-card,
-.tour-review,
-.tour-gallery,
-.tour-faq-item,
-.tour-highlights li,
-.tour-includes li,
-.tour-excludes li,
-/* The EIGHTEENTH signature, added 2026-09-02 (grandcanyon-helicopter.tours).
-   The original sweep found seventeen and this was not among them, because
-   .tour-to-bring li is the only tour list family whose rule lives in a
-   SEPARATE block further down main.css rather than in the grouped
-   highlights/includes/excludes selector — so a reader checking "are the tour
-   lists covered?" sees three of the four and moves on.
-
-   It shipped rounded on BOTH flat sites, including mountetnawinetours.com,
-   the build this design system was codified FROM. audits/audit_design.py
-   found it in a browser; no amount of reading the stylesheet did. That is the
-   argument for the audit, restated: the list is the OUTPUT of a measurement,
-   never a remembered inventory. */
-.tour-to-bring li,
-.review-photos img,
-.btn-primary,
-.btn-secondary,
-.btn-secondary-dark,
-.btn-outline,
-.btn-sm,
-.btn-lg,
-.nav-cta,
-.comparison-btn,
-.cta-btn,
-.gallery-arrow,
-.mobile-nav-link,
-.hamburger,
-.hamburger-line,
-.mobile-close,
-.step-number,
-.itinerary-num,
-.experience-badge,
-.comparison-badge,
-/* The NINETEENTH signature, added 2026-09-04 (barossawinetastingtours.com).
-   .tour-badge shipped at 4px on BOTH earlier flat builds and no sweep saw it,
-   because the element is DATA-CONDITIONAL: layouts/tour/single.html renders the
-   span only when that tour's offers-JSON entry carries a non-empty `badges`
-   array. GYG's v10 card scrape populates `badges` ("Top pick"); the older offers
-   JSONs the first two flat sites were built from did not, so the element never
-   existed in any page the sweep loaded.
-
-   The generalisation, which §4's method note did not yet cover: an element
-   conditional on DATA is exactly as invisible to a full-width sweep as one
-   conditional on VIEWPORT. .sticky-cta taught the viewport half; this is the
-   data half. A sweep can only measure what the fixture happens to render, so
-   the audit — not the sweep — is what finds signature N+1. */
-.tour-badge,
-.hero-badge,
-.trust-label,
-.hero-price-badge,
-.gallery-item,
-.gallery-item img,
-.experience-image img,
-.hook-image,
-.faq-item,
-.widget-fallback,
-.editorial-figure a,
-.booking-widget-wrapper { border-radius: 0; }
-
-/* -- 10. The facts strip lives at the FOOT OF THE HERO ---------------------
-   Marina, 2026-09-02: "move this strip on the bottom of the hero section
-   (don't put it on white strip), remove emojis, keep just facts."
-
-   It used to render as its own band on `--marble-white` directly below the
-   hero. It is now emitted from inside hero.html and pinned to the hero's
-   bottom edge, over the photograph, where `--hero-overlay`'s heaviest stop
-   (78%) already sits. The icons are gone from the markup, not hidden here --
-   a `display:none` would have left five SVGs in every page's HTML.
-
-   CONTRAST NOTE: this text now sits over a PHOTOGRAPH. It is therefore
-   governed by _audit_hero_contrast.py, which composites through the scrim,
-   NOT by _audit_accent_on_dark.py, which resolves the first opaque ancestor
-   and cannot see an image at all. Re-run the hero-contrast audit after any
-   change to heroImage, the scrim, or the colours below. */
-.hero { position: relative; }
-
-.hero .trust-band {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 1;
-  /* THE STRIP CARRIES ITS OWN WASH, and this is load-bearing.
-
-     It used to be `transparent`, leaning entirely on --hero-overlay's heaviest
-     stop sitting at the BOTTOM. Section 3 now runs the other way - dark at the
-     top, fully transparent at the foot - so the moment that changed, the strip
-     became white text on open photograph and measured 2.12-3.32:1 across four
-     hero-bearing pages at five widths (princewilliamsoundcruises.com
-     2026-09-04). The two edits ship together or not at all.
-
-     Fading UP rather than sitting as a flat band is what keeps it reading as
-     "the strip is grounded" instead of "the hero is dark at the bottom again",
-     which would put back exactly what section 3 gives away. Only these ~70px
-     carry darkness; the rest of the lower hero is the photograph.
-
-     Governed by _audit_hero_contrast.py, not _audit_accent_on_dark.py - the
-     wash is translucent, so the composite still includes the picture. */
-  background: linear-gradient(to bottom,
-                color-mix(in srgb, var(--charcoal) 40%, transparent)  0%,
-                color-mix(in srgb, var(--charcoal) 82%, transparent) 55%,
-                color-mix(in srgb, var(--charcoal) 88%, transparent) 100%);
-  border-top: 1px solid color-mix(in srgb, var(--white) 20%, transparent);
-  padding-block: 16px;
-}
-
-.hero .trust-grid {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 14px 34px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-/* No icon column any more, so the item is just its two lines of text. */
-.hero .trust-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  text-align: center;
-  min-width: 0;
-}
-
-.hero .trust-text {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-}
-
-.hero .trust-metric {
-  font-family: var(--font-body);
-  font-size: 0.9375rem;
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--white);
-  letter-spacing: 0.01em;
-}
-
-.hero .trust-label {
-  font-size: 0.6875rem;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent-on-hero);
-}
-
-/* The strip occupies the hero's bottom edge, so the hero copy has to clear it
-   -- and the whole hero has to stay inside 100svh, or the strip lands below the
-   fold on the commonest laptop viewport. Measured at 1440x900: the section-3
-   padding (220px top + 190px bottom) grew the hero to 954px and pushed the
-   strip 54px past the fold. Both values are set here, overriding section 3,
-   because `align-items: center` already supplies the air that the padding was
-   there to provide. Re-measure if the hero copy gets longer. */
-.hero-content { padding-top: calc(64px + 60px); padding-bottom: 136px; }
-@media (min-width: 768px) {
-  .hero-content { padding-top: calc(76px + 60px); padding-bottom: 112px; }
-  .hero .trust-grid { gap: 14px 48px; }
-  .hero .trust-metric { font-size: 1rem; }
-}
-
-/* Below 560px, five facts across is two words per line. Three columns puts them
-   in two rows instead of the three a two-column grid would need -- which is the
-   difference between a ~100px strip and a ~137px one, and therefore between the
-   strip clearing the fold on a short phone and not. */
-@media (max-width: 560px) {
-  .hero .trust-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px 8px;
-  }
-  .hero .trust-band { padding-block: 12px; }
-  .hero .trust-metric { font-size: 0.8125rem; }
-  .hero .trust-label { font-size: 0.5625rem; letter-spacing: 0.08em; }
-}
-
-/* The price badge already says "Free cancellation" and the strip now says it
-   too, three centimetres below. Drop it from the badge and keep the strip's,
-   which is the one that reads as a fact rather than as a sales line. */
-.hero-price-badge .price-free-cancel { display: none; }
-
-
-/* -- 11. Flat panels ------------------------------------------------------
-   Square corners plus a soft drop shadow still reads as a rounded-card design.
-   The reference puts no elevation on content at all -- its cards are an image,
-   a heading, some text and a link, sitting directly on the section background.
-
-   Measured, not remembered, the same way as section 9: every element with a
-   non-zero computed box-shadow across all eight page types. Seventeen came back
-   and fifteen are flattened here.
-
-   TWO ARE DELIBERATELY KEPT, because their shadow carries meaning rather than
-   decoration:
-     .mobile-menu   a drawer that slides OVER the page. Without elevation there
-                    is nothing to say it is above the content it covers.
-     (nothing else) -- the sticky header's shadow is dropped too: it goes to a
-                    solid background on scroll, which separates it on its own,
-                    and the reference's own affixed topbar sets
-                    `border-bottom: none` with no shadow.
-
-   Panels that were relying on the shadow for definition get a hairline instead.
-   `box-sizing: border-box` is global, so the border cannot grow the element --
-   verified with the 320px overflow sweep in _audit_viewport.py. */
-.highlights-col,
-.comparison-wrapper,
-.booking-widget-wrapper,
-.review-card,
-.review-card--cta,
-.tour-booking-card,
-.gallery-item,
-.gallery-arrow,
-.step-number,
-.itinerary-num,
-.trust-band,
-.site-header.scrolled,
-.site-header--solid,
-/* The sticky booking bar: a fixed bar over scrolling content, same class of
-   thing as the sticky header -- and like it, it already has a solid --white
-   background AND a 1px top border, so the border does the separating and the
-   shadow was only decoration. It renders ONLY at narrow widths, which is why a
-   single-width shadow sweep misses it; audits/audit_design.py sweeps 1440 and
-   390 for exactly this reason. (mountetnawinetours.com 2026-09-02.) */
-.sticky-cta { box-shadow: none; }
-
-/* Definition without elevation, for the panels that sat on a light surface. */
-.highlights-col,
-.comparison-wrapper,
-.booking-widget-wrapper,
-.review-card,
-.tour-booking-card { border: 1px solid var(--hairline); }
-
-/* The review CTA tile already carries its own accent border -- leave it. */
-
-/* Hover was a lift plus a deeper shadow; with the cards flat it becomes a
-   border-colour change, which is the reference's own hover idiom (its buttons
-   swap fill and border together and do not move). */
-.review-card:hover,
-.gallery-item:hover { box-shadow: none; transform: none; }
-.review-card:hover { border-color: var(--gold); }
-
-/* The guide hook figure's clickable wrapper -- the TWENTIETH signature, and the
-   second data-conditional one after .tour-badge. It arrives from the kyoto-page
-   editorial CSS (`reference/editorial-css.css`) carrying three signatures at
-   once: a 14px radius, a 10px/30px drop shadow and a hover lift. It exists only
-   on a page whose markup opts into a <figure class="editorial-figure">, which
-   is what a /faq-articles guide does with its hook image -- so no flat build had
-   ever rendered one and no sweep had ever seen it. Caught by audit_design.py on
-   carthagesidibousaidtours.com, 2026-09-12. Hover becomes a border-colour
-   change, matching the reference's own idiom. */
-.editorial-figure a { box-shadow: none; border: 1px solid var(--hairline); }
-.editorial-figure a:hover { box-shadow: none; transform: none; border-color: var(--gold); }
-
-
-/* -- 12. Explore hub: three columns ---------------------------------------
-   The hub listed individual tours and guides but not the eight landing spokes,
-   which are the site's category pages -- so "every tour and planning guide in
-   one place" was missing the layer a reader is most likely to want. They now
-   get their own column, which keeps a broad "wine tours from Taormina" from
-   sitting in the same list as a single product like "Taormina Etna Wine Tasting
-   Tour - Half Day, 4 Wines".
-
-   Scoped to .explore-grid so the two-column Highlights / What's Included grid
-   on the same class is untouched. Below 900px it falls back to one column, the
-   same as the base rule. */
-@media (min-width: 900px) {
-  .explore-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-8); max-width: 1140px; }
-}
-
-/* The column headings no longer carry an icon, so the flex row that seated one
-   is redundant -- and it was adding a gap before text that is now first. */
-.highlights-col-title { display: block; }
-
-
-/* -- 13. Section sub-headings: accent colour, one size up -----------------
-   Marina, 2026-09-02: "make headings like these different color and slightly
-   bigger apply sitewise", pointing at the Explore More column headings.
-
-   Applied to the tier those belong to -- headings that LABEL A BLOCK of
-   content -- so the treatment is consistent wherever that tier appears rather
-   than only in the section that prompted it:
-
-     .highlights-col-title   Highlights / What's Included, and the three
-                             Explore More columns              1.1rem -> 1.35rem
-     .step-title             the How It Works steps            1.2rem -> 1.35rem
-     .tour-section h2        About This Experience / Highlights /
-                             What's Included on tour pages    1.75rem -> 1.9rem
-
-   TWO SURFACES, TWO TOKENS. The first two sit on white panels over the light
-   page; the third sits on the dark --deep-canal tour-page body. --gold-text
-   (#8C3F3A) measures 7.27:1 on white and 5.94-6.86:1 across the three light
-   section surfaces, but only 1.92:1 on the dark one -- so the tour pages get
-   --accent-on-dark (#E7B77E, 7.65:1) instead. Using one colour for both would
-   have shipped an unreadable heading on eight pages.
-
-   DELIBERATELY NOT INCLUDED: .guide-card-title and .experience-title. Those are
-   card titles -- the clickable name of a destination, not a label for a block --
-   and they already carry link affordance plus a hover colour change. Turning
-   them accent-red too would make every card title look like it had been
-   visited, and would leave nothing to distinguish a section label from a link.
-   Say the word if you want the card titles in as well.
-
-   Placed here so it wins over the base rules; ahead of the font-synthesis
-   block, which must stay last. */
-/* Marina, 2026-09-02: "let's try capital and the same font as on cta buttons
-   for these headings." The CTA buttons are Inter 700, uppercase, 0.05em -- so
-   the tier switches off --font-display onto the same chrome voice as the
-   buttons, nav and overlines. That is also the reference's own discipline: it
-   sets its display face for banner and body headings and reserves the tracked
-   uppercase sans for chrome.
-
-   SETTLED -- do not switch this back to --font-display. It was tried both ways
-   on 2026-09-02: capitals in DM Serif Display, then capitals in the button
-   voice. The button voice is the one that stayed. Two things follow if anyone
-   revisits it:
-
-     1. The three selectors do NOT share a face by default. .highlights-col-title
-        and .step-title set --font-display; .tour-section h2 sets no family at
-        all and inherits Inter from body. Reverting the family here therefore
-        splits the tier across two typefaces rather than restoring one.
-     2. DM Serif Display ships ONE weight, so the 600/700 those two selectors
-        ask for are honest only because the font-synthesis-weight block at the
-        end of this file switches synthesis off. Inter's 700 is a real loaded
-        weight (head.html requests 400;500;600;700), so the current rule needs
-        no such protection. */
-.highlights-col-title,
-.step-title,
-.tour-section h2 {
-  font-family: var(--font-body);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.highlights-col-title,
-.step-title {
-  color: var(--gold-text);
-  font-size: 1.35rem;
-  line-height: 1.25;
-}
-
-.tour-section h2 {
-  color: var(--accent-on-dark);
-  font-size: 1.9rem;
-  line-height: 1.2;
-}
-
-
-/* -- 14. No on-page logo mark ---------------------------------------------
-   Marina, 2026-09-02: "remove logo from this version, unless i supply one."
-   The mark is gone from header.html, footer.html and the 404 illustration, so
-   the site name stands alone -- which is what the reference does: its `.logo a`
-   is plain uppercase letter-spaced text with no mark beside it.
-
-   The gap that seated the icon has to go with it, or the name sits indented
-   from nothing. The FAVICON is untouched: it is browser chrome, and head.html
-   references three favicon files that exit-gate item 10 requires to exist.
-
-   To ADD a logo later, put the file at static/images/logo.svg (or .png), render
-   it as <img class="logo-img"> inside .logo / .footer-logo, and delete this
-   block -- do not re-add the inline SVG, which is the scaffold's own mark and
-   is drawn for a different niche. */
-.logo        { gap: 0; }
-.footer-logo { gap: 0; }
-.logo-img,
-.footer-logo-img { display: block; max-height: 40px; width: auto; }
-
 /* ── WHERE-TO-STAY SECTION (stay22-where-to-stay skill) ───────────────────────
    Three area cards reusing .highlights-col, so they take each site's own card
    treatment (rounded on classic builds, square and flat on flat builds -- the
@@ -3691,7 +3043,273 @@ body { line-height: 1.75; }
 .stay-search { font-size: 0.925rem; }
 .stay-map { margin-block: var(--space-8); border: 1px solid var(--hairline); }
 .prose .stay-link { font-weight: 600; }
+/* CARD MODE (2026-10-25, codified from mauiwhalewatchingcruise.com): hotel cards
+   + the Stay22 map block. Square and flat (no radius, no shadow), which is what the
+   flat and rome designs require and what their audits check; token-only, so a
+   palette swap carries through. */
+.stay-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); max-width: 1140px; margin-inline: auto; }
+@media (min-width: 760px) { .stay-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .stay-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.stay-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--hairline); border-radius: 0; box-shadow: none; overflow: hidden; }
+.stay-card__media { position: relative; }
+.stay-card__img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; border-radius: 0; }
+/* Price sits on the photo's top edge over a dark-to-clear scrim (Marina
+   2026-10-25). The scrim is the chrome navy at 78% fading to clear by
+   60% of the height, so white text reads on a sky-blue or white-cloud top. */
+.stay-card__media::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--deep-canal) 78%, transparent) 0%, color-mix(in srgb, var(--deep-canal) 35%, transparent) 30%, transparent 60%); }
+.stay-card__price { position: absolute; z-index: 1; top: var(--space-4); left: var(--space-5); color: var(--white); font-weight: 700; font-size: 1.25rem; line-height: 1.2; text-shadow: 0 1px 2px color-mix(in srgb, var(--deep-canal) 60%, transparent); }
+.stay-card__unit { font-weight: 400; font-size: 0.875rem; color: var(--white); opacity: 0.9; }
+.stay-card__body { display: flex; flex-direction: column; flex: 1; padding: var(--space-5); }
+.stay-card__style { font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold-text); margin: 0 0 var(--space-2); }
+.stay-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); }
+.stay-card__name { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.3; margin: 0; color: var(--charcoal); }
+.stay-card__score { flex: none; background: var(--deep-canal); color: var(--white); font-weight: 700; font-size: 0.95rem; padding: 0.2rem 0.5rem; line-height: 1.4; }
+.stay-card__score-of { font-weight: 400; font-size: 0.75rem; opacity: 0.85; }
+.stay-card__meta { color: var(--slate); font-size: 0.875rem; margin: var(--space-2) 0 var(--space-4); }
+.stay-card__points { list-style: none; padding: 0; margin: 0 0 var(--space-5); display: grid; gap: var(--space-2); }
+.stay-card__points li { position: relative; padding-left: 1.1rem; font-size: 0.925rem; line-height: 1.55; color: var(--charcoal); }
+.stay-card__points li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; background: var(--gold); }
+/* The button follows the points directly: no divider and no push to the card's
+   foot (Marina 2026-10-25: the rule and the gap read as a separate block). */
+/* Button pinned to the BOTTOM of every card (margin-top: auto in the flex-column body) and full
+   width, so three cards with different-length text still line their buttons up (Marina 2026-10-30,
+   abeltasmankayaktour.com). */
+.stay-card__foot { display: flex; align-items: center; justify-content: flex-start; gap: var(--space-3); flex-wrap: wrap; margin-top: auto; }
+.stay-cards__checked, .stay-cards__note { max-width: 760px; margin: var(--space-4) auto 0; text-align: center; font-size: 0.85rem; color: var(--slate); line-height: 1.6; }
+.stay-cards__note { margin-top: var(--space-2); }
+.stay-map-block { max-width: 1140px; margin: var(--space-10) auto 0; }
+.stay-map-lead { text-align: center; color: var(--slate); margin: 0 auto var(--space-4); max-width: 640px; }
+.stay-map-block .stay-map { margin-block: 0; }
+/* Inside an article (.prose, ~700px wide) three columns are too narrow: one
+   card per row, photo left and text right from 640px up. The prose list and
+   paragraph rules are reset so the cards look the same as on the homepage. */
+.prose .stay-cards { grid-template-columns: minmax(0, 1fr); margin-block: var(--space-6); }
+@media (min-width: 640px) {
+  .prose .stay-card { flex-direction: row; }
+  .prose .stay-card__media { width: 38%; flex: none; }
+  .prose .stay-card__img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+}
+.prose .stay-card__points { list-style: none; padding-left: 0; margin: 0 0 var(--space-5); }
+.prose .stay-card__points li { margin: 0; padding-left: 1.1rem; }
+.prose .stay-card__points li::marker { content: none; }
+.prose .stay-card__name { margin: 0; font-size: 1.2rem; }
+.prose .stay-card__style { color: var(--gold-text); margin: 0 0 var(--space-2); font-size: 0.75rem; line-height: 1.5; }
+.prose .stay-card__meta { color: var(--slate); font-size: 0.875rem; margin: var(--space-2) 0 var(--space-4); line-height: 1.5; }
+.prose .stay-card__body p, .prose .stay-card__points li { max-width: none; }
+.prose .stay-cards__checked, .prose .stay-cards__note { text-align: left; margin-left: 0; }
+.prose a.stay-card__cta, .prose a.stay-card__cta:hover, .prose a.stay-card__cta:focus-visible { color: var(--on-accent); text-decoration: none; }
+/* Full-width card button that wraps instead of overflowing a narrow card (Marina 2026-10-30). */
+.stay-card__cta { white-space: normal; text-align: center; max-width: 100%; width: 100%; justify-content: center; }
 /* ── end where-to-stay ── */
+
+/* Links inside a dark table header (a markdown table whose header row names a
+   tour via gyg-link) ink --accent-on-dark: the body link colour measured 3.13:1
+   on the --deep-canal thead (reported 2026-11-07; provenance in the kit memory, not
+   here: this file ships in public/, so a site name in it reads as a leak). */
+.prose thead a,
+.prose th a { color: var(--accent-on-dark); }
+
+/* ── What you'll see on the day (partials/see-highlights.html) ───────────────
+   Flat cards: square, hairline border, no elevation; photo on top, time-at-stop tag on
+   the photo, sight name in the display face, local name in the sub-heading voice. */
+.see-section { background: var(--amber-warm); }
+/* auto-fit, not a viewport query: the rome designs render this inside a narrow article column. */
+.see-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: var(--space-6); }
+.see-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--hairline); border-radius: 0; box-shadow: none; }
+.see-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--canal-light); }
+.see-media img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0; }
+.see-time {
+  position: absolute; left: 0; bottom: 0; padding: 6px 12px;
+  background: var(--gold); color: var(--on-accent);
+  font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+}
+.see-body { display: flex; flex-direction: column; flex: 1; padding: var(--space-6); }
+.see-name { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--deep-canal); line-height: 1.2; margin: 0; }
+.see-num { color: var(--gold-text); margin-right: .15em; }
+.see-fact-label { font-weight: 700; color: var(--gold-text); }
+.see-local {
+  margin: 6px 0 var(--space-4); font-family: var(--font-body); font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold-text);
+}
+.see-text { margin: 0 0 var(--space-4); color: var(--slate); font-size: 0.975rem; line-height: 1.65; flex: 1; }
+.see-fact { margin: 0; padding-top: var(--space-3); border-top: 2px solid var(--gold-decor); font-size: 0.875rem; font-weight: 600; color: var(--charcoal); line-height: 1.45; }
+.see-cta { text-align: center; margin-top: var(--space-8); }
+
+/* ── How the day runs (partials/day-plan.html) ──────────────────────────────
+   Summary tiles, then numbered stops on a connector line, with a sticky packing list
+   beside them on desktop. Flat: square, hairline borders, no elevation. */
+.plan-section { background: var(--marble-white); }
+.plan-summary {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px;
+  max-width: 960px; margin: 0 auto var(--space-10); padding: 0; list-style: none;
+  background: var(--hairline); border: 1px solid var(--hairline);
+}
+@media (min-width: 760px) { .plan-summary { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.plan-summary-item { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: var(--space-5) var(--space-3); background: var(--white); text-align: center; }
+.plan-summary-metric { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--deep-canal); line-height: 1.1; }
+.plan-summary-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--slate); }
+/* Container query, not a viewport query: two columns only when the SECTION is wide enough
+   (inside a rome article column it stays one column at any viewport). */
+.plan-section .container { container-type: inline-size; }
+.plan-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); max-width: 1040px; margin: 0 auto; }
+@container (min-width: 900px) { .plan-layout { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; } }
+.plan-list { list-style: none; margin: 0; padding: 0; }
+.plan-stop { position: relative; display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: var(--space-4); padding-bottom: var(--space-6); }
+.plan-stop::before { content: ""; position: absolute; left: 17px; top: 36px; bottom: 0; width: 2px; background: var(--gold-decor); opacity: .55; }
+.plan-stop:last-child::before { display: none; }
+.plan-num {
+  width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;
+  background: var(--gold); color: var(--on-accent); font-weight: 700; font-size: 0.95rem; border-radius: 0;
+}
+.plan-content { padding-top: 4px; }
+.plan-time { margin: 0 0 2px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold-text); }
+.plan-stay { margin-left: var(--space-3); padding-left: var(--space-3); border-left: 1px solid var(--silver); color: var(--slate); }
+.plan-title { margin: 0 0 var(--space-2); font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--deep-canal); line-height: 1.25; }
+.plan-body { margin: 0 0 var(--space-3); color: var(--slate); line-height: 1.65; }
+.plan-tip { margin: 0; padding: var(--space-3) var(--space-4); background: var(--white); border-left: 3px solid var(--gold-decor); font-size: 0.925rem; color: var(--charcoal); line-height: 1.55; }
+.plan-tip-label { font-weight: 700; color: var(--deep-canal); }
+.plan-pack { background: var(--white); border: 1px solid var(--hairline); border-top: 3px solid var(--terracotta-decor); padding: var(--space-6); }
+@container (min-width: 900px) { .plan-pack { position: sticky; top: 84px; } }
+.plan-pack-title { margin: 0 0 var(--space-4); font-family: var(--font-body); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold-text); }
+.plan-pack-list { list-style: none; margin: 0 0 var(--space-6); padding: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+.plan-pack-list li { position: relative; padding-left: 24px; color: var(--charcoal); line-height: 1.5; }
+.plan-pack-list li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 10px; height: 6px; border-left: 2px solid var(--gold-decor); border-bottom: 2px solid var(--gold-decor); transform: rotate(-45deg); }
+.plan-pack-btn { display: block; text-align: center; white-space: normal; } /* a long CTA wraps inside the 300px aside (franzjosefhelicopterflights 2026-11-17) */
+
+/* ── Getting there + decision blocks (mitaivillage.com 2026-11-17) ── */
+.getting-there-section { background: var(--amber-warm); }
+.getting-there-grid { display: grid; gap: var(--space-8); align-items: start; }
+@media (min-width: 900px) { .getting-there-grid { grid-template-columns: 1fr; } }
+.getting-there-address { font-style: normal; font-size: 1.1rem; line-height: 1.6; padding: var(--space-5); background: var(--white); border: 1px solid var(--silver); border-radius: 0; margin-bottom: var(--space-6); }
+.getting-there-list { margin: 0 0 var(--space-6); }
+.getting-there-place { margin-bottom: var(--space-6); }
+.getting-there-place .getting-there-address { margin-bottom: var(--space-4); }
+.getting-there-place .getting-there-actions { margin: 0; }
+@media (min-width: 900px) {
+  .getting-there-info { display: grid; grid-template-columns: 1fr 2fr; gap: var(--space-6); align-items: start; }
+  .getting-there-info > .getting-there-place, .getting-there-info > .arrival-grid { margin-bottom: 0; grid-column: 1 / -1; } /* address row and the pickup / get-there-yourself cards span the FULL width (Marina 2026-11-18, halongbay-overnight-cruise.com: "these two columns should span full width") */
+  .getting-there-info > .getting-there-list, .getting-there-info > .getting-there-note { grid-column: 1 / -1; margin-top: 0; }
+  .getting-there-info > .getting-there-list { display: grid; grid-template-columns: 1fr 2fr; gap: 0 var(--space-6); }
+  .getting-there-info > .getting-there-list dt { grid-column: 1; margin-top: var(--space-2); }
+  .getting-there-info > .getting-there-list dd { grid-column: 2; margin-top: var(--space-2); }
+}
+/* Address card and "Open in Google Maps" in ONE row, the card taking the width (Marina 2026-11-18,
+   fujihakonetour.com: "put this card and button in one row, make the card wider"). Wraps on phones. */
+.getting-there-place { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-6); }
+.getting-there-place .getting-there-address { flex: 0 1 auto; max-width: 100%; margin-bottom: 0; } /* sized to its text, not stretched (Marina 2026-11-18, abeltasmankayaktour.com: "this card width shouldn't be much wider than the actual content width") */
+.getting-there-place .getting-there-actions { flex: none; margin: 0; }
+@media (min-width: 900px) { .getting-there-info > .getting-there-place { grid-column: 1 / -1; } }
+.getting-there-list dt { font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .85rem; color: var(--gold-text); margin-top: var(--space-4); }
+.getting-there-list dd { margin: var(--space-1) 0 0; color: var(--charcoal); }
+.getting-there-list dd p { margin: 0; }
+.getting-there-note { font-size: .95rem; color: var(--slate); }
+.getting-there-map-wrap { margin: 0 0 var(--space-8); }
+.getting-there-map { width: 100%; height: 420px; background: var(--canal-light); border: 1px solid var(--silver); border-radius: 0; }
+.getting-there-caption { font-size: .9rem; color: var(--slate); margin-top: var(--space-2); }
+.getting-there-caption a { color: var(--canal-teal); }
+body .getting-there-map .leaflet-tooltip { font-family: var(--font-body); font-weight: 700; color: var(--charcoal); border-radius: 0; box-shadow: none; border: 1px solid var(--charcoal); }
+body .getting-there-map .leaflet-bar, body .getting-there-map .leaflet-bar a { border-radius: 0; box-shadow: none; }
+body .getting-there-map .leaflet-bar { border: 1px solid var(--silver); }
+body .getting-there-map.leaflet-touch .leaflet-bar a:first-child, body .getting-there-map.leaflet-touch .leaflet-bar a:last-child, body .getting-there-map .leaflet-bar a:first-child, body .getting-there-map .leaflet-bar a:last-child { border-radius: 0; }
+
+/* ── Decision blocks (Marina 2026-11-17, mitaivillage.com): caveats, Book it / Skip it,
+      duration chart, pickup vs drive cards, month strip. Flat: radius 0, no shadow. ── */
+.caveats-section { background: var(--white); }
+.caveats-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-5); counter-reset: cav; }
+/* One card under another (Marina 2026-11-18, fujihakonetour.com). This is the ROME design's layout and the
+   scaffold default. The FLAT design overrides it to three in a row in its overlay section 17
+   (hugo-site-factory-flat, copenhagenamusementpark.com 2026-11-18). Change neither toward the other. */
+.caveats-grid { grid-template-columns: 1fr; max-width: 820px; margin-inline: auto; }
+.caveat-card { counter-increment: cav; position: relative; padding: var(--space-6) var(--space-5) var(--space-5); background: var(--marble-white); border: 1px solid var(--silver); border-top: 4px solid var(--dutch-orange); border-radius: 0; box-shadow: none; }
+.caveat-title { font-family: var(--font-display); font-size: 1.2rem; line-height: 1.3; color: var(--charcoal); margin: 0 0 var(--space-2); }
+.caveat-title::before { content: counter(cav) ". "; color: var(--dutch-orange); }
+.caveat-body { margin: 0 0 var(--space-3); color: var(--charcoal); }
+.caveat-tip { margin: 0 0 var(--space-3); padding: var(--space-3); background: var(--canal-light); color: var(--charcoal); border-radius: 0; }
+.caveat-tip-label { display: block; font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .8rem; color: var(--gold-text); margin-bottom: var(--space-1); }
+.caveat-source { margin: 0; font-size: .85rem; color: var(--slate); }
+.caveats-note { max-width: 760px; margin: var(--space-6) auto 0; text-align: center; font-size: .9rem; color: var(--slate); }
+
+.fit-section { background: var(--marble-white); }  /* buyer order: sits after the CTA band, before the cream comparison */
+/* minmax(0, 1fr), not an implicit track: an implicit track sizes to its longest unbreakable run, so a long
+   link pushed both columns 20px past a 320px viewport (predjamacastletour.com 2026-11-18). */
+.fit-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+.fit-col { min-width: 0; overflow-wrap: anywhere; }
+@media (min-width: 860px) { .fit-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.fit-col { padding: var(--space-6); background: var(--white); border: 1px solid var(--silver); border-radius: 0; box-shadow: none; }
+.fit-book { border-top: 4px solid var(--gold); }
+.fit-skip { border-top: 4px solid var(--dutch-orange); }
+.fit-label { font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: 1rem; margin: 0 0 var(--space-4); color: var(--charcoal); }
+.fit-book .fit-mark { color: var(--gold-text); }
+.fit-skip .fit-mark { color: var(--dutch-orange); }
+.fit-list { list-style: none; margin: 0 0 var(--space-5); padding: 0; }
+.fit-list li { padding: var(--space-3) 0; border-bottom: 1px solid var(--silver); color: var(--charcoal); }
+.fit-list li:last-child { border-bottom: 0; }
+.fit-list li p { display: inline; margin: 0; }
+/* No nowrap: a long label ("Visit the Avatar Mountains on your own →") scrolled the page sideways at 320px
+   (copenhagenamusementpark.com 2026-11-18, recurred avatarmountainschina.com 2026-11-19: 357 > 320). */
+.fit-alt { display: inline-block; max-width: 100%; margin-top: var(--space-1); font-weight: 700; color: var(--canal-teal); white-space: normal; }
+.fit-cta { display: flex; width: fit-content; margin: var(--space-2) auto 0; } /* centred under the list (Marina 2026-11-18, abeltasmankayaktour.com) */
+
+.duration-section { background: var(--mist); padding-top: 0; }
+.duration-chart { max-width: 900px; margin: 0 auto; padding: var(--space-6); background: var(--white); border: 1px solid var(--silver); border-radius: 0; }
+.duration-title { font-family: var(--font-display); font-size: 1.35rem; margin: 0 0 var(--space-1); color: var(--charcoal); }
+.duration-subtitle { margin: 0 0 var(--space-5); color: var(--slate); }
+.duration-list { list-style: none; margin: 0; padding: 0; }
+.duration-row { display: grid; grid-template-columns: 1fr; gap: var(--space-1) var(--space-4); padding: var(--space-3) 0; border-bottom: 1px solid var(--silver); align-items: center; }
+.duration-row:last-child { border-bottom: 0; }
+@media (min-width: 760px) { .duration-row { grid-template-columns: 220px 1fr 200px; } }
+.duration-label a { color: var(--charcoal); font-weight: 600; }
+/* Product names link to their GYG/Viator listing (offer-link.html, Marina 2026-11-18): underlined so
+   they read as links; on the dark comparison head they inherit the head's colour. */
+.offer-link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.offer-link:hover { text-decoration-thickness: 2px; }
+.comparison-table thead .offer-link { color: inherit; }
+.offer-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.duration-track { display: flex; height: 18px; background: var(--canal-light); border-radius: 0; }
+.duration-bar { display: block; height: 100%; background: var(--gold); border-radius: 0; }
+.duration-more { display: block; height: 100%; background: repeating-linear-gradient(90deg, var(--gold) 0 4px, transparent 4px 8px); }
+.duration-value { font-weight: 700; color: var(--charcoal); font-size: .95rem; }
+.duration-pickup { display: block; font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; }
+.pickup-included { color: var(--gold-text); }
+.pickup-optional { color: var(--canal-teal); }
+.pickup-none { color: var(--slate); }
+.duration-footnote { margin: var(--space-4) 0 0; font-size: .95rem; color: var(--slate); }
+.duration-footnote p { margin: 0; }
+.duration-footnote a { color: var(--canal-teal); }
+
+.arrival-grid { display: grid; gap: var(--space-4); margin-bottom: var(--space-6); }
+@media (min-width: 560px) { .arrival-grid { grid-template-columns: 1fr 1fr; } }
+.arrival-card { padding: var(--space-5); background: var(--white); border: 1px solid var(--silver); border-top: 4px solid var(--canal-teal); border-radius: 0; box-shadow: none; }
+.arrival-title { font-family: var(--font-display); font-size: 1.15rem; margin: 0 0 var(--space-2); color: var(--charcoal); }
+.arrival-best { margin: 0 0 var(--space-3); color: var(--charcoal); }
+.arrival-best span { font-weight: 700; color: var(--gold-text); }
+.arrival-points { margin: 0; padding-left: 1.1em; list-style: disc; color: var(--charcoal); font-size: .95rem; }
+.arrival-points li { margin-bottom: var(--space-2); }
+
+.month-strip { margin: var(--space-8) 0; }
+.prose .month-grid, .month-grid { padding-left: 0; }
+.month-strip-subtitle { color: var(--slate); }
+.month-grid { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--silver); border: 1px solid var(--silver); }
+@media (min-width: 560px) { .month-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .month-grid { grid-template-columns: repeat(4, 1fr); } }
+.prose .month-grid li, .month-cell { margin: 0; padding: var(--space-3); background: var(--white); list-style: none; }
+.prose .month-grid li::before, .prose .month-grid li::marker { content: none; }
+.month-cell p { margin: 0; }
+.month-name { font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--gold-text); font-size: .85rem; }
+.month-temp { font-size: 1.05rem; color: var(--charcoal); }
+.month-high { font-weight: 700; font-size: 1.35rem; }
+.month-low { color: var(--slate); font-size: .9rem; }
+.month-cell .month-busy-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--slate); margin-top: var(--space-2); }
+.month-busy { display: block; height: 8px; background: var(--canal-light); margin: 2px 0 var(--space-2); }
+.month-busy span { display: block; height: 100%; background: var(--dutch-orange); }
+.month-meta { font-size: .8rem; color: var(--slate); }
+.month-cell .month-line { font-size: .9rem; color: var(--charcoal); margin-top: var(--space-2); line-height: 1.45; }
+.month-legend, .month-sources { font-size: .85rem; color: var(--slate); margin-top: var(--space-3); }
+
+/* ── Not included: second list inside the What's Included column (Marina 2026-12-02, undergroundriverphilippines.com) ── */
+.highlights-col-title--sub { margin-top: var(--space-6); }
+.highlight-x { color: var(--stone); }
 
 /* ── Single-weight display faces ──────────────────────────────────────────────
    READ THIS BEFORE CHANGING A DISPLAY FONT.
@@ -3778,82 +3396,669 @@ body { line-height: 1.75; }
   font-synthesis-weight: none;
 }
 
-/* Inline GYG auto widget inside guide prose (gyg-experiences shortcode). */
-.gyg-inline-widget { margin-block: var(--space-6); }
-.section--slim { padding-block: var(--space-6); }
-.prose li > input[type="checkbox"] { display: none; }
+/* ── EXPLORE-HUB BALANCED SPLIT (explore-hub.html) ────────────────────────────
+   When one of the hub's two columns is much longer, the partial splits it into
+   two halves, so the grid has THREE children. Three even columns at >= 900px;
+   below that one column, because the base .highlights-grid goes two-up at 768px
+   and three cards there would wrap two-plus-one. The second half has no heading:
+   a hidden spacer the height of a column title keeps the lists aligned, and
+   when stacked the continuation joins the card above it instead of reading as a
+   headless card. A hub with two balanced columns is untouched.
+   Same rule as hugo-site-factory-flat overlay section 12 -- change both.
+   (Marina, materasassitour.com 2026-10-22.)                                     */
+.explore-col-spacer { visibility: hidden; }
+@media (min-width: 900px) {
+  .explore-grid:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-8); max-width: 1140px; }
+}
+@media (max-width: 899px) {
+  .explore-grid:has(> :nth-child(3)) { grid-template-columns: minmax(0, 1fr); }
+  .explore-col--cont { margin-top: calc(-1 * var(--space-8)); border-top: 0; padding-top: 0;
+                       border-top-left-radius: 0; border-top-right-radius: 0; }
+  .explore-grid > .highlights-col:has(+ .explore-col--cont) { border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+                       border-bottom: 0; padding-bottom: var(--space-4); box-shadow: none; }
+  .explore-col-spacer { display: none; }
+}
+/* ── end explore-hub balanced split ── */
 
-/* -- 16. GALLERY: FULL-BLEED STRIP, ARROWS AT THE PAGE EDGES ------------------
-   (berninatraintour.com 2026-11-12) --
-   Marina: arrows at the edges of the page, strip full width with the first photo
-   flush to the left edge like the last one runs off the right. Arrows are centred
-   on the PHOTO (3:2, so height = card width / 1.5), not on photo + caption, and
-   carry a dark square backing so they read over any frame. Placed last so it
-   beats the base and flat-overlay rules. `.gallery-section` raises specificity
-   so it wins over the base rule and over sections 9/11 wherever it sits.
-   apply-design step 9 installs it, plus the main.js end-state, on older sites. */
-.gallery-scroll {
-  padding-left: 0;
-  padding-right: 0;
-  scroll-padding-left: 0;
-  scroll-padding-right: 0;
-}
-.gallery-section .gallery-arrow {
-  position: absolute;
-  z-index: 3;
-  top: calc(var(--space-2) + min(78vw, 480px) / 3);
-  transform: translateY(-50%);
-  display: flex;
-  width: 44px;
-  height: 44px;
-  border-radius: 0;
-  box-shadow: none;
-  border: 1px solid rgba(255,255,255,0.35);
-  background: var(--deep-canal);
-  color: var(--white);
-  transition: background var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast);
-}
-@media (min-width: 720px)  { .gallery-section .gallery-arrow { top: calc(var(--space-2) + min(44vw, 480px) / 3); } }
-@media (min-width: 1080px) { .gallery-section .gallery-arrow { top: calc(var(--space-2) + min(29vw, 480px) / 3); } }
-.gallery-section .gallery-arrow--prev { left: var(--space-3); right: auto; }
-.gallery-section .gallery-arrow--next { right: var(--space-3); left: auto; }
-.gallery-section .gallery-arrow:hover:not(:disabled),
-.gallery-section .gallery-arrow:focus-visible {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--on-accent);
-}
-.gallery-section .gallery-arrow:disabled { opacity: 0; pointer-events: none; }
+/* Card 'Good to know' line (offers JSON cardNote): one verified booking fact per card.
+   riorainforesttour.com 2026-11-13. */
+.experience-note { font-size: 0.875rem; line-height: 1.45; color: var(--slate); margin: 0 0 var(--space-3, 0.75rem); }
+.experience-note-label { font-weight: 700; color: var(--canal-teal); }
 
-/* == Readability rules (Marina 2026-12-02) ================================
-   1. Table top row: neighbouring header cells get a slightly different shade
-      (overlay on the site's own header colour, so text contrast is kept).
-   2. FAQ list: even padding inside every row, and every other row a slightly
-      different background. */
-table thead tr:first-child > th:nth-child(even),
-table > tbody:first-child > tr:first-child > th:nth-child(even) {
-  background-image: linear-gradient(rgba(0,0,0,.08), rgba(0,0,0,.08));
-}
-.faq-section .section-header { margin-bottom: 28px; }
-.faq-list { border: 1px solid #dfe3e2; gap: 0; }
-.faq-item, .faq-item:first-child { border: 0; border-bottom: 1px solid #dfe3e2; border-radius: 0; margin: 0; }
-.faq-item:last-child { border-bottom: 0; }
-.faq-item:nth-child(odd) .faq-question, .faq-item:nth-child(odd) .faq-answer { background: #ffffff; }
-.faq-item:nth-child(even) .faq-question, .faq-item:nth-child(even) .faq-answer { background: #f2f5f4; }
-.faq-question, .faq-question:hover { background-image: none; padding: 18px 22px; margin: 0; line-height: 1.45; }
-.faq-question:hover { filter: brightness(0.98); }
-.faq-answer-inner { padding: 0 22px 20px; }
-.faq-answer-inner p:last-child { margin-bottom: 0; }
+/* When the prices in a table/chart were checked (prices-checked.html, 2026-11-18 conversion audit). */
+.prices-checked { margin: var(--space-3) 0 0; font-size: 0.8125rem; color: var(--slate); line-height: 1.45; }
+.comparison-section .prices-checked { text-align: center; }
+/* Meeting-point map on tour pages (meeting-map.html): reuses .getting-there-map, shorter. */
+.meeting-map-wrap { margin: var(--space-4) 0 0; }
+.getting-there-map.meeting-map { height: 300px; }
+/* Tour pages are dark: caption takes the section text colour, links the on-dark accent. */
+.meeting-map-wrap .getting-there-caption { color: inherit; opacity: .9; }
+.meeting-map-wrap .getting-there-caption a { color: var(--accent-on-dark); }
+/* EXPLORE-HUB THREE-COLUMN BALANCE (Marina 2026-11-18): the second list in a stacked column. */
+.explore-col-title--next { margin-top: var(--space-8); }
+
+/* -- HERO TITLE SECOND LINE (owner rule O27, copenhagenamusementpark.com 2026-11-18) --
+   A "Search phrase: Named attractions" H1 renders the part after the colon as a smaller second line;
+   the colon is visually hidden but kept for search and screen readers. */
+.hero-title-sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hero-title-sub { display: block; font-size: 0.5em; letter-spacing: 0.06em; line-height: 1.25; margin-top: var(--space-1); }
+
+/* Live tile in the trust band (hero-live-info tile variant, abeltasmankayaktour.com 2026-11-18). */
+.trust-item.cond-item .cond-sub { display: block; margin-top: 2px; font-size: 0.75rem; opacity: .85; text-transform: none; letter-spacing: 0; }
+
+/* Option ladder under "What's Included" (O64, 2026-11-21, pisasienasangimignanotour.com) */
+.option-ladder { max-width: 820px; margin: 0 auto var(--space-8); }
+.option-ladder table { margin-top: 0; }
+.option-ladder tbody th { padding: var(--space-3) var(--space-4); text-align: left; font-weight: 600; color: var(--charcoal); border-bottom: 1px solid var(--silver); white-space: nowrap; }
+.option-ladder td:last-child { white-space: nowrap; }
+
+/* Tour links inside plain-string copy (tour-links.html, owner rule O124, 2026-11-28): same colour as the text, underlined
+   so they read as links over the hero photo and in the booking section. */
+.hero-subtitle a, .section-subtitle a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.hero-subtitle a:hover, .section-subtitle a:hover { text-decoration-thickness: 2px; }
+
+/* Prose tables (Marina 2026-12-02, penedeswineries.com): header text colour is ALWAYS set in
+   the same rule as the header background, so a later repaint of th cannot leave white text on
+   a pale fill. Slightly more visual: accent rule under the header, bold label column (32% on
+   two-column "detail / what to know" tables), soft zebra rows. */
+.prose thead th{background:var(--deep-canal);color:var(--white);text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;font-weight:700;border-bottom:3px solid var(--canal-teal)}
+.prose table{border:1px solid var(--silver)}
+.prose tbody tr:nth-child(even) td{background:var(--tint-surface-soft)}
+.prose tbody td:first-child{font-weight:600;color:var(--deep-canal)}
+.prose tbody td:first-child:nth-last-child(2){width:32%}
+
+/* ── Comparison table: columns never squeeze, the table slides instead (owner 2026-12-11) ──
+   Every tour column keeps a minimum width (12rem) so buttons and headings stay readable; when
+   label column + columns exceed the container the wrapper scrolls sideways, the row labels stay
+   pinned on the left, and a hint appears (js/main.js adds .is-scrollable). --cmp-cols = number of
+   tour columns, set inline by partials/comparison.html. */
+.comparison-table { table-layout: fixed; width: 100%; min-width: calc(8rem + var(--cmp-cols, 3) * 12rem); overflow: visible; }
+.comparison-label-col, .comparison-row-label { width: 8rem; min-width: 8rem; position: sticky; left: 0; z-index: 2; padding-inline: var(--space-3); }
+.comparison-row-label { background: var(--white); border-right: 1px solid var(--hairline); }
+.comparison-table thead .comparison-label-col { background: var(--deep-canal); }
+.comparison-col, .comparison-cell { padding-inline: var(--space-3); }
+.comparison-btn { width: 100%; max-width: none; white-space: nowrap; padding-inline: var(--space-2); }
+.comparison-wrapper { scrollbar-color: var(--gold) var(--mist); }
+.comparison-wrapper:focus-visible { outline: 2px solid var(--canal-teal); outline-offset: 2px; }
+.comparison-scroll-hint { margin: var(--space-2) 0 0; text-align: center; font-size: 0.8125rem; color: var(--stone); }
+.comparison-scroll-hint[hidden] { display: none; }
 @media (max-width: 600px) {
-  .faq-question { padding: 16px 16px; }
-  .faq-answer-inner { padding: 0 16px 18px; }
+  .comparison-table { min-width: calc(6.5rem + var(--cmp-cols, 3) * 12rem); }
+  .comparison-label-col, .comparison-row-label { width: 6.5rem; min-width: 6.5rem; font-size: 0.8125rem; }
 }
 
-/* Prose tables (owner 2026-12-02): white header text on the dark --deep-canal
-   header (#FFFFFF on #0D1B2A ~17:1), a gold rule under the header, a bold
-   label column and soft zebra rows in the warm site palette. */
-.prose table{border:1px solid var(--silver);background:#fff}
-.prose thead th{background:var(--deep-canal);color:#fff;border-bottom:3px solid var(--gold)}
-.prose tbody tr:nth-child(even) td{background:var(--marble-white)}
-.prose tbody td:first-child{font-weight:600;color:var(--charcoal)}
-.prose tbody tr:hover td{background:var(--tint-surface-soft)}
+/* Dated service notice (partials/service-notice.html, data/service_notice.yaml; owner 2026-12-12). Design
+   overlays (cards, flat, rome) may restyle it. */
+.service-notice { margin: var(--space-6, 1.5rem) 0 0; }
+.service-notice .container > p { margin: 0; padding: 1rem 1.25rem; background: var(--canal-light, #f3efe6);
+  border-left: 4px solid var(--gold, #8a5a00); color: var(--charcoal, #222); font-size: 0.95rem; line-height: 1.55; }
+.service-notice a { color: inherit; text-decoration: underline; }
+
+/* Second price in the sticky bar (params.priceAlt, homepage only; owner 2026-12-12). */
+.sticky-price-alt { font-weight: 600; margin-left: 4px; white-space: nowrap; }
+@media (max-width: 480px) { .sticky-cta-price { flex-wrap: wrap; align-items: baseline; row-gap: 0; } .sticky-price-per { white-space: nowrap; } .sticky-price-alt { flex-basis: 100%; margin-left: 0; font-size: 0.8125rem; } .sticky-price-sep { display: none; } }
+
+/* Guide tables on phones: tighter cells so every column fits; if one still runs over, main.js adds a hint. */
+@media (max-width: 600px) {
+  .prose th, .prose td { padding: var(--space-3) 5px; }
+  .prose th:first-child, .prose td:first-child { padding-left: 8px; }
+  .prose table { font-size: 0.8125rem; }
+  .prose th { font-size: 0.6875rem; letter-spacing: 0; }
+}
+.table-scroll-hint { margin: calc(-1 * var(--space-4)) 0 var(--space-6); font-size: 0.8125rem; color: var(--stone); }
+.table-scroll-hint[hidden] { display: none; }
+
+/* Breadcrumb on landing pages: below the hero, because the header here is see-through over the photo. The cards
+   design has a solid header, so its apply-design.py moves it above the framed hero. */
+.breadcrumb--landing { margin: 0; }
+
+/* Two cards side by side (Marina 2026-12-19): keep them card-sized, centred. */
+#experiences .experiences-grid--pair { max-width: 880px; margin-inline: auto; }
+
+/* ══════════════════════════════════════════════════════════════
+   CARDS DESIGN OVERLAY  (hugo-site-factory-cards)
+   White page, no colour bands, one sans family, rounded white
+   cards with a soft shadow, left-aligned section headings, a
+   white sticky header, a framed photo hero and a dark blue footer.
+   Token-only: colours come from :root, never a literal here.
+   ══════════════════════════════════════════════════════════════ */
+
+/* §1 tokens ---------------------------------------------------- */
+:root {
+  --card-radius:  12px;
+  --frame-radius: 16px;
+  --btn-radius:   8px;
+  --card-line:    color-mix(in srgb, var(--deep-canal) 10%, transparent);
+  --card-shadow:  0 1px 2px color-mix(in srgb, var(--deep-canal) 6%, transparent),
+                  0 8px 24px color-mix(in srgb, var(--deep-canal) 8%, transparent);
+  --card-shadow-hover: 0 2px 4px color-mix(in srgb, var(--deep-canal) 8%, transparent),
+                  0 14px 32px color-mix(in srgb, var(--deep-canal) 12%, transparent);
+  --header-h:     64px;
+  --rounded-lg:   var(--card-radius);
+  --rounded-xl:   var(--frame-radius);
+  --rounded-md:   var(--btn-radius);
+}
+
+/* §2 page + section surfaces: all white, separated by space ---- */
+body { background: var(--white); }
+.trust-band, .booking-section, .comparison-section, .experiences-section,
+.how-it-works, .reviews-section, .faq-section, .highlights-section, .editorial-section,
+.see-section, .plan-section, .getting-there-section, .caveats-section,
+.fit-section, .gallery-section, .picks-section,
+.plan-cards-section, .explore-section, .alt-tours-section, .stay-section {
+  background: var(--white);
+}
+.section { padding-block: var(--space-10); }
+@media (min-width: 1024px) { .section { padding-block: var(--space-12); } }
+
+/* §3 headings: one family, left-aligned, medium weight --------- */
+.section-header { text-align: left; margin-bottom: var(--space-6); }
+.section-overline { display: none; }
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.25;
+  color: var(--deep-canal);
+}
+.section-subtitle { margin-inline: 0; max-width: 720px; font-size: 1.0625rem; line-height: 1.65; }
+h1, h2, h3, h4 { letter-spacing: -0.005em; }
+
+/* §4 buttons: flat fill, 8px corners, no glow ------------------ */
+.btn-primary, .btn-secondary, .btn-secondary-dark, .btn-outline {
+  border-radius: var(--btn-radius);
+  box-shadow: none;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+.btn-primary { background: var(--gold); color: var(--on-accent); }
+.btn-primary:hover { background: var(--gold-dark); box-shadow: none; transform: none; }
+
+/* §5 header: white, sticky, hairline --------------------------- */
+.site-header, .site-header.scrolled, .site-header--solid {
+  background: var(--white);
+  box-shadow: none;
+  border-bottom: 1px solid var(--card-line);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  padding-block: var(--space-3);
+}
+.site-header.header-hidden { transform: none; }
+.logo-icon { display: none; }
+.logo-primary { color: var(--deep-canal); font-weight: 700; font-size: 1.125rem; letter-spacing: 0; text-transform: none; }
+.logo-tagline { color: var(--stone); letter-spacing: 0.08em; }
+.nav-link { color: var(--slate); font-size: 1rem; font-weight: 500; }
+.nav-link:hover { color: var(--deep-canal); background: var(--tint-surface-soft); }
+.hamburger-line { background: var(--deep-canal); }
+.hamburger:hover { background: var(--tint-surface-soft); }
+
+/* §6 hero: a framed photo inside the content width ------------- */
+.hero {
+  min-height: 0;
+  width: min(1200px, calc(100% - 2 * var(--space-5)));
+  margin: calc(var(--header-h) + var(--space-6)) auto 0;
+  border-radius: var(--frame-radius);
+  overflow: hidden;
+}
+.hero-content { padding-top: var(--space-10); padding-bottom: var(--space-10); }
+@media (min-width: 1024px) { .hero-content { padding: var(--space-16) var(--space-12); } }
+.hero-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.875rem, 4vw, 3rem); text-shadow: none; margin-bottom: var(--space-4); }
+.hero-subtitle { max-width: 640px; font-size: clamp(1rem, 1.5vw, 1.125rem); margin-bottom: var(--space-6); }
+.hero-overline { letter-spacing: 0.12em; margin-bottom: var(--space-3); }
+.hero-scroll-indicator { display: none; }
+.hero-price-badge { border-radius: var(--card-radius); }
+.hero-actions .btn-secondary { background: var(--white); color: var(--deep-canal); border-color: var(--white); }
+/* Hover / tap / keyboard states keep dark ink on a LIGHT fill (owner 2026-12-12, neworleansjazzdinnercruise.com:
+   "Compare Cruises" unreadable when clicked). The parent's `.hero .btn-secondary:hover` (0,3,0) beat the rule
+   above and turned the fill near-black under --deep-canal text; phones keep :hover after a tap. Same specificity,
+   later in the file, so these win. */
+.hero-actions .btn-secondary:hover,
+.hero-actions .btn-secondary:active,
+.hero-actions .btn-secondary:focus,
+.hero-actions .btn-secondary:focus-visible { background: var(--canal-light); color: var(--deep-canal); border-color: var(--canal-light); }
+@media (min-width: 640px) { .hero-actions { flex-direction: row; max-width: none; width: auto; } }
+
+/* §7 cards: white, rounded, soft shadow ------------------------ */
+.experience-card, .review-card, .see-card, .step-card, .stay-card, .caveat-card,
+.fit-card, .hub-col, .pick-card, .plan-card, .highlights-card, .getting-card,
+.guide-card, .related-tour-card, .faq-contact, .booking-card, .itinerary-card {
+  background: var(--white);
+  border: 1px solid var(--card-line);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+.experience-card:hover, .guide-card:hover, .related-tour-card:hover, .pick-card:hover, .plan-card:hover {
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-2px);
+}
+.experience-footer { background: var(--white); border-top: 1px solid var(--card-line); }
+.experience-badge, .comparison-badge, .tour-badge, .hero-badge { border-radius: 6px; }
+
+/* §8 gallery: white strip instead of the dark theatre ---------- */
+.gallery-section .section-title { color: var(--deep-canal); }
+.gallery-section .section-subtitle { color: var(--slate); }
+.gallery-wrapper::after { background: linear-gradient(90deg, color-mix(in srgb, var(--white) 0%, transparent) 0%, var(--white) 100%); }
+.gallery-item { box-shadow: var(--card-shadow); border-radius: var(--card-radius); border: 1px solid var(--card-line); background: var(--white); }
+.gallery-caption { color: var(--slate); background: var(--white); }
+.gallery-scroll { scrollbar-color: var(--gold) var(--mist); }
+.gallery-scroll::-webkit-scrollbar-track { background: var(--mist); }
+.gallery-arrow { border: 1px solid var(--card-line); }
+
+/* §9 closing CTA: a tinted rounded panel, not a dark band ------ */
+.cta-band { background: var(--white); padding-block: var(--space-10); }
+.cta-band-inner {
+  max-width: 1200px;
+  width: calc(100% - 2 * var(--space-5));
+  background: var(--mist);
+  border-radius: var(--frame-radius);
+  padding: var(--space-10) var(--space-6);
+}
+.cta-title { font-family: var(--font-display); font-weight: 600; color: var(--deep-canal); }
+.cta-body { color: var(--slate); max-width: 640px; margin-inline: auto; }
+.cta-band .section-overline { color: var(--gold-text); }
+
+/* §10 FAQ: hairline rows --------------------------------------- */
+.faq-item { background: var(--white); border: 0; border-bottom: 1px solid var(--card-line); border-radius: 0; box-shadow: none; }
+.faq-item:hover { box-shadow: none; transform: none; }
+.faq-question { font-weight: 600; font-size: 1.0625rem; color: var(--deep-canal); padding-inline: 0 36px; }
+.faq-answer-inner { padding-inline: 0; }
+
+/* §11 footer: dark blue (--gold; bottom band --gold-dark), light text ------------- */
+.site-footer { background: var(--gold); color: var(--canal-light); padding-top: var(--space-12); }
+.footer-grid { border-bottom: 0; }
+.footer-logo, .footer-logo-text { color: #FFFFFF; }
+.footer-logo svg, .footer-logo .logo-icon, .footer-logo-icon { display: none; }
+.footer-brand-desc, .footer-link, .footer-address, .footer-disclosure, .footer-copy, .footer-legal-link, .footer-seo-link, .site-footer p, .site-footer a { color: var(--canal-light); }
+.footer-link:hover, .footer-legal-link:hover, .footer-seo-link:hover, .site-footer a:hover { color: #FFFFFF; text-decoration: underline; }
+.footer-col-title, .footer-seo-title { color: #FFFFFF; letter-spacing: 0.1em; font-size: 0.75rem; }
+.footer-seo-links, .footer-seo, .footer-bottom { border-color: rgba(255,255,255,0.22); }
+/* bottom of the footer (related searches, disclosure, copyright): the palette's darker blue */
+.footer-seo-links, .footer-bottom { background: var(--gold-dark); }
+.footer-seo-links { border-top: 0; margin-top: var(--space-8); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.16); }
+
+/* §12 comparison table: card frame, light head ----------------- */
+.comparison-wrapper { border: 1px solid var(--card-line); border-radius: var(--card-radius); box-shadow: var(--card-shadow); background: var(--white); }
+.comparison-table thead { background: var(--mist); color: var(--deep-canal); }
+.comparison-table thead th { color: var(--deep-canal); }
+
+/* §13 one 1200px column: every section starts on the same left edge */
+.booking-section .container-narrow, .faq-section .container-narrow,
+.reviews-section .container-narrow, .alt-tours-section .container-narrow,
+.editorial-section .container-narrow { max-width: 1200px; }
+.highlights-grid, .plan-summary, .plan-layout, .caveats-grid, .caveats-note,
+.itinerary-header, .itinerary-narrative, .itinerary-list,
+.booking-widget-wrapper, .stay-cards, .stay-map-block, .reviews-disclaimer,
+.stay-cards__checked, .stay-cards__note, .stay-map-lead {
+  margin-inline: 0;
+}
+.highlights-grid, .plan-summary, .plan-layout, .caveats-grid, .stay-cards, .stay-map-block { max-width: none; }
+/* the Viator twin card follows the left-aligned widget panel (its width: provider-viator.css, Marina 2026-12-08) */
+.booking-section .booking-widget-wrapper + .platform-twin-card { margin-inline: 0; }
+.itinerary-header { text-align: left; }
+.editorial-prose, .faq-list { max-width: 860px; }
+.steps-cta, .comparison-cta, .highlights-cta, .see-cta, .review-cta-inner { text-align: left; }
+.reviews-aggregate, .reviews-summary { justify-content: flex-start; }
+
+/* §14 hero: price badge sits at the right foot of the frame on wide screens */
+@media (min-width: 1024px) {
+  .hero-content { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+  .hero-text { max-width: 700px; }
+}
+
+/* §15 picks: the comparable tour cards under the hero ---------- */
+.picks-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-5); margin-bottom: var(--space-3); }
+.picks-head .section-title, .picks-head .section-subtitle { text-align: left; margin-inline: 0; }
+.picks-head .section-subtitle { max-width: 70ch; margin-bottom: 0; }
+.picks-pager { display: flex; align-items: center; gap: var(--space-2); flex-shrink: 0; }
+.picks-pager[hidden] { display: none; }
+@media (max-width: 767px) { .picks-head { flex-direction: column; align-items: stretch; gap: var(--space-3); } .picks-pager { justify-content: flex-end; } }
+.picks-count { font-size: 0.9375rem; font-weight: 600; color: var(--slate); margin-right: var(--space-2); white-space: nowrap; }
+.picks-arrow { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--card-line); background: #FFFFFF; color: var(--deep-canal); cursor: pointer; }
+.picks-arrow:hover:not(:disabled) { border-color: var(--gold); color: var(--gold); }
+.picks-arrow:disabled { opacity: 0.35; cursor: default; }
+.picks-track { display: flex; gap: var(--space-4); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 2px var(--space-3); margin: 0 -2px; }
+.picks-track::-webkit-scrollbar { display: none; }
+.picks-track:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.pick-card { position: relative; flex: 0 0 78%; scroll-snap-align: start; display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+@media (min-width: 600px) { .pick-card { flex-basis: calc((100% - var(--space-4)) / 2.2); } }
+@media (min-width: 900px) { .pick-card { flex-basis: calc((100% - 2 * var(--space-4)) / 3); } }
+@media (min-width: 1100px) { .pick-card { flex-basis: calc((100% - 3 * var(--space-4)) / 4); } }
+.pick-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--canal-light); }
+/* absolute: a portrait photo must not stretch the 4:3 box (riisitunturinationalparktour 2026-12-06) */
+.pick-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.pick-label { position: absolute; left: 10px; top: 10px; font-size: 0.75rem; font-weight: 700; color: var(--gold-text); background: #FFFFFF; border-radius: 6px; padding: 4px 10px; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.18); }
+.pick-body { display: flex; flex-direction: column; flex: 1; padding: var(--space-4); }
+.pick-title { font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; line-height: 1.3; color: var(--deep-canal); margin-bottom: var(--space-2); }
+.pick-title a { color: inherit; text-decoration: none; }
+.pick-title a::after { content: ""; position: absolute; inset: 0; }
+.pick-card:hover .pick-title a { text-decoration: underline; }
+.pick-rating { display: flex; align-items: center; gap: 4px; font-size: 0.875rem; font-weight: 600; color: var(--deep-canal); margin-bottom: var(--space-2); }
+.pick-rating svg { color: var(--dutch-orange); }
+.pick-count { font-weight: 400; color: var(--stone); }
+.pick-facts { display: flex; flex-direction: column; gap: 4px; margin: 0 0 var(--space-4); padding: 0; list-style: none; font-size: 0.875rem; color: var(--slate); }
+.pick-cancel { color: var(--dutch-orange); font-weight: 600; }
+.pick-from { margin: auto 0 0; color: var(--slate); font-size: 0.875rem; }
+.pick-from strong { font-size: 1.1875rem; font-weight: 700; color: var(--deep-canal); }
+.picks-checked { margin-top: var(--space-4); font-size: 0.875rem; color: var(--stone); }
+
+/* §16 plan cards: photo on top, answer, bold link row ---------- */
+.plan-cards-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
+@media (min-width: 768px) { .plan-cards-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 768px) { .plan-cards-grid--4 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1080px) { .plan-cards-grid--4 { grid-template-columns: repeat(4, 1fr); } }
+.plan-card { display: flex; flex-direction: column; overflow: hidden; }
+.plan-card-image img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.plan-card-body { padding: var(--space-5) var(--space-5) var(--space-4); }
+.plan-card-title { font-family: var(--font-display); font-size: 1.125rem; font-weight: 600; color: var(--deep-canal); margin-bottom: var(--space-2); }
+.plan-card-text { font-size: 0.9375rem; line-height: 1.65; color: var(--slate); }
+.plan-card-text a { color: var(--canal-teal); }
+.plan-card-link { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding: var(--space-4) var(--space-5); font-weight: 600; font-size: 0.9375rem; color: var(--deep-canal); text-decoration: none; border-top: 1px solid var(--card-line); }
+.plan-card-link:hover { color: var(--canal-teal); }
+
+/* §17 polish from the first content build ---------- */
+.nav-link { white-space: nowrap; font-size: 0.9375rem; }
+.logo-primary { white-space: nowrap; }
+/* long site names (hallstattandsalzburgfromvienna.com 2026-12-05: "HALLSTATT & SALZBURG FROM VIENNA" made every
+   page scroll sideways at 320px and ran into the menu button at 390px): wrap and shrink on phones */
+@media (max-width: 599px) {
+  .logo-primary { white-space: normal; font-size: 0.9375rem; line-height: 1.2; overflow-wrap: anywhere; }
+  .logo-tagline { display: none; }
+}
+@media (min-width: 1024px) and (max-width: 1239px) { .nav-link { font-size: 0.875rem; padding-inline: 8px; } }
+/* highlighted comparison column: the product name stays readable on the dark header cell */
+.comparison-col--highlight, .comparison-col--highlight a, .comparison-col--highlight .offer-link { color: #FFFFFF; }
+/* day plan: round step numbers, hairline pack card */
+.plan-num { border-radius: 50%; }
+.plan-pack { border: 1px solid var(--card-line); border-top: 1px solid var(--card-line); border-radius: var(--card-radius); box-shadow: var(--card-shadow); }
+.plan-summary { border-radius: var(--card-radius); overflow: hidden; }
+/* more-options cards: four across on wide screens, so they read as a row, not as posters */
+@media (min-width: 700px) { .experiences-grid, #experiences .experiences-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); } }
+/* disclosure line above the first commercial links */
+.picks-disclosure { font-size: 0.8125rem; color: var(--stone); margin: 0 0 var(--space-4); }
+
+/* §18 gate fixes ---------- */
+.comparison-table thead th.comparison-col--highlight,
+.comparison-table thead th.comparison-col--highlight a,
+.comparison-table thead th.comparison-col--highlight .offer-link { color: #FFFFFF; }
+/* The empty top-left header cell sits on the dark header; its screen-reader "Feature" label inherited --deep-canal
+   and failed _audit_accent_on_dark (1.00:1) on wakatipucruise.com 2026-12-12. */
+.comparison-table thead th.comparison-label-col { color: #FFFFFF; }
+/* pages without a hero clear the fixed header (the §2 section padding must not undo it) */
+.section.clears-header, .clears-header { padding-top: calc(var(--header-h) + var(--space-10)); }
+@media (min-width: 768px) { .section.clears-header, .clears-header { padding-top: calc(var(--header-h) + var(--space-12)); } }
+
+/* §19 guides: the auto-widget section keeps the article's narrow centred column */
+.guide-auto-widget .container-narrow { max-width: 768px; margin-inline: auto; }
+.guide-auto-widget .booking-widget-wrapper { max-width: none; margin-inline: 0; }
+
+/* §20 comparison table: row labels and the highlighted column stay put while the other columns scroll sideways */
+.comparison-pager { justify-content: flex-end; margin-bottom: var(--space-3); }
+.comparison-wrapper:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+/* The parent sets table-layout: fixed, which ignores the cells' min-width: without a table min-width the columns
+   were squashed into each other on phones (puertonatalesglaciertour.com 2026-12-15). --cmp-cols comes from comparison.html. */
+.comparison-table { border-collapse: separate; border-spacing: 0; overflow: visible; min-width: calc(150px + var(--cmp-cols, 3) * 150px); }
+.comparison-table tbody tr { border-bottom: 0; }
+.comparison-table tbody th, .comparison-table tbody td { border-bottom: 1px solid var(--mist); }
+.comparison-table tbody tr:last-child th, .comparison-table tbody tr:last-child td { border-bottom: 0; }
+.comparison-table .comparison-label-col, .comparison-table .comparison-row-label { width: 150px; min-width: 150px; }
+.comparison-table .comparison-col, .comparison-table .comparison-cell { min-width: 190px; }
+@media (max-width: 767px) {
+  .comparison-table .comparison-label-col, .comparison-table .comparison-row-label { width: 92px; min-width: 92px; padding-inline: 10px; font-size: 0.8125rem; }
+  .comparison-table { min-width: calc(92px + var(--cmp-cols, 3) * 150px); }
+  .comparison-table .comparison-col, .comparison-table .comparison-cell { min-width: 132px; padding-inline: 10px; }
+}
+.comparison-table .comparison-label-col, .comparison-table .comparison-row-label { position: sticky; left: 0; z-index: 2; }
+.comparison-table .comparison-label-col { background: var(--mist); }
+.comparison-table .comparison-row-label { background: var(--white); }
+/* Only the row-label column is pinned (owner rule 2026-12-05, merzougasaharatour.com): every option column,
+   the featured one included, scrolls; the featured column keeps its tint. */
+.comparison-table .comparison-cell--highlight { background: color-mix(in srgb, var(--canal-light) 55%, var(--white)); }
+.comparison-table .comparison-cta-cell.comparison-cell--highlight { background: color-mix(in srgb, var(--canal-light) 55%, var(--white)); }
+.comparison-table tbody tr:hover { background: transparent; }
+.comparison-wrapper.is-scrolled .comparison-label-col,
+.comparison-wrapper.is-scrolled .comparison-row-label { box-shadow: 6px 0 10px -6px rgba(15, 23, 42, 0.28); }
+
+/* §21 strip under the hero: solid colour cards (small label, large value, one detail line), palette colours */
+.trust-band { background: var(--white); box-shadow: none; padding-block: var(--space-6); }
+.trust-band .trust-grid { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); grid-template-columns: none; gap: 12px; justify-content: stretch; }
+.trust-band .trust-item { align-items: flex-start; min-height: 128px; padding: 18px 20px; border-radius: var(--card-radius); background: var(--gold); color: #FFFFFF; }
+.trust-band .trust-item:nth-child(4n+1) { background: var(--gold-dark); }
+.trust-band .trust-item:nth-child(4n+2) { background: var(--gold); }
+.trust-band .trust-item:nth-child(4n+3) { background: var(--dutch-orange); }
+.trust-band .trust-item:nth-child(4n+4) { background: var(--deep-canal); }
+.trust-band .trust-text { gap: 6px; line-height: 1.3; }
+.trust-band .trust-label { order: -1; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #FFFFFF; }
+.trust-band .trust-metric { font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 600; line-height: 1.15; color: #FFFFFF; }
+.trust-band .trust-item.cond-item .cond-sub { order: 2; margin-top: 0; font-size: 0.8125rem; font-weight: 400; letter-spacing: 0; text-transform: none; line-height: 1.45; opacity: 1; color: #FFFFFF; }
+/* trustCards detail line (2026-12-06, viennapalacetour.com): same look as the live tile's sub-line */
+.trust-band .trust-label.trust-detail { order: 2; margin-top: 0; font-size: 0.8125rem; font-weight: 400; letter-spacing: 0; text-transform: none; line-height: 1.45; opacity: 1; color: #FFFFFF; }
+@media (max-width: 899px) {
+  .trust-band .trust-grid { display: flex; flex-wrap: nowrap; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; padding-bottom: 4px; }
+  .trust-band .trust-grid::-webkit-scrollbar { display: none; }
+  .trust-band .trust-item { flex: 0 0 calc((100% - 20px) / 2.4); scroll-snap-align: start; }
+}
+@media (max-width: 560px) { .trust-band .trust-item { flex-basis: 62%; } }
+
+/* guide auto widget: the section header sits 12px above the widget card, like the availability block
+   (_audit_widget_spacing TOO MUCH AIR 120 > 110 on every guide, hallstattandsalzburgfromvienna.com 2026-12-05) */
+.guide-auto-widget .section-header { margin-bottom: var(--space-3); }
+
+/* §22 "Things to know" caveat cards: three in a row on desktop, two on tablets, one on phones (owner 2026-12-05,
+   tromsonorthernlightssafari.com: "arrange the cards 3 in a row"). The card is a column, so the "What to do" tip
+   sits at the foot of every card and the row lines up. */
+.caveats-section .caveats-grid { max-width: none; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+.caveats-section .caveat-card { display: flex; flex-direction: column; }
+.caveats-section .caveat-tip { margin-top: auto; }
+.caveats-section .caveat-source { margin-top: var(--space-3); }
+@media (max-width: 1023px) { .caveats-section .caveats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639px)  { .caveats-section .caveats-grid { grid-template-columns: 1fr; } }
+
+/* §23 gallery: arrows in the heading row ("1 / N" + two round buttons, the picks pager), never over the photos;
+   the photo strip runs from the page edge like the reviews row (owner 2026-12-05, tromsonorthernlightssafari.com:
+   the floating arrows covered the first and third photos). */
+.gallery-section .gallery-arrow { display: none !important; }
+.gallery-section .gallery-head { margin-bottom: 0; }
+/* The strip starts at the page's left edge, like the reviews row (owner 2026-12-05: "make the first image start at
+   the beginning of the page like reviews cards"); only the heading row keeps the content column. */
+.gallery-section .gallery-scroll { padding-left: 0; padding-right: var(--space-5); scroll-padding-inline: 0; }
+.gallery-section .gallery-scroll .gallery-item { scroll-snap-align: start; }
+
+/* §24 dated service notice (partials/service-notice.html, data/service_notice.yaml; owner 2026-12-12,
+   neworleansjazzdinnercruise.com): one calm line under the hero, tinted panel with an accent rule, never a popup. */
+.service-notice { margin: var(--space-6) 0 0; }
+.service-notice .container > p { margin: 0; padding: var(--space-4) var(--space-5); background: var(--canal-light);
+  border-left: 4px solid var(--dutch-orange); border-radius: var(--btn-radius); color: var(--charcoal);
+  font-size: 0.95rem; line-height: 1.55; }
+.service-notice-label { color: var(--deep-canal); }
+.service-notice a { color: var(--deep-canal); text-decoration: underline; }
+
+/* §25 quick answer under the tour cards (partials/choose.html) and the second price in the sticky bar
+   (params.priceAlt). Owner 2026-12-12, neworleansjazzdinnercruise.com. */
+.choose-frame { background: var(--white); border-radius: var(--card-radius); box-shadow: var(--card-shadow); border: 1px solid var(--card-line); overflow: hidden; }
+.choose-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.choose-table th, .choose-table td { text-align: left; padding: var(--space-4) var(--space-5); border-top: 1px solid var(--card-line); vertical-align: top; }
+.choose-table thead th { border-top: 0; background: var(--canal-light); color: var(--deep-canal); font-size: 0.8rem; letter-spacing: .06em; text-transform: uppercase; }
+.choose-table tbody th { font-weight: 500; color: var(--charcoal); width: 55%; }
+.choose-table td a { color: var(--gold-text); font-weight: 700; text-decoration: none; }
+.choose-table td a:hover { text-decoration: underline; }
+.choose-note { display: block; color: var(--slate); font-size: 0.875rem; margin-top: 2px; }
+@media (max-width: 600px) { .choose-table th, .choose-table td { padding: var(--space-3) var(--space-4); } .choose-table tbody th { width: 50%; } }
+.sticky-price-alt { font-weight: 600; margin-left: 4px; white-space: nowrap; }
+/* only bars that carry a second price wrap (a global wrap broke the hero price contrast at 320px on aucklandmovietours, 2026-12-12) */
+@media (max-width: 480px) { .sticky-cta-price:has(.sticky-price-alt) { flex-wrap: wrap; align-items: baseline; row-gap: 0; } .sticky-cta-price:has(.sticky-price-alt) .sticky-price-per { white-space: nowrap; } .sticky-price-alt { flex-basis: 100%; margin-left: 0; font-size: 0.8125rem; } .sticky-price-sep { display: none; } }
+
+/* Breadcrumb on landing pages: under the fixed header, above the framed hero. */
+.breadcrumb--landing { margin-top: var(--header-h); }
+.breadcrumb--landing + .hero { margin-top: var(--space-5); }
+/* ══ end of the cards design layer: rules below this line belong to other skills and are kept ══ */
+
+/* ══ multi-destination layer: start ══ */
+/* "Start Here" block on destination pages (Kenai layout, Marina 2026-12-25). White like the rest of the cards design. */
+#key-takeaways .highlight-item a { color: var(--gold-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+#key-takeaways .highlight-item a:hover { text-decoration-thickness: 2px; }
+#key-takeaways .highlight-item a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+/* Destination pages: "Start Here" is shown above its heading; six sights make two rows of three. */
+.key-takeaways-section .section-overline { display: block; color: var(--gold-text); }
+@media (min-width: 1000px) { .see-grid:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .picks-track:has(> :nth-child(3):last-child) .pick-card { flex: 0 0 calc((100% - 2 * var(--space-4)) / 3); max-width: none; } }
+/* Ways to get there without a tour: a table on wide screens, stacked cards on phones. */
+.own-way-table { width: 100%; border-collapse: collapse; background: #fff; }
+.own-way-table th, .own-way-table td { text-align: left; vertical-align: top; padding: var(--space-4); border-bottom: 1px solid var(--canal-light); font-size: 0.95rem; }
+.own-way-table thead th { font-size: 0.8rem; color: var(--slate); }
+.own-way-table tbody th { font-weight: 700; color: var(--deep-canal); min-width: 9rem; }
+.own-way-table a, .own-way-note a { color: var(--canal-teal); text-decoration: underline; text-underline-offset: 2px; }
+.own-way-note { margin-top: var(--space-4); max-width: 46rem; }
+@media (max-width: 767px) {
+  .own-way-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .own-way-table, .own-way-table tbody, .own-way-table tr, .own-way-table th, .own-way-table td { display: block; }
+  .own-way-table tbody tr { padding: var(--space-4) 0; border-bottom: 1px solid var(--canal-light); }
+  .own-way-table tbody th, .own-way-table td { padding: 0 0 var(--space-2); border: 0; }
+  .own-way-table td::before { content: attr(data-label) ": "; font-weight: 600; }
+}
+
+/* Multi-destination homepage (Marina 2026-12-25): six tour cards in two rows of three, place cards, one review per tour. */
+@media (min-width: 1000px) {
+  .picks-track:has(> :nth-child(6):last-child) { flex-wrap: wrap; overflow: visible; }
+  .picks-track:has(> :nth-child(6):last-child) .pick-card { flex: 0 0 calc((100% - 2 * var(--space-4)) / 3); max-width: none; }
+}
+.pick-season { font-weight: 600; color: var(--deep-canal); }
+.comparison-more { margin-top: var(--space-4); }
+.comparison-more a { color: var(--gold-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.places-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
+@media (min-width: 700px) { .places-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) {
+  .places-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .place-card { grid-column: span 2; }
+  .places-grid--5 .place-card:nth-child(-n+2) { grid-column: span 3; }
+  .places-grid--5 .place-card:nth-child(-n+2) .plan-card-image img { aspect-ratio: 2 / 1; }
+}
+@media (min-width: 700px) and (max-width: 999px) { .places-grid--5 .place-card:first-child { grid-column: span 2; } }
+.place-card .plan-card-title a { color: inherit; text-decoration: none; }
+.place-card .plan-card-title a:hover { text-decoration: underline; }
+.place-links { list-style: none; margin: auto 0 0; padding: 0; }
+.place-links a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); min-height: 44px; padding: var(--space-3) var(--space-5); border-top: 1px solid var(--card-line); font-weight: 600; font-size: 0.9375rem; color: var(--deep-canal); text-decoration: none; }
+.place-links a:hover { color: var(--canal-teal); }
+.home-reviews-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
+@media (min-width: 700px) { .home-reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .home-reviews-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.home-review { width: auto; min-width: 0; max-width: none; flex: none; }
+.home-review-tour { font-family: var(--font-display); font-size: 1rem; font-weight: 600; margin: 0 0 var(--space-2); }
+.home-review-tour a { color: var(--deep-canal); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.home-review .review-meta { margin-top: auto; }
+.home-review .review-text, .home-review .review-text p { display: block; -webkit-line-clamp: unset; line-clamp: unset; max-height: none; overflow: visible; }
+@media (min-width: 1000px) { .caveats-section .caveats-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Reviews are shown in full on every page, never cut with "..." (Marina 2026-12-25). */
+.review-text, .review-text p { display: block; -webkit-line-clamp: unset; line-clamp: unset; max-height: none; overflow: visible; }
+.reviews-scroll { align-items: stretch; } /* all cards one size (Marina 2026-12-25) */
+.reviews-scroll .review-card { width: min(28rem, 84vw); flex: 0 0 auto; }
+
+/* Homepage map of day trips (2026-12-25). Round pin = train or bus, square pin = tour or car. */
+.trip-map-grid { display: grid; gap: var(--space-6); }
+@media (min-width: 900px) { .trip-map-grid { grid-template-columns: minmax(0, 500px) minmax(0, 1fr); gap: var(--space-10); align-items: center; } }
+.trip-map { position: relative; width: 100%; max-width: 500px; aspect-ratio: 1; border-radius: var(--rounded-xl); overflow: hidden; background: color-mix(in srgb, var(--canal-teal) 22%, var(--white)); }
+.trip-map svg { display: block; width: 100%; height: auto; }
+.trip-map path { fill: var(--marble-white); stroke: color-mix(in srgb, var(--canal-teal) 55%, var(--white)); stroke-width: 2; }
+.trip-map circle { fill: none; stroke: var(--slate); stroke-width: 2; stroke-dasharray: 0 6; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.trip-ring { position: absolute; transform: translate(-50%, -50%); padding: 0 4px; border-radius: 4px; background: var(--marble-white); color: var(--slate); font-size: 0.75rem; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+.trip-region { position: absolute; transform: translate(-50%, -50%); font-family: var(--font-display); font-style: italic; font-size: clamp(0.6875rem, 1.5vw, 1rem); color: var(--stone); white-space: nowrap; pointer-events: none; }
+.trip-region--sea { color: var(--canal-teal); }
+.trip-dot { display: block; flex: none; width: 11px; height: 11px; background: var(--dutch-orange); border: 2px solid var(--white); border-radius: 2px; box-shadow: 0 0 0 1px var(--dutch-orange); }
+.trip-pin--easy .trip-dot, .trip-dot--easy { background: var(--gold); border-radius: 50%; box-shadow: 0 0 0 1px var(--gold); }
+.trip-pin { position: absolute; width: 0; height: 0; color: var(--deep-canal); text-decoration: none; }
+.trip-pin .trip-dot { position: absolute; left: -5.5px; top: -5.5px; }
+.trip-pin--start .trip-dot { width: 17px; height: 17px; left: -8.5px; top: -8.5px; border-radius: 50%; background: var(--deep-canal); box-shadow: 0 0 0 2px var(--deep-canal); }
+.trip-name { position: absolute; padding: 2px 3px; font-size: 0.75rem; font-weight: 600; line-height: 1.15; white-space: nowrap; text-shadow: 0 0 3px var(--marble-white), 0 0 3px var(--marble-white), 0 0 5px var(--marble-white); }
+.trip-pin--right .trip-name { left: 7px; transform: translateY(-50%); }
+.trip-pin--left .trip-name { right: 7px; transform: translateY(-50%); }
+.trip-pin--above .trip-name { bottom: 7px; transform: translateX(-50%); }
+.trip-pin--below .trip-name { top: 7px; transform: translateX(-50%); }
+.trip-pin--start .trip-name { font-size: 1rem; font-weight: 700; }
+.trip-pin--start.trip-pin--left .trip-name { right: 12px; }
+.trip-pin--start.trip-pin--right .trip-name { left: 12px; }
+a.trip-pin:hover .trip-name, a.trip-pin:focus-visible .trip-name { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 700px) { .trip-name { font-size: 0.9375rem; } .trip-pin--start .trip-name { font-size: 1.1875rem; } }
+.trip-key { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); margin: 0 0 var(--space-3); font-size: 0.9375rem; color: var(--slate); }
+.trip-key span { display: inline-flex; align-items: center; gap: var(--space-2); }
+.trip-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--card-line); }
+.trip-list a { display: flex; align-items: center; gap: var(--space-3); min-height: 44px; padding: var(--space-2) var(--space-1); border-bottom: 1px solid var(--card-line); color: var(--deep-canal); text-decoration: none; }
+.trip-list a:hover .trip-list-name { text-decoration: underline; text-underline-offset: 3px; }
+.trip-list-name { font-weight: 600; }
+.trip-time { margin-left: auto; color: var(--slate); white-space: nowrap; }
+.trip-key-time { margin-left: auto; font-weight: 600; }
+@media (max-width: 359px) { .trip-name { font-size: 0.625rem; } }
+
+/* Two-question picker "Where to Go" (choose.html, Vatican layout pattern, 2026-12-25) */
+.finder { display: grid; gap: var(--space-5); background: var(--white); border: 1px solid var(--card-line); border-radius: var(--card-radius); box-shadow: var(--card-shadow); padding: var(--space-5); }
+.finder-q { border: 0; margin: 0 0 var(--space-5); padding: 0; min-width: 0; }
+.finder-q:last-child { margin-bottom: 0; }
+.finder-q legend { font-weight: 700; color: var(--charcoal); margin-bottom: var(--space-3); padding: 0; }
+.finder-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.finder-opt { position: relative; cursor: pointer; }
+.finder-opt[hidden], .finder-result[hidden], .finder-form[hidden] { display: none; }
+.finder-opt input { position: absolute; inset: 0; opacity: 0; cursor: pointer; margin: 0; width: 100%; height: 100%; }
+.finder-opt span { display: flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--stone); border-radius: 999px; color: var(--charcoal); background: var(--white); font-size: 0.9375rem; line-height: 1.3; }
+.finder-opt input:checked + span { background: var(--gold); border-color: var(--gold); color: #FFFFFF; font-weight: 600; }
+.finder-opt input:focus-visible + span { outline: 3px solid var(--charcoal); outline-offset: 2px; }
+.finder-results { background: var(--canal-light); border-radius: var(--card-radius); padding: var(--space-5); }
+.finder-kicker { margin: 0 0 4px; font-size: 0.8125rem; font-weight: 600; color: var(--slate); }
+.finder-pick { margin: 0 0 var(--space-2); font-size: 1.25rem; line-height: 1.3; color: var(--charcoal); }
+.finder-price, .finder-note { margin: 0 0 var(--space-3); color: var(--charcoal); line-height: 1.55; }
+.finder-price strong { font-size: 1.125rem; }
+@media (min-width: 900px) { .finder { grid-template-columns: 1.15fr 1fr; } .finder-results { min-height: 240px; } }
+.finder-all { margin-top: var(--space-4); }
+.finder-all summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--gold-text); }
+.finder-also { margin: var(--space-4) 0 0; padding-top: var(--space-3); border-top: 1px solid var(--card-line); color: var(--charcoal); line-height: 1.5; }
+.finder-also a { color: var(--gold-text); font-weight: 700; text-decoration: underline; }
+
+/* Review verdict above the review cards, travel-blog style (Marina 2026-12-25) */
+.review-answer { font-size: 1.125rem; line-height: 1.65; color: var(--charcoal); max-width: 48rem; margin: 0 0 var(--space-5); }
+.review-questions { display: grid; gap: var(--space-5) var(--space-8); margin: 0 0 var(--space-4); }
+@media (min-width: 768px) { .review-questions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .review-questions:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.review-questions h3 { font-size: 1.2rem; margin: 0 0 var(--space-2); }
+.review-questions p { margin: 0; color: var(--slate); line-height: 1.65; }
+.review-questions a { color: var(--gold-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.review-note { margin: 0 0 var(--space-5); font-size: 0.875rem; line-height: 1.55; color: var(--slate); max-width: 52rem; }
+.reviews-section .reviews-disclaimer { margin-left: 0; margin-right: 0; max-width: 46rem; text-align: left; }
+#reviews-heading { text-wrap: balance; }
+
+/* Article tables are as wide as their content, frame included; wider ones stop at the column and scroll sideways
+   (Marina 2026-12-25). The parent draws the frame at full column width, which left an empty strip on the right. */
+.prose table { width: fit-content; }
+.prose tbody td:first-child:nth-last-child(2) { width: auto; }
+
+/* picks and comparison reused inside /tours/ keep one left edge (2026-12-25) */
+.section .container .container { padding-inline: 0; }
+.section .container > .section { padding-block: 0 var(--space-8, 2rem); }
+
+/* notes under the hotel cards line up with the left-aligned headings (2026-12-25) */
+.stay-section .stay-cards__checked, .stay-section .stay-cards__note, .stay-section .stay-map-lead { text-align: left; margin-inline: 0; }
+
+/* Homepage: four reviews stand two by two (daytripsfrombristol.com, scotlandtripplanner.com, 25 December 2026). */
+@media (min-width: 1000px) { .home-reviews-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* The last comparison column is faded only when it is not a tour (notATour: true). A real tour in the last place looked switched off. */
+.comparison-table:not(:has(th:last-child [data-not-a-tour])) :is(th, td):last-child:not(.comparison-col--highlight):not(.comparison-cta-cell):not(.comparison-cell--highlight) { opacity: 1; font-style: normal; }
+/* Footer email stays on one line. */
+.footer-grid a[href^="mailto:"] { font-size: 0.875rem; overflow-wrap: normal; white-space: nowrap; }
+/* ══ ticket box: attractions without a GetYourGuide calendar (paristhemepark.com, 25 Dec 2026) ══ */
+.ticket-box{display:grid;grid-template-columns:240px 1fr auto;gap:var(--space-6);align-items:center;background:#fff;border:1px solid var(--canal-light);border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.07);padding:var(--space-5)}
+.ticket-box:not(:has(.ticket-box-media)){grid-template-columns:1fr auto}
+.ticket-box-media{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:12px}
+.ticket-box-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ticket-box-name{margin:0 0 var(--space-2);font-size:1.2rem;color:var(--deep-canal)}
+.ticket-box-rating{margin:0 0 var(--space-2);color:var(--deep-canal);font-weight:600}
+.ticket-box-rating span:first-child{color:var(--dutch-orange)}
+.ticket-box-rating span:last-child{font-weight:400;color:var(--slate)}
+.ticket-box-points{margin:0;padding-left:1.1rem;color:var(--charcoal);list-style:disc}
+.ticket-box-points li{margin:.2rem 0}
+.ticket-box-cancel{margin:var(--space-2) 0 0;color:var(--dutch-orange)}
+.ticket-box-buy{max-width:230px;text-align:left}
+.ticket-box-price{margin:0 0 var(--space-3);color:var(--slate)}
+.ticket-box-price strong{font-size:1.5rem;color:var(--deep-canal)}
+.ticket-box-checked{margin:var(--space-3) 0 0;font-size:.85rem;color:var(--slate)}
+@media (max-width:860px){.ticket-box,.ticket-box:not(:has(.ticket-box-media)){grid-template-columns:1fr}.ticket-box-buy{max-width:none}.ticket-box-media{aspect-ratio:16/9}}
+/* ══ multi-destination layer: end ══ */

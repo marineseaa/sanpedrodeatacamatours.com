@@ -1,0 +1,164 @@
+{{/* NOTE: every jsonify below is piped through safeJS. Inside a
+     <script> block Go's html/template treats the output as JS and
+     escapes it a SECOND time, shipping "name":"\"Foo\"" — a quoted
+     string inside a string. That silently breaks Offer.url and every
+     FAQPage answer with NO build error. safeJS suppresses the second
+     pass. Never remove it. (mikumidaysafarifromzanzibar 2026-08-15) */}}
+{{ if or .Page.IsHome (eq .Page.Type "landing") }}
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ $isLanding   := eq $page.Type "landing" }}
+{{ $pageURL     := cond $isLanding $page.Permalink $site.BaseURL }}
+{{ $idBase      := cond $isLanding $page.Permalink $site.BaseURL }}
+{{ $rating      := $tour.rating      | default 0 }}
+{{ $reviewCount := $tour.reviewCount | default 0 }}
+{{ $price       := $tour.startingPrice | default ($tour.basePrice | default 0) }}
+{{ $currency    := $tour.currency    | default "USD" }}
+{{ $tourURL     := $tour.url         | default "" }}
+{{ $heroImg     := (partial "img-src.html" (dict "src" (partial "first-image.html" $tour.images) "alt" "" "Site" $site)).src }}
+{{ $heroImgAbs  := cond (hasPrefix $heroImg "http") $heroImg (printf "%s%s" ($site.BaseURL | strings.TrimSuffix "/") $heroImg) }}
+{{ $faqKey      := $page.Params.faqDataKey | default "faq" }}
+{{ $faqData     := index hugo.Data $faqKey }}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{{- $ts := $page.Params.tourSchema | default (cond $page.IsHome $site.Params.tourSchema dict) | default dict -}}
+{{- if and (ne $page.Layout "stay") (not (and $page.IsHome (eq (site.Params.homeType | default "") "destinations"))) (not (and (eq $page.Layout "destination") (not $page.Params.tourId))) }}{{/* a hotel page or a guide page sells no tour of its own: no Product node */}}
+{{- /* No LocalBusiness / TouristAttraction node for the publisher (owner 2026-12-12, neworleansjazzdinnercruise.com
+     SEO audit): an affiliate guide is not a business at the tour's dock, and the node put the operator's
+     coordinates and a priceRange on our site. The publisher is the plain Organization in schema-site.html
+     (#organization). Sites with params.venue keep venue-schema.html for the real venue. */ -}}
+    {
+      "@type": "Product",
+      "@id": "{{ $idBase }}#tour",
+      "name": "{{ $tour.title | default $site.Params.siteName }}",
+      "description": "{{ $ts.description | default $tour.abstract | default $site.Params.description }}",
+      "url": "{{ $tourURL }}"{{ with $heroImgAbs }},
+      "image": "{{ . }}"{{ end }},
+      "brand": {
+        "@type": "Brand",
+        "name": {{ ($tour.supplier | default (cond (eq $tour.provider "viator") "Viator" (cond (eq $tour.provider "klook") "Klook" "GetYourGuide"))) | jsonify | safeJS }}
+      },
+      "offers": {
+        "@type": "Offer",{{ with $ts.offerName | default $ts.offername }}
+        "name": "{{ . }}",{{ end }}
+        "priceCurrency": "{{ $currency }}",
+        "price": "{{ printf "%.2f" $price }}",
+        "validFrom": "{{ now.Format "2006-01-02" }}",
+        "priceValidUntil": "{{ now.AddDate 1 0 0 | dateFormat "2006-01-02" }}",
+        "availability": "https://schema.org/InStock",
+        "url": "{{ $ts.offerURL | default $tourURL }}"
+      }{{/* No AggregateRating for an unrated listing: the old `default 4.9` invented a
+           rating Google could read (akaroadolphinswim.com 2026-11-16, t1308502 new listing). */}}{{ if and $tour.rating (gt (int $reviewCount) 0) }}{{ end }}
+    },
+{{- end }}
+    {
+      "@type": "FAQPage",
+      "@id": "{{ $idBase }}#faq",
+      "mainEntity": [
+        {{ range $i, $item := $faqData.items }}{{ if $i }},{{ end }}
+        {
+          "@type": "Question",
+          "name": "{{ $item.question }}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{ $item.answer }}"
+          }
+        }
+        {{ end }}
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ $site.BaseURL }}#website",
+      "url": "{{ $site.BaseURL }}",
+      "name": "{{ $site.Params.siteName }}",
+      "description": "{{ $site.Params.description }}",
+      "dateModified": "{{ now.Format "2006-01-02" }}"
+    }
+  ]
+}
+</script>
+{{ else if eq .Page.Type "tour" }}
+{{/* Tour single → Product + Offer + AggregateRating so search shows rich-result
+     stars/price. Tour looked up from the offers JSON by tourId. */}}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ $tour := dict }}
+{{ range (index hugo.Data $site.Params.offersDataKey) }}
+  {{ if eq (string .id) (string $page.Params.tourId) }}{{ $tour = . }}{{ end }}
+{{ end }}
+{{ $img := "" }}
+{{ with $tour.galleryImages }}{{ $img = (index . 0).src }}{{ else }}{{ with $tour.images }}{{ $img = index . 0 }}{{ end }}{{ end }}
+{{ $imgResolved := partial "img-src.html" (dict "src" $img "alt" $tour.title "Site" $site) }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "@id": "{{ $page.Permalink }}#tour",
+  "name": {{ $tour.title | jsonify | safeJS }},
+  {{- /* Klook records carry `description`, not `abstract` (asahiyamazootour.com 2026-12-21) */}}
+  {{- $abs := $tour.abstract }}{{ if and (not $abs) (eq $tour.provider "klook") }}{{ $abs = $tour.description }}{{ end }}
+  "description": {{ (index ($tour.fullDescription | default (slice $abs)) 0) | jsonify | safeJS }},
+  {{ with $imgResolved.src }}"image": {{ (cond (hasPrefix . "http") . (printf "%s%s" ($site.BaseURL | strings.TrimSuffix "/") .)) | jsonify | safeJS }},{{ end }}
+  "brand": { "@type": "Brand", "name": {{ ($tour.supplier | default (cond (eq $tour.provider "viator") "Viator" (cond (eq $tour.provider "klook") "Klook" "GetYourGuide"))) | jsonify | safeJS }} },
+  {{ with $tour.rating }}{{ end }}
+  "offers": {
+    "@type": "Offer",
+    "price": "{{ printf "%.2f" ($tour.startingPrice | default 0.0) }}",
+    "priceCurrency": "{{ $tour.currency | default "USD" }}",
+    "validFrom": "{{ now.Format "2006-01-02" }}",
+    "priceValidUntil": "{{ now.AddDate 1 0 0 | dateFormat "2006-01-02" }}",
+    "availability": "https://schema.org/InStock",
+    "url": {{ $tour.url | jsonify | safeJS }}
+  }
+}
+</script>
+{{ with $tour.faq }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {{ range $i, $q := . }}{{ if $i }},{{ end }}{
+      "@type": "Question",
+      "name": {{ $q.q | jsonify | safeJS }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ $q.a | markdownify | plainify | jsonify | safeJS }} }
+    }{{ end }}
+  ]
+}
+</script>
+{{ end }}
+{{ else }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ if ne .Page.Type "guides" }}{{/* guides/single.html emits its own Article (riisitunturiwinterhike 2026-12-03) */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "{{ $page.Permalink }}#article",
+  "headline": "{{ $page.Title }}",
+  "description": "{{ $page.Params.description | default $page.Summary }}",
+  "url": "{{ $page.Permalink }}",
+  "dateModified": "{{ now.Format "2006-01-02" }}",
+  "author": {
+    "@type": "Organization",
+    "name": "{{ $site.Params.siteName }}",
+    "url": "{{ $site.BaseURL }}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "{{ $site.Params.siteName }}",
+    "url": "{{ $site.BaseURL }}"
+  },
+  "isPartOf": {
+    "@id": "{{ $site.BaseURL }}#website"
+  }
+}
+</script>
+{{ end }}
+{{ end }}

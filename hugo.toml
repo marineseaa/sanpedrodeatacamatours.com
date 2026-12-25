@@ -1,40 +1,190 @@
 baseURL = "https://sanpedrodeatacamatours.com/"
-title = "San Pedro de Atacama Tours"
+title = "San Pedro de Atacama Tours: Best Day Trips Compared"
+theme = "travel-niche"
 locale = "en-US"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 buildFuture = true
 enableGitInfo = false
+
+[permalinks]
+  landing = '/:slug/'
+
 [markup.goldmark.renderer]
 unsafe = true
+
 [params]
+viatorCards = true
+homeType = "destinations"
+bookingPath = "/el-tatio-geysers-tours/#availability"
+toursHubPicks = true
 siteName = "San Pedro de Atacama Tours"
+siteTagline = "DAY TRIPS IN THE ATACAMA DESERT"
+description = "Compare tours from San Pedro de Atacama by place: El Tatio, Piedras Rojas, Valle de la Luna, the salt lagoons, stargazing and more, with prices and fees."
+featuredTourID = "345946"
+gygWidgetTourID = "345946"
+offersDataKey = "atacama_offers"
 gygPartnerID = "1MSALBX"
 gygCampaign = "sanpedrodeatacamatours"
-# Stay22 hotel affiliate (stay22-where-to-stay skill). No Stay22 script runs on
-# the site: partials/stay22-link.html builds every hotel link as an Allez URL from
-# these three values. stay22AID = the account ID (same on every site; EMPTY means
-# plain OTA links and no section). stay22Campaign labels this site in Stay22
-# reports -- '_' never '-', Stay22 splits labels on hyphens. stay22Provider:
-# booking for Europe / Latin America, expedia or hotelscom for US destinations,
-# roam lets Stay22 choose (decided 2026-10-03).
-stay22AID       = "marinesea"
-stay22Campaign  = "sanpedrodeatacamatours"
-stay22Provider  = "booking"
-offersDataKey = "offers"
-featuredTourID = "190853"
+gygAffiliateURL = "https://www.getyourguide.com/san-pedro-de-atacama-l1862/"
+gygLocationSlug = "san-pedro-de-atacama-l1862"
+stay22AID = "marinesea"
+stay22Campaign = "sanpedrodeatacamatours"
+stay22Provider = "booking"
+stay22Currency = "USD"
+twinNoun = "tour"
+heroOverline = "San Pedro de Atacama, Chile"
 heroImage = "/images/atacama-red-stones.webp"
-description = "Choose your San Pedro de Atacama tours, compare what is included and plan a desert itinerary that fits your time."
+heroAlt = "Red rock beside a blue highland salt lagoon in the Atacama"
+heroImageAlt = "Red rock beside a blue highland salt lagoon in the Atacama"
+heroCTAPrimary = "Compare Day Tours"
+heroCTASecondary = "Explore Destinations"
+headerCTA = "Compare Tours"
+ctaButton = "Check Availability"
+experiencesTitle = "Other Tours from San Pedro de Atacama"
+altToursTitle = "Other Tours from San Pedro de Atacama"
+altToursMoreText = "See every tour"
+exploreHubOverline = "Plan Your Trip"
+exploreHubTitle = "San Pedro de Atacama Tours and Guides"
+exploreHubSubtitle = "A page for each place, plus transport, altitude, costs, seasons and where to stay."
+toursListOverline = "From San Pedro de Atacama"
+toursListBottomCTA = "Not sure which place to visit?"
+toursListBottomCTAButton = "Choose a Destination"
+toursListBottomCTAHref = "/#choose"
+relatedToursTitle = "Other Tours from San Pedro de Atacama"
+guideAutoWidgetIntro = "More tours from San Pedro de Atacama. Read each listing's own cancellation terms before you pay."
+guideCtaOwnTour = true
+ctaOverline = "Next Step"
+ctaTitle = "Choose Your Atacama Tour"
+ctaBody = "Start with a trip close to town, then go higher once you have had a day or two at altitude."
+footerTagline = "Atacama day trips, compared by place"
+footerDescription = "An independent guide to day trips from San Pedro de Atacama: where to go, what each trip costs and how high it takes you."
+footerSEOTitle = "Atacama Planning Guides"
+sitePriceFrom = "US$35"
+comparisonAriaLabel = "Comparison of day tours from San Pedro de Atacama"
+toursBreadcrumbLabel = "Tours"
+tourBackLinkText = "← All tours"
+twitterCard = "summary_large_image"
+schemaLat = "-22.9110"
+schemaLong = "-68.2000"
+schemaAddressLocality = "San Pedro de Atacama"
+schemaCountry = "CL"
+schemaOrgDescription = "San Pedro de Atacama Tours is an independent guide that compares day trips from San Pedro de Atacama, Chile."
 ogImage = "/images/home-og.jpg"
-# FTC-style affiliate disclosure, rendered sitewide in the footer.
 affiliateDisclosure = "We earn a commission when you book through our GetYourGuide and Viator links, or a hotel through our Stay22 links, at no extra cost to you."
 
-[[params.exploreHubColumns]]
-key = "tours"
-label = "Desert tours & experiences"
-[[params.exploreHubColumns]]
-key = "combos"
-label = "Itineraries & multi-day trips"
-[[params.exploreHubColumns]]
-key = "guides"
-label = "Plan your Atacama trip"
+[[params.navLinks]]
+label = "Destinations"
+href = "/#places"
+
+[[params.navLinks]]
+label = "Day Tours"
+href = "/tours/"
+
+[[params.navLinks]]
+label = "Altitude"
+href = "/altitude/"
+
+[[params.navLinks]]
+label = "Prices"
+href = "/san-pedro-de-atacama-tours-cost/"
+
+[[params.navLinks]]
+label = "Guides"
+href = "/guides/"
+
+[[params.exploreHubGroups]]
+key = "places"
+title = "Places to Visit"
+
+[[params.exploreHubGroups]]
+key = "planning"
+title = "Plan Your Trip"
+
+[[params.exploreHubGroups]]
+key = "around"
+title = "Itineraries, Seasons and Choices"
+
+[[params.footerQuickLinks]]
+label = "El Tatio Geysers"
+href = "/el-tatio-geysers-tours/"
+
+[[params.footerQuickLinks]]
+label = "Piedras Rojas"
+href = "/piedras-rojas-tours/"
+
+[[params.footerQuickLinks]]
+label = "Valle de la Luna"
+href = "/moon-valley-tours/"
+
+[[params.footerQuickLinks]]
+label = "Stargazing"
+href = "/stargazing-tours/"
+
+[[params.footerQuickLinks]]
+label = "Baltinache Lagoons"
+href = "/baltinache-tours/"
+
+[[params.footerQuickLinks]]
+label = "Laguna Cejar"
+href = "/laguna-cejar-tours/"
+
+[[params.footerQuickLinks]]
+label = "Rainbow Valley"
+href = "/rainbow-valley-tours/"
+
+[[params.footerQuickLinks]]
+label = "Mars Valley Sandboarding"
+href = "/mars-valley-sandboarding/"
+
+[[params.footerQuickLinks]]
+label = "Cerro Toco"
+href = "/cerro-toco-tours/"
+
+[[params.footerQuickLinks]]
+label = "Uyuni Salt Flats"
+href = "/uyuni-tours-from-san-pedro-de-atacama/"
+
+[[params.footerQuickLinks]]
+label = "Puritama Hot Springs"
+href = "/puritama-hot-springs-tours/"
+
+[[params.footerQuickLinks]]
+label = "All Tours"
+href = "/tours/"
+
+[[params.footerLegalLinks]]
+label = "About"
+href = "/about/"
+
+[[params.footerLegalLinks]]
+label = "Privacy"
+href = "/privacy/"
+
+[[params.footerLegalLinks]]
+label = "Terms"
+href = "/terms/"
+
+[[params.footerSEOLinks]]
+label = "Altitude by Tour"
+href = "/altitude/"
+
+[[params.footerSEOLinks]]
+label = "Tour Prices and Entry Fees"
+href = "/san-pedro-de-atacama-tours-cost/"
+
+[[params.footerSEOLinks]]
+label = "Best Time to Visit"
+href = "/best-time-to-visit/"
+
+[[params.footerSEOLinks]]
+label = "How Many Days"
+href = "/how-many-days/"
+
+[[params.footerSEOLinks]]
+label = "Where to Stay"
+href = "/where-to-stay/"
+
+[[params.footerSEOLinks]]
+label = "Calama Airport Transfer"
+href = "/calama-airport-to-san-pedro-de-atacama/"

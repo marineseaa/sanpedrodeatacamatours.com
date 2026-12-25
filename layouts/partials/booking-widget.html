@@ -1,0 +1,103 @@
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ $tourID := $page.Params.tourId | default $site.Params.featuredTourID | default $site.Params.gygWidgetTourID }}
+
+{{/* ── Booking header (HOMEPAGE-CONVERSION-PATTERNS.md §3).
+     On the homepage this section sits directly under highlights.html, which
+     already names the tour and lists what is included — so the header here
+     is the date-picker instruction ("Check Availability & Prices"), not a
+     second sales pitch. Tour pages, which have no highlights block above the
+     widget, still derive "Book the <own tour>".
+     Duplication trap: price/rating/review count already appear in the trust
+     band above AND in this widget's own social-proof bar below — do NOT
+     repeat them in bookingOverline/featuredTourPitch.
+     Context-leakage trap: this partial is shared by the homepage, the guides
+     hub, landing pages and tour pages, so a flat pitch would render the
+     FEATURED tour's name/pitch on every page. Derive from $isFeatured. */}}
+{{ $isFeatured := or $page.IsHome (eq $page.Type "landing") }}
+{{ $tName := $tour.title | default "" }}
+{{ $bookingOverline := $page.Params.bookingOverline | default (cond $isFeatured ($site.Params.bookingOverline | default "Our Pick for Most Visitors") "Book Your Experience") }}
+{{/* bookingHeading (hugo.toml) overrides the derived "Book the <tour>" heading
+     on FEATURED pages only — tour pages still name their own tour. The
+     highlights block directly above already names and sells the tour, so the
+     booking header says what to do here, not why (§3, revised 2026-08-21). */}}
+{{ $derivedHeading := cond (ne $tName "") (printf "Book the %s" $tName) "Check Availability & Prices" }}
+{{/* A page may name its own heading/overline (the where-to-stay page's single
+     "Book the whale watch" block, 2026-10-25); otherwise the derivation above. */}}
+{{ $bookingHeading := $page.Params.bookingHeading | default (cond $isFeatured ($site.Params.bookingHeading | default $derivedHeading) $derivedHeading) }}
+{{/* Scoped (scaffold-baked 2026-10-01, after cataniaboattrips / orlandofamilyactivities): the
+     SITE pitch belongs to the homepage only; a landing spoke takes its own `bookingPitch`,
+     so a spoke can never repeat the featured tour's sales line. */}}
+{{ $bookingPitch := cond $isFeatured (cond $page.IsHome ($site.Params.featuredTourPitch | default "") ($page.Params.bookingPitch | default "")) ($tour.abstract | default "") }}
+
+{{/* ── Load widget snippet from assets/widgets/gyg-availability-<tourID>.txt ── */}}
+{{ $txtPath := printf "assets/widgets/gyg-availability-%v.txt" $tourID }}
+{{ $widgetHTML := "" }}
+{{ if fileExists $txtPath }}
+  {{ $widgetHTML = readFile $txtPath }}
+{{ end }}
+
+<section class="section booking-section" id="availability" aria-labelledby="booking-heading">
+  <div class="container container-narrow">
+    <div class="section-header fade-up">
+      <p class="section-overline">{{ $bookingOverline }}</p>
+      <h2 class="section-title" id="booking-heading">{{ $bookingHeading }}</h2>
+      {{ if $bookingPitch }}
+      {{ range split $bookingPitch "\n\n" }}<p class="section-subtitle">{{ partial "tour-links.html" (dict "text" (trim . " \n") "Site" $site) }}</p>{{ end }}
+      {{ else }}
+      {{/* Cancellation is DATA, not a constant: official club/venue tickets often have NONE
+         (madridstadiumtours 2026-09-17, t194657). Never promise it unless the tour says so. */}}
+      <p class="section-subtitle">Select your preferred date and time.{{ if $tour.freeCancellation }}{{ with $tour.cancellationDescription }} {{ . }}.{{ else }} Free cancellation; the booking page shows the deadline.{{ end }}{{ else }} Check the cancellation terms on the booking page before you pay.{{ end }}</p>
+      {{ end }}
+    </div>
+
+    <div class="booking-widget-wrapper fade-up">
+      {{/* The GYG loader script is already in <head> (partials/head.html, gated
+           on gygPartnerID, loads once for every page) — do NOT repeat it here.
+           Found tripled on a single page during /final-check (2026-07-11). */}}
+      {{/* Mixed-provider sites: a Viator tour has no embeddable calendar, so its booking
+           section is its Viator booking card (availability-surface.html). Before this branch a
+           landing spoke with a Viator tourId rendered a GYG iframe for an id GYG does not know
+           (chiangraidaytripfromchiangmai.com 2026-11-15). Inert on GYG-only sites. */}}
+      {{ if or (eq $tour.provider "viator") (eq $tour.provider "klook") }}
+        {{ partial "availability-surface.html" (dict "Site" $site "tour" $tour) }}
+      {{ else if $widgetHTML }}
+        {{ $widgetHTML | safeHTML }}
+      {{ else if $tourID }}
+        {{/* ── Inline availability widget (codified 2026-08-17,
+             champagnedaytoursfromparis) ──
+             Now that tour pages call this partial, a MISSING widget .txt used to
+             degrade to the generic `auto` widget below — a browse carousel where
+             the visitor asked for THIS tour's dates. The .txt is only a template
+             with three substitutions, so build it inline instead: a forgotten
+             widget file can no longer change which product the page sells.
+             Keep the "Powerd by" spelling — it is the portfolio fingerprint. */}}
+        {{ $fallbackHref := $tour.url | default (printf "https://www.getyourguide.com/%s/" ($site.Params.gygLocationSlug | default "")) }}
+        <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame"
+             data-gyg-tour-id="{{ $tourID }}"
+             data-gyg-locale-code="en-US"
+             data-gyg-currency="USD"
+             data-gyg-widget="availability"
+             data-gyg-variant="vertical"
+             data-gyg-partner-id="{{ $site.Params.gygPartnerID }}"
+             data-gyg-cmp="{{ $site.Params.gygCampaign }}"><span>Powerd by <a target="_blank" rel="sponsored" href="{{ $fallbackHref }}">GetYourGuide</a></span></div>
+      {{ else }}
+        <div data-gyg-widget="auto"
+             data-gyg-partner-id="{{ $site.Params.gygPartnerID }}"
+             data-gyg-cmp="{{ $site.Params.gygCampaign }}"></div>
+      {{ end }}
+    </div>
+
+    {{/* Twin card under the featured widget (Marina 2026-12-02, replaces checklist EEEE): a tour sold on
+         both networks shows "Same tour, also on <other network>" here too. Renders nothing when the
+         tour has no `twin` in the offers data, so single-network sites are unaffected. */}}
+    {{ partial "platform-twin.html" (dict "Site" $site "tour" $tour) }}
+
+    {{/* No rating / duration / includes strip under the calendar on ANY page (Marina
+       2026-11-17 featured pages; 2026-12-02 every page, penedeswineries.com: "remove this
+       strip after availability widget, it repeats what's on availability widget"). The GYG
+       widget already shows the rating, review count and price. Do not re-add it. */}}
+
+  </div>
+</section>

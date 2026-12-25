@@ -1,0 +1,26 @@
+{{/* Mixed reviews for a multi-destination homepage (Marina 2026-12-25): one real review per tour, the tour named and linked
+     to its page. Data: data/home_reviews.yaml (title, subtitle, items[]: tour, href, rating, date, text). Review texts are
+     verbatim; the reviewer is always "Verified guest". Inert without the data file. */}}
+{{ with hugo.Data.home_reviews }}
+<section class="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-overline">Guest Reviews</p>
+      <h2 class="section-title" id="reviews-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <div class="home-reviews-grid">
+      {{ range .items }}
+      <article class="review-card home-review" aria-label="Review of the {{ .tour }}">
+        <h3 class="home-review-tour"><a {{ partial "go-attrs.html" (dict "href" .href "id" .id) }}>{{ .tour }}</a></h3>
+        <div class="review-stars" role="img" aria-label="{{ .rating }} out of 5 stars">
+          {{ range seq .rating }}<svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>{{ end }}
+        </div>
+        <blockquote class="review-text"><p>"{{ .text }}"</p></blockquote>
+        <footer class="review-meta"><span class="review-name">Verified guest</span><span class="review-separator" aria-hidden="true">·</span><span class="review-date">{{ .date }}</span></footer>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,28 @@
+{{/* Ticket box for an attraction with no GetYourGuide listing (Marina 2026-12-25, paristhemepark.com). One place per page to change
+     when a seller changes: front matter `ticket:` { name, url, seller, sponsored, price, priceNote, rating, reviews, cancel, points[],
+     image, alt, checked, button }. sponsored: true = an affiliate link (rel="sponsored"); false = the attraction's own shop. */}}
+{{ with .Page.Params.ticket }}
+<section class="section booking-section" id="availability" aria-labelledby="booking-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      {{ with $.Page.Params.bookingOverline }}<p class="section-overline">{{ . }}</p>{{ end }}
+      <h2 class="section-title" id="booking-heading">{{ $.Page.Params.bookingHeading }}</h2>
+      {{ with $.Page.Params.bookingPitch }}<p class="section-subtitle">{{ . | markdownify }}</p>{{ end }}
+    </div>
+    <div class="ticket-box fade-up">
+      {{ with .image }}<div class="ticket-box-media"><img src="{{ . }}" alt="{{ $.Page.Params.ticket.alt }}" loading="lazy" width="800" height="600"></div>{{ end }}
+      <div class="ticket-box-body">
+        <h3 class="ticket-box-name">{{ .name }}</h3>
+        {{ if .rating }}<p class="ticket-box-rating"><span aria-hidden="true">★</span> {{ .rating }} <span>({{ .reviews }} reviews on {{ .seller }})</span></p>{{ end }}
+        <ul class="ticket-box-points" role="list">{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
+        {{ with .cancel }}<p class="ticket-box-cancel">{{ . }}</p>{{ end }}
+      </div>
+      <div class="ticket-box-buy">
+        <p class="ticket-box-price">From <strong>{{ .price }}</strong> {{ with .priceNote }}<span>{{ . }}</span>{{ end }}</p>
+        <a class="btn-primary btn-lg" href="{{ .url }}" target="_blank" rel="{{ if .sponsored }}sponsored nofollow noopener{{ else }}noopener{{ end }}">{{ .button | default "Check Tickets" }}</a>
+        <p class="ticket-box-checked">{{ if .sponsored }}Sold by {{ .seller }}.{{ else }}On {{ .seller }}.{{ end }} Price checked {{ .checked }}; it can change.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

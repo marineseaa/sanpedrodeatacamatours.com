@@ -1,0 +1,86 @@
+{{/* Generated explore hub — HOMEPAGE-CONVERSION-PATTERNS.md §5. Built from live
+     tours/guides sections, not hand-listed, so it grows as articles ship and
+     structurally cannot 404. Sits in the reading flow, after FAQ — distinct from
+     footer-seo-links.html (which is footer-only). Link styling: see #explore
+     rule in main.css. */}}
+{{ $site := .Site }}
+{{ $guides := where $site.RegularPages "Section" "guides" }}
+{{/* Tour pages are kyoto-page spokes (section "landing"); the where-to-stay page is not a tour. */}}
+{{ $tours  := where (where $site.RegularPages "Section" "in" (slice "tours" "landing")) "Layout" "!=" "stay" }}
+{{ if or $guides $tours }}
+{{/* EXPLORE-HUB BALANCED SPLIT. Columns are collected as data, then rendered in
+     one loop. When the two columns are uneven -- the longer holds at least 6 links
+     AND either 6 more than the shorter or 1.25x its count -- the longer list is
+     split into two halves, so the hub reads as three columns of similar height
+     instead of one short column beside a long one. The second half carries
+     `cont`: no visible heading (a spacer keeps both lists starting on the same
+     line at >= 900px), and below 900px it joins the card above it.
+     Marina: "whenever one of the 2 columns in this section is much longer than
+     the other one, split the longer column in two". Built for the FLAT design on
+     2026-09-22 (threshold lowered 2026-10-11, ulurukatatjutatours) but never
+     ported here, so standard builds kept a 23-tour column beside 7 guides
+     (materasassitour.com 2026-10-22). Same rule as hugo-site-factory-flat
+     patches/explore-hub.html -- change both together. */}}
+{{ $cols := slice }}
+{{ with $tours }}{{ $cols = $cols | append (slice (dict "title" ($site.Params.exploreHubToursLabel | default "Tours") "pages" . "gold" false "cont" false "group" "tours")) }}{{ end }}
+{{ with $guides }}{{ $cols = $cols | append (slice (dict "title" "Guides" "pages" . "gold" true "cont" false "group" "guides")) }}{{ end }}
+{{/* EXPLORE-HUB BALANCED SPLIT + EXPLORE-HUB THREE-COLUMN BALANCE: rules in
+     partials/explore-hub-balance.html (Marina 2026-11-18). */}}
+{{/* Named groups (Marina 2026-12-25): params.exploreHubGroups [{key,title}] + front matter hubGroup on each page.
+     A page without hubGroup is reported at build, so none goes missing from the list. */}}
+{{ with $site.Params.exploreHubGroups }}
+  {{ $cols = slice }}
+  {{ range . }}{{ $g := . }}{{ with where $site.RegularPages "Params.hubgroup" $g.key }}{{ $cols = $cols | append (slice (dict "title" $g.title "pages" .ByWeight "gold" (ne $g.key "places") "cont" false "group" $g.key)) }}{{ end }}{{ end }}
+  {{ range where $site.RegularPages "Section" "in" (slice "landing" "guides") }}{{ if not .Params.hubGroup }}{{ warnf "explore hub: %s has no hubGroup" .RelPermalink }}{{ end }}{{ end }}
+{{ end }}
+{{ $cols = partial "explore-hub-balance.html" $cols }}
+<section class="section explore-section" id="explore" aria-labelledby="explore-heading">
+  <div class="container">
+
+    <div class="section-header fade-up">
+      {{/* Kit follow-up fixed 2026-11-20 (snoqualmiefallsfromseattle.com, owner ChatGPT review / owner-rules O20, O52): string is a param. */}}
+      <p class="section-overline">{{ $site.Params.exploreHubOverline | default "Plan Your Visit" }}</p>
+      <h2 class="section-title" id="explore-heading">{{ $site.Params.exploreHubTitle | default "Every Guide and Tour on This Site" }}</h2>
+      <p class="section-subtitle">{{ $site.Params.exploreHubSubtitle | default "Every tour and planning guide on this site, in one place." }}</p>
+    </div>
+
+    <div class="highlights-grid explore-grid">
+      {{ range $cols }}
+      <div class="highlights-col{{ if .cont }} explore-col--cont{{ end }}{{ if gt (len .blocks) 1 }} explore-col--stacked{{ end }}" data-explore-group="{{ .group }}">
+        {{ range $bi, $blk := .blocks }}
+          {{ if $blk.cont }}
+          <p class="highlights-col-title explore-col-spacer" aria-hidden="true">&nbsp;</p>
+          {{ else }}
+          <h3 class="highlights-col-title{{ if $bi }} explore-col-title--next{{ end }}">
+            {{ if in (slice "guides" "planning") $blk.group }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="20" height="20" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            {{ else }}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="20" height="20" aria-hidden="true">
+              <path d="M2 21c.6-1.5 3.5-3 5-3 1.7 0 3.3 1.5 5 1.5S15.3 18 17 18c1.5 0 4.4 1.5 5 3"/>
+              <path d="M4 18l1-8 6-2 6 2 1 8"/>
+            </svg>
+            {{ end }}
+            {{ $blk.title }}
+          </h3>
+          {{ end }}
+          <ul class="highlights-list" role="list">
+            {{ $gold := $blk.gold }}
+            {{ range $blk.pages }}
+            <li class="highlight-item">
+              <svg class="highlight-check{{ if $gold }} highlight-check--gold{{ end }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span><a href="{{ .RelPermalink }}">{{ .Params.hubTitle | default (.Params.h1 | default .Title) }}</a></span>
+            </li>
+            {{ end }}
+          </ul>
+        {{ end }}
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

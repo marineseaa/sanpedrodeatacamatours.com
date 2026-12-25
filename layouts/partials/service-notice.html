@@ -1,0 +1,19 @@
+{{- /* service-notice.html: a dated operational notice (vessel swap, closure, season change) from
+     data/service_notice.yaml. Owner 2026-12-12 (neworleansjazzdinnercruise.com SEO audit). Shown on the homepage
+     and on pages with `serviceNotice: true`, only between `from` and `until`; a small script hides it in the
+     browser after `until`, so a site that is not rebuilt never shows a stale notice. The link is an official
+     source (plain link, not sponsored). */ -}}
+{{- $n := hugo.Data.service_notice -}}
+{{- $p := .Page -}}
+{{- if and $n (or $p.IsHome $p.Params.serviceNotice) -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- if and (ge $today $n.from) (le $today $n.until) -}}
+<aside class="service-notice" role="note" data-until="{{ $n.until }}">
+  <div class="container">
+    <p><strong class="service-notice-label">{{ $n.label | default "Update" }}{{ with $n.checked }}, checked {{ (time .).Format "January 2, 2006" }}{{ end }}:</strong>
+    {{ $n.text }}{{ with $n.linkURL }} <a href="{{ . }}" target="_blank" rel="noopener">{{ $n.linkText | default "Official source" }}</a>{{ end }}</p>
+  </div>
+</aside>
+<script>(function(){var e=document.currentScript.previousElementSibling,u=e&&e.getAttribute('data-until');if(u&&new Date().toISOString().slice(0,10)>u)e.remove();})();</script>
+{{- end -}}
+{{- end -}}

@@ -1,0 +1,18 @@
+{{/* prices-checked.html: one line under a block that shows prices, saying when they were checked
+     and in which currency (2026-11-18 conversion audit: "Display 'Price checked <date>' near the
+     comparison rather than a generic footer date").
+     Usage: {{ partial "prices-checked.html" (dict "offers" $listOfOffers) }}
+     Uses the LATEST priceCheckedDate among the offers shown (falls back to scrapedAt); prints nothing
+     when none carries a date. Currency from the offers (all USD here). */}}
+{{- $latest := "" -}}{{- $cur := "" -}}{{- $partners := dict -}}
+{{- range .offers -}}
+  {{- $d := .priceCheckedDate | default .priceReadDate | default .scrapedAt | default "" -}}
+  {{- $d = substr (string $d) 0 10 -}}
+  {{- if and $d (gt $d $latest) -}}{{- $latest = $d -}}{{- end -}}
+  {{- with .currency -}}{{- $cur = . -}}{{- end -}}
+  {{- with .url -}}{{- if strings.Contains . "viator." -}}{{- $partners = merge $partners (dict "Viator" true) -}}{{- else if strings.Contains . "getyourguide." -}}{{- $partners = merge $partners (dict "GetYourGuide" true) -}}{{- else if strings.Contains . "klook.com" -}}{{- $partners = merge $partners (dict "Klook" true) -}}{{- end -}}{{- end -}}
+{{- end -}}
+{{- if $latest -}}
+{{- $names := slice -}}{{- range $k, $_ := $partners -}}{{- $names = $names | append $k -}}{{- end -}}
+<p class="prices-checked">Prices in {{ if eq $cur "USD" }}US dollars{{ else if eq $cur "NZD" }}NZ dollars{{ else }}{{ $cur }}{{ end }}{{ with $names }} on {{ delimit . " and " }}{{ end }}, checked {{ (time $latest).Format (cond (eq site.Language.Locale "en-US") "January 2, 2006" "2 January 2006") }}. The live price is on the booking page.</p>
+{{- end -}}

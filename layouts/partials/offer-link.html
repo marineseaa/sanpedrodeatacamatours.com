@@ -1,0 +1,32 @@
+{{/* offer-link.html: a tour or product NAME linked to its own GetYourGuide or Viator listing.
+     Rule (Marina 2026-11-18, franzjosefhelicopterflights.com): whenever a block names or compares
+     products (comparison table column headers, duration chart rows, any tour list), the name is a
+     clickable link to that tour's GYG/Viator listing.
+
+     Usage: {{ partial "offer-link.html" (dict "id" 398555 "label" "Glacier and alpine landing") }}
+            {{ partial "offer-link.html" (dict "offer" $offer "label" $label) }}
+
+     The URL comes from the offers JSON (site.Params.offersDataKey), looked up by id, so it lives in
+     one place. Static href = the BARE listing URL (no partner_id/cmp in static HTML); js/main.js
+     decorates data-gyg-href (GYG) or data-affiliate-href (Viator sites) at runtime and keeps the
+     static link working without JS (/final-check-short check 4). Unknown id -> build error on purpose:
+     a silent fallback ships a dead or wrong-product link. */}}
+{{- $o := .offer -}}
+{{- if and (not $o) .id -}}
+  {{- range (index hugo.Data site.Params.offersDataKey) -}}
+    {{- if eq (string .id) (string $.id) -}}{{- $o = . -}}{{- end -}}
+  {{- end -}}
+  {{- if not $o -}}{{- errorf "offer-link: tour %v not found in data/%s.json" .id site.Params.offersDataKey -}}{{- end -}}
+{{- end -}}
+{{- $label := .label | default ($o.shortTitle | default $o.title) -}}
+{{- $url := partial "bare-url.html" ($o.url | default "") -}}
+{{- if not $url -}}{{- errorf "offer-link: tour %v has no url" $o.id -}}{{- end -}}
+{{- if strings.Contains $url "getyourguide." -}}
+<a class="offer-link" href="{{ $url }}" data-gyg-href="{{ $url }}" target="_blank" rel="sponsored nofollow noopener">{{ $label }}</a>
+{{- else if strings.Contains $url "klook.com" -}}
+<a class="offer-link" href="{{ $url }}" data-klook-href="{{ $url }}" target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $label }}</a>
+{{- else if strings.Contains $url "viator." -}}
+<a class="offer-link" href="{{ $url }}" data-affiliate-href="{{ $url }}" target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $label }}</a>
+{{- else -}}
+<a class="offer-link" href="{{ $url }}" target="_blank" rel="noopener">{{ $label }}</a>
+{{- end -}}

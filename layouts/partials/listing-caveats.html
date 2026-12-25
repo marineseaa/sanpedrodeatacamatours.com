@@ -1,0 +1,29 @@
+{{/* listing-caveats.html - "N things the listing doesn't say" (Marina 2026-11-17, mitaivillage.com).
+     Data: data/caveats.yaml {overline,title,subtitle,items[{title,body,tip,source}],note}.
+     Built from the 1-3 star reviews _gyg_reviews_to_offers.py writes to caveats_<id>.json:
+     group them into themes, count each theme, PARAPHRASE (never quote a guest), and give one
+     practical tip per item. Every item names its source in the DATA file (not shown on the page; gate: _audit_decision_blocks.py).
+     Honest caveats sell: the reader trusts the yes once the site has said the no. Inert without data. */}}
+{{ with (partial "page-data.html" (dict "page" .Page "key" "caveats")) }}
+<section class="section caveats-section" id="before-you-book" aria-labelledby="caveats-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      {{ with .overline }}<p class="section-overline">{{ . }}</p>{{ end }}
+      <h2 class="section-title" id="caveats-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <ol class="caveats-grid">
+      {{ range .items }}
+      <li class="caveat-card fade-up">
+        <h3 class="caveat-title">{{ .title }}</h3>
+        <p class="caveat-body">{{ .body | markdownify }}</p>
+        {{ with .tip }}<p class="caveat-tip"><span class="caveat-tip-label">What to do</span> {{ . | markdownify }}</p>{{ end }}
+      </li>
+      {{ end }}
+    </ol>
+    {{/* No "Source:" line under each card and no closing method note (Marina 2026-11-18, abeltasmankayaktour.com:
+         "remove these notes altogether"). Keep `source:` and `note:` in data/caveats.yaml as the research
+         trail; _audit_decision_blocks.py checks every item has a source there. */}}
+  </div>
+</section>
+{{ end }}

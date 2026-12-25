@@ -1,0 +1,31 @@
+{{/* decision-fit.html - "Is it for you?" fit / consider-elsewhere columns (Marina 2026-11-17, mitaivillage.com).
+     Data: data/fit.yaml {overline,title,subtitle,book{label,items[{text}]},skip{label,items[{text,link{url,label}}]}}.
+     Every skip line sends the reader to the better choice ON THIS SITE, so a "not for me" visitor
+     stays and books something else. Gate: _audit_decision_blocks.py (every skip has an internal link).
+     Inert without the data file. */}}
+{{ with (partial "page-data.html" (dict "page" .Page "key" "fit")) }}
+<section class="section fit-section" id="is-it-for-you" aria-labelledby="fit-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      {{ with .overline }}<p class="section-overline">{{ . }}</p>{{ end }}
+      <h2 class="section-title" id="fit-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <div class="fit-grid">
+      {{ with .book }}
+      <div class="fit-col fit-book fade-up">
+        <h3 class="fit-label"><span class="fit-mark" aria-hidden="true">✓</span> {{ .label | default "A good fit if…" }}</h3>
+        <ul class="fit-list">{{ range .items }}<li>{{ .text | markdownify }}</li>{{ end }}</ul>
+        {{ if and (eq $.Page.Layout "destination") (not $.Page.Params.tourId) }}{{ with $.Page.Params.heroCTAPrimary }}<a class="btn-primary fit-cta" href="{{ $.Page.Params.heroCTAPrimaryHref }}">{{ . }}</a>{{ end }}{{ else }}<a class="btn-primary fit-cta" href="#availability">Check Dates</a>{{ end }}
+      </div>
+      {{ end }}
+      {{ with .skip }}
+      <div class="fit-col fit-skip fade-up">
+        <h3 class="fit-label"><span class="fit-mark" aria-hidden="true">✗</span> {{ .label | default "Consider somewhere else if…" }}</h3>
+        <ul class="fit-list">{{ range .items }}<li>{{ .text | markdownify }}{{ with .link }} <a class="fit-alt" href="{{ .url }}">{{ .label }} →</a>{{ end }}</li>{{ end }}</ul>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

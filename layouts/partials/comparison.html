@@ -1,0 +1,190 @@
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ $compKey := $page.Params.comparisonDataKey | default "comparison" }}
+{{ $data := index hugo.Data $compKey }}
+{{ $price := $tour.formattedStartingPrice | default "$179" }}
+{{ $priceCategory := $tour.priceCategory | default "per person" }}
+
+{{/* Extract partner ID from widget file for affiliate links */}}
+{{ $tourID := $page.Params.tourId | default $site.Params.featuredTourID | default $site.Params.gygWidgetTourID }}
+{{ $txtPath := printf "assets/widgets/gyg-availability-%v.txt" $tourID }}
+{{ $partnerID := "" }}
+{{ if fileExists $txtPath }}
+  {{ $widgetHTML := readFile $txtPath }}
+  {{ $match := index (findRE `data-gyg-partner-id="[^"]+"` $widgetHTML) 0 }}
+  {{ $partnerID = replaceRE `data-gyg-partner-id="([^"]+)"` "$1" $match }}
+{{ end }}
+{{ $campaign := $site.Params.gygCampaign | default "" }}
+
+{{/* A page with no comparison data (comparisonDataKey pointing at nothing) renders no section: never chrome over nothing. (icefishingtourfinland 2026-11-13) */}}
+{{ if $data.columns }}
+<section class="section comparison-section" id="comparison" aria-labelledby="comparison-heading">
+  <div class="container">
+
+    <div class="section-header fade-up">
+      <h2 class="section-title" id="comparison-heading">{{ $data.title }}</h2>
+      <p class="section-subtitle">{{ $data.subtitle }}</p>
+    </div>
+
+    {{/* cards design: pager for the sideways scroll. The row labels and the highlighted column stay in place;
+         the arrows move the other columns one at a time. Hidden while the whole table fits. */}}
+    <div class="picks-pager comparison-pager" data-cmp-pager hidden>
+      <span class="picks-count" data-cmp-count aria-live="polite">1 / 1</span>
+      <button type="button" class="picks-arrow" data-cmp-prev aria-label="Previous option">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button type="button" class="picks-arrow" data-cmp-next aria-label="Next option">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+    <div class="comparison-wrapper comparison-wrapper--labels-pinned fade-up" data-cmp-wrap tabindex="0" role="region" aria-label="Comparison table: scroll sideways to see all options">
+      <table class="comparison-table" style="--cmp-cols: {{ len $data.columns }}" aria-label="{{ $site.Params.comparisonAriaLabel | default "Comparison of tour options" }}">
+        <thead>
+          <tr>
+            <th scope="col" class="comparison-label-col">
+              <span class="sr-only">Feature</span>
+            </th>
+            {{ range $i, $col := $data.columns }}
+            <th scope="col" class="comparison-col{{ if $col.highlight }} comparison-col--highlight{{ end }}">
+              {{ if $col.badge }}
+              <span class="comparison-badge" aria-label="Recommended">{{ $col.badge }}</span>
+              {{ end }}
+              {{/* Column = a product: its NAME links to its own GYG/Viator listing (Marina 2026-11-18,
+                   franzjosefhelicopterflights.com). tourId -> offers JSON (offer-link.html); else an
+                   external col.url (e.g. a GYG category page); a column that is not something you can
+                   book (notATour: true, e.g. "Walk it yourself") stays plain text.
+                   Gate: _audit_decision_blocks.py LINKS. */}}
+              {{- /* the highlighted column is the page's own tour when it names no tourId */ -}}
+              {{- $cid := $col.tourId | default (cond (and $col.highlight (not $col.url)) $tourID "") -}}
+              {{- $co := dict -}}{{- with $cid -}}{{- range (index hugo.Data ($page.Params.dataKey | default $site.Params.offersDataKey)) -}}{{- if eq (string .id) (string $cid) -}}{{- $co = . -}}{{- end -}}{{- end -}}{{- end -}}
+              {{- if and $col.tourId (not $co.url) -}}{{- errorf "comparison: column %q tourId %v not in the offers JSON" $col.label $col.tourId -}}{{- end -}}
+              {{- if $co.url -}}{{ partial "offer-link.html" (dict "offer" $co "label" $col.label) }}
+              {{- else if and $col.url (or (hasPrefix $col.url "https://") (hasPrefix $col.url "http://")) -}}
+                {{- $u := $col.url -}}{{- if not (in $u "klook.com") -}}{{- $u = index (split $u "?") 0 -}}{{- end -}}
+                {{- if strings.Contains $u "getyourguide." -}}<a class="offer-link" href="{{ $u }}" data-gyg-href="{{ $u }}" target="_blank" rel="sponsored nofollow noopener">{{ $col.label }}</a>
+                {{- else if strings.Contains $u "klook.com" -}}<a class="offer-link" href="{{ $u }}" data-klook-href="{{ $u }}" target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $col.label }}</a>
+                {{- else if strings.Contains $u "viator." -}}<a class="offer-link" href="{{ $u }}" data-affiliate-href="{{ $u }}" target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $col.label }}</a>
+                {{- else -}}<a class="offer-link" href="{{ $u }}" target="_blank" rel="noopener"{{ if $col.notATour }} data-not-a-tour{{ end }}>{{ $col.label }}</a>{{- end -}}
+              {{- else -}}<span{{ if $col.notATour }} data-not-a-tour{{ end }}>{{ $col.label }}</span>{{- end }}
+            </th>
+            {{ end }}
+          </tr>
+        </thead>
+        <tbody>
+          {{ range $rowIndex, $row := $data.rows }}
+          <tr>
+            <th scope="row" class="comparison-row-label">{{ $row.label }}</th>
+            {{ range $i, $val := $row.values }}
+            {{ $col := index $data.columns $i }}
+            <td class="comparison-cell{{ if $col.highlight }} comparison-cell--highlight{{ end }}">
+              {{- if and (eq $row.label "Starting Price") $col.highlight -}}
+                From {{ $price }} {{ $priceCategory }}
+              {{- else -}}
+                {{- $val -}}
+              {{- end -}}
+            </td>
+            {{ end }}
+          </tr>
+          {{ end }}
+
+          {{/* ── Per-column CTA row ── */}}
+          <tr class="comparison-cta-row">
+            <th scope="row" class="comparison-row-label"></th>
+            {{ range $i, $col := $data.columns }}
+            <td class="comparison-cell comparison-cta-cell{{ if $col.highlight }} comparison-cell--highlight{{ end }}">
+              {{ if $col.highlight }}
+                <a href="{{ $col.ctaHref | default "#availability" }}" class="btn-primary btn-sm comparison-btn">
+                  {{ $col.cta | default "Book Now" }}
+                </a>
+              {{ else if and (not $col.url) $col.tourId }}
+                {{/* Column names a tour but no url: button to that offer's own listing, attributes by host
+                     (Viator columns got no button before; tromsonorthernlightssafari.com 2026-12-05). */}}
+                {{- $bo := dict -}}{{- range (index hugo.Data ($page.Params.dataKey | default $site.Params.offersDataKey)) -}}{{- if eq (string .id) (string $col.tourId) -}}{{- $bo = . -}}{{- end -}}{{- end -}}
+                {{ with $bo.url }}{{ $bu := . }}{{ if not (in $bu "klook.com") }}{{ $bu = index (split $bu "?") 0 }}{{ end }}
+                <a href="{{ $bu }}" {{ partial "aff-attr.html" (dict "url" $bu) }} class="btn-outline btn-sm comparison-btn" target="_blank" rel="sponsored nofollow noopener">
+                  {{ $col.cta | default (cond (strings.Contains $bu "viator.") "Check Availability" "Check Availability") }}
+                </a>
+                {{ end }}
+              {{ else if $col.url }}
+                {{/* A column URL is EITHER a bare GYG destination OR one of this
+                     site's own pages — the column-order rule in data/comparison.yaml
+                     explicitly invites the second ("the option we steer people away
+                     from" usually links to our own guide). Decide which, and emit
+                     the affiliate attributes ONLY for the first.
+
+                     rel must match reality: "sponsored nofollow" on an internal
+                     link tells Google not to follow a link to our own spoke page,
+                     and a mis-tagged link is itself a disclosure error. js/main.js
+                     has always got this right at runtime (`isGYGUrl(bare) ? ... `);
+                     this template shipped the sponsored rel unconditionally, so the
+                     static HTML Google crawls was wrong until JS ran.
+                     (greatoceanroad-tours.com 2026-09-11, /final-check-short §4.) */}}
+                {{ $isExternal := or (hasPrefix $col.url "http://") (hasPrefix $col.url "https://") }}
+                {{ if $isExternal }}
+                {{/* Bare GYG URL only — partner_id/utm/cmp appended at runtime by
+                     js/main.js (data-gyg-href) so they never sit in static HTML (/final-check §4). */}}
+                {{/* href MUST be present alongside data-gyg-href — see layouts/tour/single.html
+                     (codified 2026-08-16, mountfujiprivatetours). */}}
+                <a href="{{ $col.url }}" {{ partial "aff-attr.html" (dict "url" $col.url) }} class="btn-outline btn-sm comparison-btn" target="_blank" rel="sponsored nofollow noopener">
+                  {{ $col.cta | default "View Options" }}
+                </a>
+                {{ else }}
+                <a href="{{ $col.url }}" class="btn-outline btn-sm comparison-btn">
+                  {{ $col.cta | default "View Options" }}
+                </a>
+                {{ end }}
+              {{ end }}
+            </td>
+            {{ end }}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    {{/* When were these prices checked? Same column -> offer resolution as the header links. */}}
+    {{- $shown := slice -}}
+    {{- range $data.columns -}}
+      {{- $col := . -}}
+      {{- $cid := $col.tourId | default (cond (and $col.highlight (not $col.url)) $tourID "") -}}
+      {{- with $cid -}}{{- range (index hugo.Data ($page.Params.dataKey | default $site.Params.offersDataKey)) -}}{{- if eq (string .id) (string $cid) -}}{{- $shown = $shown | append . -}}{{- end -}}{{- end -}}{{- end -}}
+    {{- end -}}
+    {{/* data `checked:` replaces the generic line when the table prints operator fares rather than the booking platform's (wakatipucruise.com 2026-12-12) */}}
+    {{ with $data.checked }}<p class="prices-checked">{{ . }}</p>{{ else }}{{ partial "prices-checked.html" (dict "offers" $shown) }}{{ end }}
+    {{ with $data.moreText }}<p class="comparison-more"><a href="{{ $data.moreHref }}">{{ . }}</a></p>{{ end }}
+
+  </div>
+</section>
+<script>
+(function () {
+  var sec = document.getElementById('comparison'); if (!sec) return;
+  var wrap = sec.querySelector('[data-cmp-wrap]'), pager = sec.querySelector('[data-cmp-pager]');
+  if (!wrap || !pager) return;
+  var count = pager.querySelector('[data-cmp-count]'), prev = pager.querySelector('[data-cmp-prev]'), next = pager.querySelector('[data-cmp-next]');
+  var head = wrap.querySelectorAll('thead th'), labelCol = head[0];
+  /* Only the row labels are pinned (owner rule 2026-12-05): each arrow click moves one option column. */
+  function step() { var c = head[1]; return c ? c.offsetWidth : wrap.clientWidth; }
+  function update() {
+    wrap.style.setProperty('--cmp-left', labelCol.offsetWidth + 'px');
+    var max = wrap.scrollWidth - wrap.clientWidth, w = step();
+    var pages = max > 4 ? Math.ceil((max - 4) / w) + 1 : 1;
+    var page = Math.min(pages, Math.round(wrap.scrollLeft / w) + 1);
+    if (wrap.scrollLeft > max - 4) page = pages;
+    pager.hidden = pages < 2;
+    count.textContent = page + ' / ' + pages;
+    prev.disabled = wrap.scrollLeft < 4; next.disabled = wrap.scrollLeft > max - 4;
+    wrap.classList.toggle('is-scrolled', wrap.scrollLeft > 4);
+  }
+  function go(dir) {
+    var w = step(), smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var target = (Math.round(wrap.scrollLeft / w) + dir) * w;
+    wrap.scrollTo({ left: target, behavior: smooth ? 'smooth' : 'auto' });
+  }
+  prev.addEventListener('click', function () { go(-1); });
+  next.addEventListener('click', function () { go(1); });
+  wrap.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  update();
+})();
+</script>
+{{ end }}

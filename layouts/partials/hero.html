@@ -1,0 +1,116 @@
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+
+{{/* Prefer an explicit heroImage override (page > site param); otherwise fall
+     back to the featured tour's first photo. Lets a site pin a hand-picked hero
+     (e.g. a self-hosted destination photo) without touching this partial. */}}
+{{ $heroImg := $page.Params.heroImage | default $site.Params.heroImage | default "" }}
+{{ if not $heroImg }}
+  {{ $heroImgRaw := partial "first-image.html" $tour.images }}
+  {{ $heroResolved := partial "img-src.html" (dict "src" $heroImgRaw "alt" ($tour.title | default "") "Site" $site) }}
+  {{ $heroImg = $heroResolved.src }}
+{{ end }}
+{{ $title    := $page.Params.h1 | default ($page.Title | default ($tour.title | default $site.Params.siteName)) }}
+{{ $subtitle := $page.Params.heroSubtitle | default $site.Params.heroSubtitle | default $tour.abstract | default $site.Params.siteDescription }}
+{{ $overline := $page.Params.heroOverline | default $site.Params.heroOverline | default "" }}
+{{ $price    := $tour.formattedStartingPrice | default "" }}
+{{ $per      := $tour.priceCategory | default "per person" }}
+
+{{/* Responsive hero background: CSS background-image can't use srcset, so we
+     media-query-swap the url() with !important (the only way to beat an
+     inline style's specificity from a stylesheet-equivalent rule) when the
+     site ships "-800w"/"-1200w" siblings alongside the hero photo. Matches
+     the <link rel="preload" imagesrcset> breakpoints in head.html so the
+     preloaded variant is the one actually painted — no wasted double-fetch.
+     Codified 2026-07-11 (versaillespalace-tour /final-check pass). */}}
+{{ $heroBase := "" }}
+{{ $heroExt := "" }}
+{{ $hasVariants := false }}
+{{ with $heroImg }}
+  {{ $heroExt = path.Ext . }}
+  {{ $heroBase = strings.TrimSuffix $heroExt . }}
+  {{ $hasVariants = and (not (hasPrefix . "http")) (fileExists (printf "static%s-800w%s" $heroBase $heroExt)) (fileExists (printf "static%s-1200w%s" $heroBase $heroExt)) }}
+{{ end }}
+
+<section class="hero" id="hero"
+  {{ with $heroImg }}style="background-image: url('{{ . }}'){{ with $page.Params.heroPosition }}; background-position: {{ . | safeCSS }}{{ end }}"{{ end }}
+  aria-label="Hero — {{ $title }}">
+
+  {{ if $hasVariants }}
+  <style>
+    @media (max-width: 800px) {
+      #hero { background-image: url('{{ $heroBase }}-800w{{ $heroExt }}') !important; }
+    }
+    @media (min-width: 801px) and (max-width: 1200px) {
+      #hero { background-image: url('{{ $heroBase }}-1200w{{ $heroExt }}') !important; }
+    }
+  </style>
+  {{ end }}
+
+  <div class="hero-overlay" aria-hidden="true"></div>
+  {{/* The hero photo is a CSS background, so it has no alt. Describe it for screen readers from heroImageAlt
+       (or heroAlt, the rome designs' name), page then site. Before 2026-11-20 spokes set heroImageAlt and it
+       rendered nowhere (snoqualmiefallsfromseattle.com). */}}
+  {{ with $page.Params.heroImageAlt | default $page.Params.heroAlt | default $site.Params.heroImageAlt | default $site.Params.heroAlt }}<span class="sr-only" role="img" aria-label="{{ . }}"></span>{{ end }}
+
+  <div class="container hero-content">
+    <div class="hero-text fade-up">
+      <p class="hero-overline">{{ $overline }}</p>
+      {{/* "Search phrase: Named attractions" H1 (owner rule O27, copenhagenamusementpark.com 2026-11-18):
+           the part after ": " renders as a smaller second line so a full H1 still fits the first screen;
+           the colon stays in the text (visually hidden) for search and screen readers. */}}
+      {{ $tparts := split $title ": " }}
+      <h1 class="hero-title">{{ if gt (len $tparts) 1 }}{{ index $tparts 0 }}<span class="hero-title-sep">: </span><span class="hero-title-sub">{{ delimit (after 1 $tparts) ": " }}</span>{{ else }}{{ $title }}{{ end }}</h1>
+      {{- /* A blank line in heroSubtitle starts a new paragraph (owner-written two-paragraph intro, O149, 2026-12-01). */ -}}
+      {{ range split $subtitle "\n\n" }}<p class="hero-subtitle">{{ partial "tour-links.html" (dict "text" (trim . " \n") "Site" $site) }}</p>{{ end }}
+
+      {{ if $tour.badges }}
+      <div class="hero-badges" aria-label="Tour badges">
+        {{ range $tour.badges }}
+        <span class="hero-badge">{{ . }}</span>
+        {{ end }}
+      </div>
+      {{ end }}
+
+      {{/* A page can point either button elsewhere (heroCTAPrimaryHref /
+           heroCTASecondaryHref): the where-to-stay page sends the primary to
+           its hotel picks and the secondary to the one tour block, because it
+           has no #how-it-works section (2026-10-25). Defaults unchanged. */}}
+      <div class="hero-actions">
+        <a href="{{ $page.Params.heroCTAPrimaryHref | default "#availability" }}" class="btn-primary btn-lg">
+          {{ $page.Params.heroCTAPrimary | default $site.Params.heroCTAPrimary | default "Check Availability & Book" }}
+        </a>
+        {{/* A "Compare ..." button goes to the comparison when the homepage has one (owner 2026-12-12: it went to
+             #how-it-works). Other labels ("How the Day Runs", "See the Four Stops") keep #how-it-works. */}}
+        {{- $secLabel := $page.Params.heroCTASecondary | default $site.Params.heroCTASecondary | default "How It Works" }}
+        <a href="{{ $page.Params.heroCTASecondaryHref | default (cond (and $page.IsHome (isset hugo.Data "comparison") (hasPrefix $secLabel "Compare")) "#comparison" "#how-it-works") }}" class="btn-secondary btn-lg">
+          {{ $secLabel }}
+        </a>
+      </div>
+    </div>
+
+    {{/* hideHeroPrice: a page that does not sell the tour in its hero (the
+         where-to-stay page) must not wear the tour's price badge. */}}
+    {{/* A live tile in the trust band (conditionsTile, homepage) replaces the price badge, as the full
+         strip does: the hero must clear the fold (abeltasmankayaktour.com 2026-11-18, F6 828 > 800 px). */}}
+    {{ $liveTile := and $page.IsHome site.Params.conditionsTile }}
+    {{ if and $price (not $page.Params.hideHeroPrice) (not $liveTile) }}
+    <div class="hero-price-badge fade-up" aria-label="Starting price: {{ $price }} {{ $per }}">
+      <span class="price-from">From</span>
+      <span class="price-amount">{{ $price }}</span>
+      <span class="price-per">{{ $per }}</span>
+      {{ if $tour.freeCancellation }}
+      <span class="price-free-cancel">Free cancellation</span>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </div>
+
+</section>

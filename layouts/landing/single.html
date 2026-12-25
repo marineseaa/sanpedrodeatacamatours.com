@@ -1,0 +1,49 @@
+{{ define "main" }}
+  {{/* Landing page: same component stack as the homepage, but driven by page
+       front matter (tourId, dataKey, hero/CTA/FAQ overrides). The $tour dict is
+       already loaded into Scratch by baseof.html via the "landing" type branch. */}}
+  {{ $tour := .Scratch.Get "tour" | default dict }}
+
+  {{ $ctx := dict "Site" .Site "Page" . "tour" $tour }}
+
+  {{/* timeline.html is intentionally NOT called here — it reads the single
+       site-level data/timeline.yaml, which is homepage-specific content;
+       repeating it verbatim on every landing page would misdirect a spoke
+       page's visitor back to the wrong tour. Give a landing page its own
+       timeline only by forking the partial with a page-scoped data lookup. */}}
+  {{ partial "breadcrumb-landing.html" $ctx }}
+  {{ partial "hero.html"           $ctx }}
+  {{ partial "service-notice.html"  $ctx }}
+  {{ partial "trust-band.html"     $ctx }}
+  {{ partial "booking-widget.html" $ctx }}
+  {{ partial "highlights.html"     $ctx }}
+  {{/* a page with its own data set (dataSet, e.g. data/dest/cotswolds/) can add stop cards and the fit block */}}
+  {{ if .Params.dataSet }}{{ partial "see-highlights.html" $ctx }}{{ end }}
+  {{ partial "how-it-works.html"   $ctx }}
+  {{ partial "gallery.html"        $ctx }}
+  {{ partial "comparison.html"     $ctx }}
+  {{ if .Params.dataSet }}{{ partial "decision-fit.html" $ctx }}{{ end }}
+  {{ partial "experiences.html"    $ctx }}
+
+  {{/* ── Optional editorial body (renders the page's markdown if present) ── */}}
+  {{ if .Content }}
+  <section class="section editorial-section" id="guide" aria-labelledby="editorial-heading">
+    <div class="container container-narrow">
+      <div class="section-header fade-up">
+        {{ with .Params.editorialOverline }}<p class="section-overline">{{ . }}</p>{{ end }}
+        {{ with .Params.editorialTitle }}<h2 class="section-title" id="editorial-heading">{{ . }}</h2>{{ end }}
+        {{ with .Params.editorialSubtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+      </div>
+      <div class="prose editorial-prose fade-up">
+        {{ .Content }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ partial "reviews.html"        $ctx }}
+  {{ partial "cta-band.html"       $ctx }}
+  {{ partial "alt-tours.html"      $ctx }}
+  {{ partial "faq.html"            $ctx }}
+  {{ partial "explore-hub.html"    $ctx }}
+{{ end }}

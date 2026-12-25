@@ -1,70 +1,281 @@
-'use strict';
-document.body.classList.add('js');
-const partner = document.body.dataset.partner;
-const campaign = document.body.dataset.campaign;
-document.querySelectorAll('a[data-gyg-href]').forEach(a => {
-  const url = new URL(a.dataset.gygHref);
-  url.searchParams.set('partner_id', partner);
-  url.searchParams.set('cmp', campaign);
-  a.setAttribute('href', url.toString());
-});
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('#site-nav');
-toggle?.addEventListener('click', () => {
-  const open = toggle.getAttribute('aria-expanded') !== 'true';
-  toggle.setAttribute('aria-expanded', String(open));
-  nav.classList.toggle('open', open);
-});
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && nav?.classList.contains('open')) {
-    nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.focus();
+/**
+ * Travel Niche — Main JS
+ * Vanilla JS, no dependencies.
+ */
+
+/* ── Config — MIXED PROVIDER (GetYourGuide + Viator) ──
+   Affiliate params are injected at RUNTIME so they never sit in static HTML
+   (/final-check §4). Decoration is chosen by the destination HOST, not by the
+   attribute, so a Viator URL can never carry GYG params or the reverse
+   (kit memory feedback_mixed_provider_site). GYG partner id comes from this
+   project's gyg_analytics_head_code.txt; Viator pid/mcid are this account's
+   (viator-tours skill). Keep all of these in sync with hugo.toml [params]. */
+const GYG_PARTNER_ID = '1MSALBX';
+const GYG_CAMPAIGN   = 'sanpedrodeatacamatours';
+const AFFILIATE_PID      = 'P00285896';
+const AFFILIATE_MCID     = '42383';
+const AFFILIATE_CAMPAIGN = 'sanpedrodeatacamatours-viator';
+/* Featured tour (homepage) — used only by [data-gyg-link]/[data-affiliate-link],
+   i.e. elements on pages that have no tour of their own. */
+const FEATURED_URL = 'https://www.getyourguide.com/san-pedro-de-atacama-l1862/full-day-piedras-rojas-altiplanics-lagoons-salar-de-talar-t190853/';
+
+/* ── DOM helpers ── */
+const $  = (sel, ctx = document) => ctx.querySelector(sel);
+const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
+
+/* Is this URL one of OUR affiliate destinations? Only those may be decorated.
+   Not every link is monetised (an official source, an operator's own terms
+   page), and appending tracking params there claims an affiliate relationship
+   that does not exist. Fails CLOSED: an unparseable value is left alone.
+   (futureofflighttickets.com 2026-08-29.) */
+function hostOf(u) {
+  try { return new URL(u, location.href).hostname; } catch (e) { return ''; }
+}
+function isGYGUrl(u)    { return /(^|\.)getyourguide\.com$/i.test(hostOf(u)); }
+function isViatorUrl(u) { return /(^|\.)viator\.com$/i.test(hostOf(u)); }
+/* Klook (asahiyamazootour.com 2026-12-21): the affiliate id travels IN the static URL (?aid=<AID>, Klook's own
+   link format), so a Klook URL is never rewritten here, only marked sponsored. */
+function isKlookUrl(u)  { return /(^|\.)klook\.com$/i.test(hostOf(u)); }
+
+/* Append the right network's params to a BARE booking URL; others untouched.
+   GYG:    partner_id + utm_medium + cmp
+   Viator: pid + mcid + medium + api_version + campaign (replaces any query) */
+function affiliateDecorate(bareURL) {
+  const u = bareURL || FEATURED_URL;
+  if (isGYGUrl(u)) {
+    const sep = u.indexOf('?') === -1 ? '?' : '&';
+    return u + sep + 'partner_id=' + GYG_PARTNER_ID +
+           '&utm_medium=online_publisher&cmp=' + GYG_CAMPAIGN;
   }
+  if (isViatorUrl(u)) {
+    const base = u.split('?')[0];
+    return base + '?pid=' + AFFILIATE_PID + '&mcid=' + AFFILIATE_MCID +
+           '&medium=api&api_version=2.0&campaign=' + AFFILIATE_CAMPAIGN;
+  }
+  return u;
+}
+
+/* ════════════════════════════════════════════════════════════
+   1. Affiliate Links (both networks)
+   [data-gyg-link] / [data-affiliate-link] → the featured-tour URL.
+   [data-gyg-href] / [data-affiliate-href] → per-element bare URL, decorated
+                     at runtime for whichever network its host belongs to.
+   Only <a> elements are decorated: the GYG availability widget's own <div>
+   also carries data-gyg-href (the iframe endpoint) and must be left alone.
+   ════════════════════════════════════════════════════════════ */
+function initAffiliateLinks() {
+  $$('[data-gyg-link], [data-affiliate-link]').forEach(el => {
+    el.href       = affiliateDecorate(FEATURED_URL);
+    el.target     = '_blank';
+    el.rel        = 'sponsored nofollow noopener noreferrer';
+  });
+  $$('a[data-gyg-href], a[data-affiliate-href], a[data-klook-href]').forEach(el => {
+    const bare = el.getAttribute('data-gyg-href') || el.getAttribute('data-affiliate-href') || el.getAttribute('data-klook-href');
+    el.href    = affiliateDecorate(bare);
+    el.target  = '_blank';
+    /* rel must match reality: only genuinely monetised destinations carry
+       "sponsored". */
+    el.rel     = (isGYGUrl(bare) || isViatorUrl(bare) || isKlookUrl(bare)) ? 'sponsored nofollow noopener noreferrer'
+                                                                         : 'noopener noreferrer';
+  });
+}
+
+/* ════════════════════════════════════════════════════════════
+   2. Header — scroll-triggered background
+   ════════════════════════════════════════════════════════════ */
+function initScrollHeader() {
+  const header = $('#site-header');
+  if (!header) return;
+
+  const onScroll = () => {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll(); // run once on load
+}
+
+/* ════════════════════════════════════════════════════════════
+   3. Sticky Mobile CTA — handled by inline <script> in
+      sticky-cta.html partial (scroll-direction aware).
+   ════════════════════════════════════════════════════════════ */
+function initStickyCTA() { /* no-op — see sticky-cta.html */ }
+
+/* ════════════════════════════════════════════════════════════
+   4. Mobile Menu
+   ════════════════════════════════════════════════════════════ */
+function initMobileMenu() {
+  const hamburger = $('#hamburger-btn');
+  const closeBtn  = $('#mobile-close-btn');
+  const menu      = $('#mobile-menu');
+  const backdrop  = $('#mobile-backdrop');
+  if (!hamburger || !menu) return;
+
+  function openMenu() {
+    menu.classList.add('open');
+    backdrop.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    hamburger.setAttribute('aria-expanded', 'true');
+    // Move focus inside menu
+    closeBtn?.focus();
+  }
+
+  function closeMenu() {
+    menu.classList.remove('open');
+    backdrop.classList.remove('open');
+    document.body.style.overflow = '';
+    hamburger.setAttribute('aria-expanded', 'false');
+    hamburger.focus();
+  }
+
+  hamburger.addEventListener('click', openMenu);
+  closeBtn?.addEventListener('click', closeMenu);
+  backdrop.addEventListener('click', closeMenu);
+
+  // Close on nav link click
+  $$('.mobile-nav-link').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Close on mobile menu CTA click (Book Now button)
+  const mobileCTA = $('.mobile-menu-cta');
+  if (mobileCTA) {
+    mobileCTA.addEventListener('click', closeMenu);
+  }
+
+  // Close on Escape key
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('open')) closeMenu();
+  });
+}
+
+/* ════════════════════════════════════════════════════════════
+   5. FAQ Accordion
+   Single-expand: only one item open at a time.
+   Uses hidden attribute + max-height trick for animation.
+   ════════════════════════════════════════════════════════════ */
+function initFAQ() {
+  const questions = $$('.faq-question');
+  if (!questions.length) return;
+
+  // Remove the 'hidden' attribute so CSS animation works,
+  // but collapse via max-height: 0 in CSS.
+  $$('.faq-answer').forEach(answer => {
+    answer.removeAttribute('hidden');
+  });
+
+  questions.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isOpen   = btn.getAttribute('aria-expanded') === 'true';
+      const targetId = btn.getAttribute('aria-controls');
+      const answer   = document.getElementById(targetId);
+
+      // Close all
+      questions.forEach(q => {
+        q.setAttribute('aria-expanded', 'false');
+        const a = document.getElementById(q.getAttribute('aria-controls'));
+        if (a) a.style.maxHeight = '0';
+      });
+
+      // Open clicked (if it was closed)
+      if (!isOpen && answer) {
+        btn.setAttribute('aria-expanded', 'true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+}
+
+/* ════════════════════════════════════════════════════════════
+   5b. Gallery Arrow Controls
+   ════════════════════════════════════════════════════════════ */
+function initGalleryArrows() {
+  const strip = $('.gallery-scroll');
+  if (!strip) return;
+  const prev = $('.gallery-arrow--prev');
+  const next = $('.gallery-arrow--next');
+  const step = () => Math.max(280, strip.clientWidth * 0.8);
+  if (prev) prev.addEventListener('click', () => strip.scrollBy({ left: -step(), behavior: 'smooth' }));
+  if (next) next.addEventListener('click', () => strip.scrollBy({ left: step(), behavior: 'smooth' }));
+}
+
+/* ════════════════════════════════════════════════════════════
+   6. Scroll-Triggered Fade-Up Animations
+   ════════════════════════════════════════════════════════════ */
+function initFadeUp() {
+  const elements = $$('.fade-up');
+  if (!elements.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    // Fallback: show all immediately
+    elements.forEach(el => el.classList.add('visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0, rootMargin: '0px 0px -40px 0px' }
+  );
+
+  elements.forEach(el => observer.observe(el));
+}
+
+/* ════════════════════════════════════════════════════════════
+   7. Smooth scroll for in-page anchor links
+   (Handles fixed header offset)
+   ════════════════════════════════════════════════════════════ */
+function initSmoothScroll() {
+  const HEADER_HEIGHT = 70; // approx fixed header height
+
+  $$('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const id     = link.getAttribute('href').slice(1);
+      const target = document.getElementById(id);
+      if (!target) return;
+
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - HEADER_HEIGHT;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+}
+
+/* ════════════════════════════════════════════════════════════
+   Init
+   ════════════════════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded', () => {
+  initAffiliateLinks();
+  initScrollHeader();
+  initStickyCTA();
+  initMobileMenu();
+  initFAQ();
+  initGalleryArrows();
+  initFadeUp();
+  initSmoothScroll();
 });
 
-/* GALLERY END-STATE (flat skill step 9, standalone form for custom gallery JS):
-   hide the arrow at either end of the strip (CSS: :disabled -> opacity 0). */
+/* Comparison table: reveal the "scroll sideways" hint only when the table is wider than its wrapper. */
 (function () {
-  function init() {
-    document.querySelectorAll('.gallery-section').forEach(function (sec) {
-      var strip = sec.querySelector('.gallery-scroll, .gallery-track');
-      var prev = sec.querySelector('.gallery-arrow--prev');
-      var next = sec.querySelector('.gallery-arrow--next');
-      if (!strip || (!prev && !next)) return;
-      var upd = function () {
-        var max = strip.scrollWidth - strip.clientWidth - 2;
-        if (prev) prev.disabled = strip.scrollLeft <= 2;
-        if (next) next.disabled = strip.scrollLeft >= max;
-      };
-      strip.addEventListener('scroll', function () { window.requestAnimationFrame(upd); }, { passive: true });
-      window.addEventListener('resize', upd);
-      upd();
-    });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  var w = document.querySelector('.comparison-wrapper'), h = document.querySelector('.comparison-scroll-hint');
+  if (!w || !h) return;
+  function check() { var s = w.scrollWidth > w.clientWidth + 1; h.hidden = !s; w.classList.toggle('is-scrollable', s); }
+  check(); window.addEventListener('resize', check);
 })();
 
-/* Booking-link safety net (2026-12-08): any GetYourGuide / Viator tour link that has no partner id after the page's
-   own code has run gets this site's id. Runs after load and again on press, so late-added links are covered too. */
+/* Guide tables: a "swipe" line under any table that is wider than its column. */
 (function () {
-  var GYG = '1MSALBX', CMP = 'sanpedrodeatacamatours', PID = 'P00285896';
-  function fix(a) {
-    if (!a || !a.href || a.closest('[data-gyg-widget]')) return;
-    var u; try { u = new URL(a.href); } catch (e) { return; }
-    if (u.protocol !== 'https:') return;
-    var q = u.searchParams, done = false;
-    if (/(^|\.)getyourguide\.com$/i.test(u.hostname)) {
-      if (!/-(t|l|tc|lc)\d+(\/|$)|^\/s\/?$/.test(u.pathname) || q.get('partner_id')) return;
-      if (/\?partner_id=/.test(decodeURIComponent(u.search.slice(1)))) q.set('q', (q.get('q') || '').split('?')[0]);
-      q.set('partner_id', GYG); q.set('utm_medium', 'online_publisher'); if (!q.get('cmp')) q.set('cmp', CMP); done = true;
-    } else if (/(^|\.)viator\.com$/i.test(u.hostname)) {
-      if (!/\/d\d+-/.test(u.pathname) || q.get('pid')) return;
-      q.set('pid', PID); q.set('mcid', '42383'); q.set('medium', 'link'); q.set('campaign', CMP + '-viator'); done = true;
-    }
-    if (done) { a.href = u.toString(); a.rel = 'sponsored nofollow noopener'; }
-  }
-  function all() { document.querySelectorAll('a[href*="getyourguide.com"],a[href*="viator.com"]').forEach(function (a) { try { fix(a); } catch (e) {} }); }
-  if (document.readyState === 'complete') all(); else window.addEventListener('load', all);
-  ['pointerdown', 'click', 'auxclick'].forEach(function (t) {
-    document.addEventListener(t, function (e) { try { fix(e.target.closest && e.target.closest('a[href]')); } catch (x) {} }, true);
+  document.querySelectorAll('.prose table').forEach(function (t) {
+    var h = document.createElement('p');
+    h.className = 'table-scroll-hint'; h.textContent = 'Swipe the table sideways to see every column.'; h.hidden = true;
+    t.insertAdjacentElement('afterend', h);
+    function check() { var s = t.scrollWidth > t.clientWidth + 1; h.hidden = !s; if (s) { t.tabIndex = 0; } else { t.removeAttribute('tabindex'); } }
+    check(); window.addEventListener('resize', check); window.addEventListener('load', check);
   });
 })();

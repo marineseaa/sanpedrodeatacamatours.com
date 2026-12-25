@@ -1,0 +1,84 @@
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+{{ $price := $tour.formattedStartingPrice | default "" }}
+{{ $per   := $tour.priceCategory | default "per person" }}
+
+{{/* On guide pages the widget is #guide-availability; on the homepage/landing
+     it's #availability. Codified 2026-08-06: this partial used to hardcode
+     #availability for every page type, which was always a dead anchor on
+     guide pages (they had no such id) until guides/single.html grew its own
+     availability widget. */}}
+{{ $widgetAnchor := "#availability" }}
+{{ $isTour := false }}
+{{/* Multi-destination homepage: the bar opens the tour cards and shows the lowest shared-tour price, never one tour's. */}}
+{{ $hub := and $page.IsHome (eq (site.Params.homeType | default "") "destinations") }}
+{{ if $hub }}{{ $widgetAnchor = "#picks" }}{{ $price = $site.Params.sitePriceFrom }}{{ $per = "per person" }}{{ end }}
+{{/* Destination guide page with no featured tour (landing, no tourId): the bar repeats the hero's first button. */}}
+{{ $guidePage := and (eq $page.Type "landing") (eq $page.Layout "destination") (not $page.Params.tourId) }}
+{{ if $guidePage }}{{ $widgetAnchor = $page.Params.heroCTAPrimaryHref | default "#without-a-tour" }}{{ $price = "" }}{{ end }}
+{{/* A tour page has NO on-page availability widget, so #availability was a
+     DEAD anchor on every one of them. Point it at the tour's own bare GYG
+     URL instead (data-gyg-href lets main.js decorate it at runtime).
+     The guides branch was fixed 2026-08-06; tour pages were missed then.
+     (mikumidaysafarifromzanzibar 2026-08-15) */}}
+{{ if eq $page.Type "guides" }}
+  {{ $widgetAnchor = "#guide-availability" }}
+{{ else if and (eq $page.Type "tour") $tour.url }}
+  {{ $widgetAnchor = $tour.url }}
+  {{ $isTour = true }}
+{{ end }}
+
+<div class="sticky-cta" id="sticky-cta" aria-label="Sticky booking bar" aria-hidden="true">
+  <div class="sticky-cta-inner">
+    <div class="sticky-cta-price">
+      {{ if $price }}
+      <span class="sticky-price-from">From</span>
+      <span class="sticky-price-amount">{{ $price }}</span>
+      {{/* Price unit from the data, not hardcoded (codified 2026-08-16, mountfujiprivatetours).
+           NOTE the spelling: "/ person" here vs "per person" elsewhere — a grep for one
+           misses the other, which is exactly how this instance survived the first sweep. */}}
+      {{- /* Optional second price (owner 2026-12-12, neworleansjazzdinnercruise.com): params.priceFromNote replaces
+           the unit ("cruise only") and params.priceAlt adds the other regular price ("$108 with dinner"),
+           homepage only, so a spoke for another tour never shows the featured tour's figures. */ -}}
+      {{ if and $page.IsHome $site.Params.priceAlt }}
+      <span class="sticky-price-per">{{ $site.Params.priceFromNote | default $per }}</span>
+      <span class="sticky-price-alt"><span class="sticky-price-sep">· </span>{{ $site.Params.priceAlt }}</span>
+      {{ else }}
+      <span class="sticky-price-per">{{ $per }}</span>
+      {{ end }}
+      {{ else }}
+      <span class="sticky-price-amount">{{ if $guidePage }}{{ $page.Params.navTitle }}{{ else }}Check Availability{{ end }}</span>
+      {{ end }}
+    </div>
+    <a href="{{ $widgetAnchor }}"
+       class="btn-primary sticky-cta-btn"
+       {{ if $isTour }}{{ partial "aff-attr.html" (dict "url" $tour.url) }}{{ end }}>
+      {{ if $guidePage }}{{ $page.Params.heroCTAPrimary | default "Compare the Options" }}{{ else }}{{ cond $hub "Compare Tours" "Check Availability" }}{{ end }}
+    </a>
+  </div>
+</div>
+<script>
+(function(){
+  var cta = document.getElementById('sticky-cta');
+  var hero = document.getElementById('hero') || document.querySelector('.guide-header') || document.querySelector('h1'); /* guides have no #hero */
+  var widget = document.getElementById('availability') || document.getElementById('guide-availability'){{ if $hub }} || document.getElementById('picks'){{ end }}{{ if $guidePage }} || document.getElementById('{{ strings.TrimPrefix "#" $widgetAnchor }}'){{ end }};
+  if (!cta || !hero) return;
+  var lastY = 0;
+  var scrollingDown = false;
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    scrollingDown = y > lastY;
+    lastY = y;
+    var pastHero = y > hero.offsetTop + hero.offsetHeight;
+    var widgetVisible = false;
+    if (widget) {
+      var r = widget.getBoundingClientRect();
+      widgetVisible = r.top < window.innerHeight && r.bottom > 0;
+    }
+    var show = pastHero && scrollingDown && !widgetVisible;
+    cta.classList.toggle('visible', show);
+    cta.setAttribute('aria-hidden', String(!show));
+  }, {passive:true});
+})();
+</script>

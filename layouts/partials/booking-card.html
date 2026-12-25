@@ -1,0 +1,62 @@
+{{/* booking-card.html — the Viator booking card element only (no section chrome).
+     Used by booking-widget.html (homepage/landing) and guides/single.html.
+     dict: Site, tour. Emits data-affiliate-widget="availability" for the audits.
+
+     Viator has NO embeddable availability iframe for affiliates, so this card IS
+     the availability surface: it renders the product's own live facts from the
+     offers JSON and deep-links to the listing, where the visitor picks a date.
+     The href is the BARE product URL (no pid/mcid) so tracking params never sit
+     in static HTML; main.js decorates data-affiliate-href at runtime. A no-JS
+     click still reaches the right product and loses only the commission. */}}
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $tName := $tour.title | default "" }}
+{{/* Name the network from the tour URL HOST, never from the sitewide
+     affiliateProviderName: on a MIXED-provider site that says "Viator" on every page
+     and would mislabel a GetYourGuide listing (feedback_mixed_provider_site). */}}
+{{ $provider := cond (in ($tour.url | default "") "getyourguide.com") "GetYourGuide" (cond (in ($tour.url | default "") "klook.com") "Klook" "Viator") }}
+{{ $img := "" }}{{ $imgAlt := $tName }}
+{{ with $tour.galleryImages }}{{ $img = (index . 0).src }}{{ $imgAlt = (index . 0).alt }}{{ else }}{{ with $tour.images }}{{ $img = index . 0 }}{{ end }}{{ end }}
+{{/* Mixed sites: a Viator card whose first photo is the GYG twin's lead photo (shown by the twin widget right
+     below) uses `bookingImage`, set by _twin_card_image.py (Marina 2026-12-02, singapore-food-tour.com). */}}
+{{ with $tour.bookingImage }}{{ $img = .src }}{{ $imgAlt = .alt | default $imgAlt }}{{ end }}
+{{ $price := $tour.formattedStartingPrice | default (cond (gt ($tour.startingPrice | default 0) 0) (printf "US$%.0f" ($tour.startingPrice | default 0)) "") }}
+<div class="booking-card{{ if .noMedia }} booking-card--framed{{ end }}" data-affiliate-widget="availability" data-affiliate-tour-id="{{ $tour.id }}">
+  {{/* noMedia (availability-surface passes site param bookingCardFramed, which the
+       rome design sets): the card sits inside a featured frame that already shows
+       the label and the tour name, so it drops its own photo and title. Rome E6
+       failed on the photo and the title read twice (mexicocityballoonrides
+       2026-10-25). Default unchanged: photo + title. */}}
+  {{ if not .noMedia }}{{ with $img }}
+  <div class="booking-card-media">
+    {{ $bImg := partial "img-src.html" (dict "src" . "alt" $imgAlt "Site" $site) }}
+    <img src="{{ $bImg.src }}" alt="{{ $bImg.alt }}" loading="lazy" decoding="async" width="720" height="480">
+  </div>
+  {{ end }}{{ end }}
+  <div class="booking-card-body">
+    {{ if not .noMedia }}<h3 class="booking-card-title">{{ $tName }}</h3>{{ end }}
+    <ul class="booking-card-facts" role="list">
+      {{ with $tour.rating }}<li><span class="booking-card-star" aria-hidden="true">★</span> <strong>{{ printf "%.1f" . }}</strong>/5 ({{ partial "review-count.html" ($tour.reviewCount | default 0) }} reviews)</li>{{ end }}
+      {{/* Klook only: the listing's own "N booked" line from the affiliate feed (asahiyamazootour.com 2026-12-21) */}}
+      {{ if eq $provider "Klook" }}{{ with $tour.bookedText }}<li>{{ . }}</li>{{ end }}{{ end }}
+      {{ with $tour.duration }}<li>{{ . }}</li>{{ end }}
+      {{ if $tour.freeCancellation }}<li>Free cancellation</li>{{ end }}
+      {{ with $tour.supplier }}<li>Operated by {{ . }}</li>{{ end }}
+    </ul>
+    {{/* Card = the boraboralagoontour.com card (Marina 2026-12-02, revises NNNNN 2 and 4): "Free cancellation"
+         is a plain item in the facts row, the button names the network ("Check Viator Availability"),
+         and nothing is printed under the button. */}}
+    {{/* cardIncludes: a short hand-written summary, so the card never ends mid-word (ChatGPT final check, walterpeakbbqcruise.com 2026-12-11) */}}
+    {{ with $tour.cardIncludes }}
+    <p class="booking-card-includes"><strong>Includes</strong> {{ . }}</p>
+    {{ else }}{{ with $tour.includes }}
+    <p class="booking-card-includes"><strong>Includes</strong> {{ delimit (first 3 .) " · " | truncate 120 }}</p>
+    {{ end }}{{ end }}
+    <div class="booking-card-cta">
+      {{ with $price }}<span class="booking-card-price"><span class="price-from">From</span> <span class="price-amount">{{ . }}</span> <span class="price-per">{{ $tour.priceCategory | default "per person" }}</span></span>{{ end }}
+      <a href="{{ $tour.url }}" {{ partial "aff-attr.html" (dict "url" $tour.url) }} class="btn-primary" target="_blank" rel="sponsored nofollow noopener noreferrer">Check Availability</a>
+    </div>
+    {{/* No note under the button (Marina 2026-11-24, again 2026-12-02): never "You'll choose your date and
+         complete the booking on ..." or a cancellation sentence here. */}}
+  </div>
+</div>

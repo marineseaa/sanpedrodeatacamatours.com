@@ -1,0 +1,58 @@
+{{/* Key takeaways — self-segmentation block, sits directly under the trust band
+     and above the booking widget. Reuses .highlights-grid / .highlights-col /
+     .highlights-list / .highlight-item so it needs no new CSS beyond the
+     in-body link treatment (see reference/HOMEPAGE-CONVERSION-PATTERNS.md §2, §8).
+     Items are HTML strings rendered with safeHTML so bold + inline links work. */}}
+{{ $site := .Site }}
+{{ $data := partial "page-data.html" (dict "page" .Page "key" "key_takeaways") }}
+{{ with $data }}
+<section class="section key-takeaways-section" id="key-takeaways" aria-labelledby="key-takeaways-heading">
+  <div class="container">
+
+    <div class="section-header fade-up">
+      <p class="section-overline">{{ .overline | default "Start Here" }}</p>
+      <h2 class="section-title" id="key-takeaways-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+
+    <div class="highlights-grid">
+      {{ with .pick_by }}
+      <div class="highlights-col">
+        <h3 class="highlights-col-title">
+          {{ $data.pick_by_title | default "Pick by what matters most" }}
+        </h3>
+        <ul class="highlights-list" role="list">
+          {{ range . }}
+          <li class="highlight-item">
+            <svg class="highlight-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span>{{ . | safeHTML }}</span>
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+      {{ end }}
+
+      {{ with .know_before }}
+      <div class="highlights-col">
+        <h3 class="highlights-col-title">
+          {{ $data.know_before_title | default "Know before you book" }}
+        </h3>
+        <ul class="highlights-list" role="list">
+          {{ range . }}
+          <li class="highlight-item">
+            <svg class="highlight-check highlight-check--gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span>{{ . | safeHTML }}</span>
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    </div>
+
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,70 @@
+{{/* explore-hub-balance.html: EXPLORE-HUB THREE-COLUMN BALANCE (Marina 2026-11-18,
+     franzjosefhelicopterflights.com: "if one the columns is much longer than the others,
+     split in 2 columns and combine two others in one so that 3 columns don't differ that
+     much in height"). Shared by every design's explore-hub.html; change it here only.
+
+     In:  a slice of column dicts {title, pages, gold, cont, group} in display order.
+     Out: a slice of rendered columns {blocks, cont, group}; each block is one input dict
+          (heading + list). A column with two blocks shows both lists stacked.
+
+     Rules
+     1. Two columns (EXPLORE-HUB BALANCED SPLIT, 2026-09-22 / 2026-10-11): the longer holds
+        at least 6 links AND 6 more than the shorter or 1.25x its count -> split it in two
+        halves: three columns.
+     2. Three columns: the tallest (estimated height, see below) holds at least 6 links and
+        splitting it in two halves while stacking the other two in one column makes the
+        tallest column at least 15% shorter -> do that. Order: the halves stay together, the
+        stacked column takes the long one's place on the other side (long first -> halves,
+        then stacked; otherwise stacked, then halves).
+        franzjosefhelicopterflights: 8 spokes | 15 flights | 26 guides measured 355 | 1013 |
+        2007 px at 1440 -> spokes + flights | guides | guides (cont).
+     Height estimate per column = 4 (heading) + per link 2 + 3 x lines, lines = ceil(chars/38)
+     (one ~360px column at 16px holds ~38 characters). Counts alone mislead: 26 long guide
+     titles are twice the height of 15 flight names. */}}
+{{- $in := . -}}
+{{- $ws := slice -}}
+{{- range $in -}}
+  {{- $w := 4 -}}
+  {{- range .pages -}}
+    {{- $t := .Params.navTitle | default .Params.h1 | default .Title -}}
+    {{- $w = add $w (add 2 (mul 3 (int (math.Ceil (div (float (len $t)) 38.0))))) -}}
+  {{- end -}}
+  {{- $ws = $ws | append $w -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range $in -}}{{- $out = $out | append (dict "blocks" (slice .) "cont" .cont "group" .group) -}}{{- end -}}
+{{- $n := len $in -}}
+{{- if eq $n 2 -}}
+  {{- $a := index $in 0 -}}{{- $b := index $in 1 -}}
+  {{- $na := len $a.pages -}}{{- $nb := len $b.pages -}}
+  {{- $longIdx := cond (ge $na $nb) 0 1 -}}
+  {{- $nl := cond (ge $na $nb) $na $nb -}}{{- $ns := cond (ge $na $nb) $nb $na -}}
+  {{- if and (ge $nl 6) (or (ge (sub $nl $ns) 6) (ge (mul $nl 4) (mul $ns 5))) -}}
+    {{- $L := index $in $longIdx -}}
+    {{- $half := div (add $nl 1) 2 -}}
+    {{- $c1 := merge $L (dict "pages" (first $half $L.pages)) -}}
+    {{- $c2 := merge $L (dict "pages" (after $half $L.pages) "cont" true) -}}
+    {{- $k1 := dict "blocks" (slice $c1) "cont" false "group" $L.group -}}
+    {{- $k2 := dict "blocks" (slice $c2) "cont" true "group" $L.group -}}
+    {{- if eq $longIdx 0 -}}{{- $out = slice $k1 $k2 (index $out 1) -}}{{- else -}}{{- $out = slice (index $out 0) $k1 $k2 -}}{{- end -}}
+  {{- end -}}
+{{- else if eq $n 3 -}}
+  {{- $li := 0 -}}
+  {{- range $i, $w := $ws -}}{{- if gt $w (index $ws $li) -}}{{- $li = $i -}}{{- end -}}{{- end -}}
+  {{- $L := index $in $li -}}{{- $wl := index $ws $li -}}
+  {{- $others := slice -}}{{- $wo := 0 -}}{{- $groups := slice -}}
+  {{- range $i, $c := $in -}}{{- if ne $i $li -}}
+    {{- $others = $others | append $c -}}{{- $wo = add $wo (index $ws $i) -}}{{- $groups = $groups | append $c.group -}}
+  {{- end -}}{{- end -}}
+  {{- $newMax := math.Max (div (float $wl) 2.0) (float (add $wo 2)) -}}
+  {{- if and (ge (len $L.pages) 6) (lt (mul $newMax 100.0) (mul (float $wl) 85.0)) -}}
+    {{- $nl := len $L.pages -}}{{- $half := div (add $nl 1) 2 -}}
+    {{- $c1 := merge $L (dict "pages" (first $half $L.pages)) -}}
+    {{- $c2 := merge $L (dict "pages" (after $half $L.pages) "cont" true) -}}
+    {{- $k1 := dict "blocks" (slice $c1) "cont" false "group" $L.group -}}
+    {{- $k2 := dict "blocks" (slice $c2) "cont" true "group" $L.group -}}
+    {{- $stack := dict "blocks" $others "cont" false "group" (delimit $groups " ") -}}
+    {{- if eq $li 0 -}}{{- $out = slice $k1 $k2 $stack -}}{{- else -}}{{- $out = slice $stack $k1 $k2 -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

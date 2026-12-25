@@ -1,0 +1,12 @@
+{{- /* link attributes for a block that names a tour: the page when `href` is set, else the tour's own listing (bare URL,
+     decorated at runtime by host). dict "href" .. "id" ..   (bestdaytoursfromlondon.com 2026-12-25) */ -}}
+{{- $r := "" -}}
+{{- if .href -}}{{- $r = printf `href="%s"` .href -}}
+{{- else -}}
+  {{- $u := "" -}}{{- $id := string .id -}}
+  {{- range (index hugo.Data site.Params.offersDataKey) -}}{{- if eq (string .id) $id -}}{{- $u = partial "bare-url.html" .url -}}{{- end -}}{{- end -}}
+  {{- if not $u -}}{{- errorf "go-attrs: no href and no listing for tour %v" .id -}}{{- end -}}
+  {{- $k := cond (strings.Contains $u "getyourguide.") "data-gyg-href" "data-affiliate-href" -}}
+  {{- $r = printf `href="%s" %s="%s" target="_blank" rel="sponsored nofollow noopener"` $u $k $u -}}
+{{- end -}}
+{{- return ($r | safeHTMLAttr) -}}

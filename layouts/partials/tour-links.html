@@ -1,0 +1,19 @@
+{{- /* tour-links.html — turns `[label](tour:ID)` inside a plain-string param (heroSubtitle, featuredTourPitch,
+     bookingPitch) into the tour's own booking link, like the gyg-link shortcode does in content (owner rule O124,
+     2026-11-28, obidosandnazaredaytrip.com: "include links when mentioning tours").
+     Usage: {{ partial "tour-links.html" (dict "text" $s "Site" $site) }}
+     The text is HTML-escaped first, then each token becomes <a href="<bare url>" data-gyg-href|data-affiliate-href ...>
+     (aff-attr.html chooses by host, so a Viator tour never gets GYG params). Unknown id -> build error, on purpose. */ -}}
+{{- $site := .Site -}}
+{{- $s := htmlEscape (.text | default "") -}}
+{{- range findRESubmatch `\[([^\]]+)\]\(tour:([^)\s]+)\)` $s -}}
+  {{- $full := index . 0 -}}{{- $label := index . 1 -}}{{- $id := index . 2 -}}
+  {{- $url := "" -}}
+  {{- range (index hugo.Data $site.Params.offersDataKey) -}}
+    {{- if eq (string .id) (string $id) -}}{{- $url = partial "bare-url.html" (.url | default "") -}}{{- end -}}
+  {{- end -}}
+  {{- if not $url -}}{{- errorf "tour-links: tour %q not found in data/%s.json" $id $site.Params.offersDataKey -}}{{- end -}}
+  {{- $a := printf `<a href="%s" %s target="_blank" rel="sponsored nofollow noopener noreferrer">%s</a>` $url (string (partial "aff-attr.html" (dict "url" $url))) $label -}}
+  {{- $s = replace $s $full $a -}}
+{{- end -}}
+{{- return ($s | safeHTML) -}}

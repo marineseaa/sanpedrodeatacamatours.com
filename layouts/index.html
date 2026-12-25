@@ -1,15 +1,111 @@
 {{ define "main" }}
-{{ partial "hero-site.html" . }}
-<section class="top-picks" aria-label="Quick tour picks"><div class="container"><a href="/moon-valley-tours/"><span>Best first tour</span>Valle de la Luna →</a><a href="/piedras-rojas-tours/"><span>Best full day</span>Piedras Rojas & lagoons →</a><a href="/el-tatio-geysers-tours/"><span>Sunrise highlight</span>El Tatio geysers →</a><a href="/stargazing-tours/"><span>After dark</span>Atacama stargazing →</a><a href="/multi-day-tours/"><span>Several days</span>Multi-day packages →</a></div></section>
-<section class="section" id="experiences"><div class="container"><p class="section-overline">CHOOSE YOUR DESERT ADVENTURE</p><h2>The San Pedro tours worth making time for</h2><p class="section-lead">Start with one big landscape day, a sunset and a night-sky experience. Add a lagoon outing when your schedule has room.</p><div class="tour-category-grid">{{ range hugo.Data.homecards }}{{ with $.Site.GetPage .path }}<article class="category-card"><a href="{{ .RelPermalink }}"><img src="{{ .Params.heroImage }}" srcset="{{ replace .Params.heroImage ".webp" "-800w.webp" }} 800w, {{ replace .Params.heroImage ".webp" "-1200w.webp" }} 1200w" sizes="(max-width:600px) 100vw, 33vw" alt="{{ .Params.heroAlt }}" width="800" height="500" loading="lazy"></a><div class="category-copy"><p class="card-kicker">{{ .Params.cardTag }}</p><h3><a href="{{ .RelPermalink }}">{{ .Params.exploreLabel }}</a></h3><p>{{ .Params.cardIntro | default .Params.deck }}</p><a class="text-link" href="{{ .RelPermalink }}">Compare options →</a></div></article>{{ end }}{{ end }}</div></div></section>
-<section class="section compare-section" id="comparison"><div class="container"><p class="section-overline">MAKE THE CHOICE</p><h2>Which tours should you book?</h2><p class="section-lead">Our priorities reflect variety and practical fit, not an operator ranking. High-altitude excursions belong later in your stay, subject to how you feel.</p><div class="comparison-wrapper"><table class="comparison-table"><thead><tr><th>Tour</th><th>Time to allow</th><th>Choose it for</th><th>Before booking</th></tr></thead><tbody>{{ range hugo.Data.homecomparison }}<tr><td><a href="{{ .url }}">{{ .name }}</a></td><td>{{ .duration }}</td><td>{{ .fit }}</td><td>{{ .check }}</td></tr>{{ end }}</tbody></table></div><div class="notice"><strong>Baltinache update · 9 October 2026</strong><p>The featured operator reports that floating is temporarily suspended. Choose it for scenery, or check <a href="/laguna-cejar-tours/">Cejar</a> if bathing is your priority. <a href="/baltinache-vs-laguna-cejar/">Compare the lagoon options →</a></p></div></div></section>
-<section class="section" id="timeline"><div class="container"><p class="section-overline">MAKE YOUR DAYS COUNT</p><h2>Build a trip that has room to breathe</h2><div class="trip-grid"><article class="trip-card"><p class="day-label">ONE FULL DAY</p><h3>Choose one main outing</h3><p>Newly arrived? Start with Moon Valley, then check whether a stargazing session fits. Already acclimatised? Piedras Rojas can be your full-day alternative.</p><a class="text-link" href="/how-many-days/">Decide how long to stay →</a></article><article class="trip-card"><p class="day-label">TWO FULL DAYS</p><h3>Sunset, salt lagoons, stars</h3><p>Moon Valley and a night-sky session, plus one lagoon outing. Leave the highland trips out if you have only just arrived from low altitude.</p><a class="text-link" href="/2-day-itinerary/">See the two-day itinerary →</a></article><article class="trip-card"><p class="day-label">THREE OR FOUR DAYS</p><h3>Add the highland highlights</h3><p>Begin lower, then choose Piedras Rojas or El Tatio. Four full days leave more room to separate both excursions and rest between them.</p><a class="text-link" href="/3-day-itinerary/">Plan three days →</a> · <a class="text-link" href="/4-day-itinerary/">Plan four days →</a></article></div></div></section>
-<section class="section availability-section" id="availability"><div class="container split-section"><div><p class="section-overline">BOOK SEVERAL EXPERIENCES</p><h2>Prefer one organised package?</h2><p>We help you decide which San Pedro de Atacama tours are worth booking—and how to fit them into your trip. A package can coordinate departure days, but compare entry fees and the actual route before paying.</p><p>The three-day bundle covers four excursions; the four-day option adds Rainbow Valley and Cejar. Neither selected package includes accommodation or stargazing.</p><a class="btn-primary" href="/multi-day-tours/">Compare multi-day packages</a></div><img src="/images/atacama-highland-lagoon.webp" alt="Volcanoes above a blue highland lagoon" width="800" height="600" loading="lazy"></div></section>
-<section class="section" id="how-it-works"><div class="container"><p class="section-overline">FROM SHORTLIST TO RESERVATION</p><h2>Four checks before you book</h2><ol class="steps-grid">{{ range $i,$s := hugo.Data.bookingsteps }}<li class="step-card"><span class="step-number">{{ add $i 1 }}</span><h3 class="step-title">{{ .title }}</h3><p class="step-body">{{ .body }}</p></li>{{ end }}</ol></div></section>
-<section class="section compare-section" id="guide"><div class="container narrow prose editorial-prose">{{ .Content }}</div></section>
-<section class="section" id="gallery"><div class="container"><p class="section-overline">ONE BASE, MANY LANDSCAPES</p><h2>A different desert each day</h2><div class="photo-band photo-gallery"><figure><img src="/images/atacama-red-stones.webp" alt="Red rock at a highland salt lagoon" width="800" height="500" loading="lazy"><figcaption>Piedras Rojas and the highland landscapes</figcaption></figure><figure><img src="/images/atacama-sunset.webp" alt="Sunset colour on sculpted desert cliffs" width="800" height="500" loading="lazy"><figcaption>Late light across the desert valleys</figcaption></figure><figure><img src="/images/atacama-flamingos.webp" alt="Flamingos feeding below a mountain backdrop" width="800" height="500" loading="lazy"><figcaption>Salt lagoons and Andean wildlife</figcaption></figure></div></div></section>
-{{ partial "reviews-site.html" . }}
-<section class="section" id="planning"><div class="container"><p class="section-overline">SORT OUT THE PRACTICAL DETAILS</p><h2>Plan your San Pedro stay</h2><div class="guide-grid">{{ range slice "atacama-desert-travel-guide" "how-many-days" "best-time-to-visit" "altitude" "what-to-pack" "san-pedro-de-atacama-without-car" "is-san-pedro-de-atacama-worth-visiting" "things-to-do" "plan-your-trip" }}{{ with $.Site.GetPage . }}<a href="{{ .RelPermalink }}"><h3>{{ .Params.exploreLabel }}</h3><p>{{ .Params.deck }}</p></a>{{ end }}{{ end }}</div></div></section>
-{{ partial "faq-site.html" . }}{{ partial "explore-site.html" . }}
+  {{/* ── Load featured tour data from offers JSON by int ID match ── */}}
+  {{/* offersDataKey lives in hugo.toml [params]; single source of truth.       */}}
+  {{/* When cloning this scaffold, just update offersDataKey in hugo.toml — no  */}}
+  {{/* need to edit any layout file's hardcoded string anymore.                 */}}
+  {{ $tourID   := .Site.Params.featuredTourID | string }}
+  {{ $tour     := dict }}
+  {{ $allTours := index hugo.Data .Site.Params.offersDataKey }}
+  {{ range $allTours }}
+    {{ if eq (string .id) $tourID }}
+      {{ $tour = . }}
+    {{ end }}
+  {{ end }}
+
+  {{/* ── Build shared context dict passed to every partial ── */}}
+  {{ $ctx := dict "Site" .Site "Page" . "tour" $tour }}
+
+  {{/* MULTI-DESTINATION HOMEPAGE (Marina 2026-12-25): homeType = "destinations" in hugo.toml. The homepage guides visitors to
+       places and tours; it sells no single tour, so it has no calendar, no hero price, no Product data and no one-tour sections.
+       The same setting drives hero, sticky-cta, header, structured-data; bookingPath is where "check dates" links go. */}}
+  {{ if eq (.Site.Params.homeType | default "") "destinations" }}
+  {{ $homeTour := $tour }}
+  {{ $ctx = dict "Site" .Site "Page" . "tour" dict }}
+  {{ partial "hero.html"            $ctx }}
+  {{ partial "service-notice.html"  $ctx }}
+  {{ partial "trust-band.html"      $ctx }}
+  {{ partial "choose.html"          $ctx }}
+  {{ partial "picks.html"           $ctx }}
+  {{ partial "day-trip-map.html"   $ctx }}
+  {{ partial "places.html"          $ctx }}
+  {{/* homeCalendar: only when Marina asks for it; one calendar, below the map and the place cards */}}
+  {{ if .Site.Params.homeCalendar }}{{ partial "booking-widget.html" (dict "Site" .Site "Page" . "tour" $homeTour) }}{{ end }}
+  {{ partial "own-way.html"         $ctx }}
+  {{ partial "comparison.html"      $ctx }}
+  {{ partial "home-reviews.html"    $ctx }}
+  {{ partial "plan-cards.html"      $ctx }}
+  {{ if not .Site.Params.homeSkipVenue }}{{ partial "getting-there.html" $ctx }}{{ end }}
+  {{ partial "listing-caveats.html" $ctx }}
+  {{ partial "where-to-stay.html"   $ctx }}
+  {{ partial "alt-tours.html"       $ctx }}
+  {{ partial "faq.html"             $ctx }}
+  {{ partial "explore-hub.html"     $ctx }}
+  {{ else }}
+  {{/* Section order per reference/HOMEPAGE-CONVERSION-PATTERNS.md §1 — DEFAULT,
+       not opt-in: "what is this experience?" -> "book it, with a date picker"
+       -> "how booking works" -> everything else.
+
+       There is deliberately NO self-segmentation block here. "Which tour is
+       right for me?" is its own search intent, so it lives on its own guide
+       page (content/guides/which-<product>-is-right-for-you.md) where it gets
+       Article + FAQPage schema, a card on /guides/, an explore-hub row and a
+       sitemap entry. On the homepage it was a schema-less fragment that pushed
+       the date picker three screens down (revised 2026-08-21,
+       victoriafallshelicoptertours.com — see §2). The homepage links to that
+       guide once, from the editorial body, so its tour links keep their equity. */}}
+  {{ partial "hero.html"           $ctx }}
+  {{ partial "service-notice.html"  $ctx }}
+  {{ partial "trust-band.html"     $ctx }}
+  {{/* cards design: comparable tour cards before the widget */}}
+  {{ partial "picks.html"          $ctx }}
+  {{ partial "choose.html"         $ctx }}
+  {{/* ── BUYER ORDER (Marina 2026-11-17, mitaivillage.com): booking right after the hero,
+       then includes, reviews, what to expect, photos, how it runs, getting there, practical
+       things to know (AFTER the reviews), ONE closing CTA band; only then the blocks for the
+       undecided (fit, comparison + duration, other experiences, stay), the editorial body,
+       alt tours, FAQ. Spec: reference/HOMEPAGE-CONVERSION-PATTERNS.md "Buyer order". */}}
+  {{ partial "booking-widget.html" $ctx }}
+  {{ partial "highlights.html"     $ctx }}
+  {{/* cards design: answer, compare, prove. The comparison sits before the reviews. */}}
+  {{ partial "comparison.html"     $ctx }}
+  {{ partial "reviews.html"        $ctx }}
+  {{ partial "plan-cards.html"     $ctx }}
+  {{/* 2026-11-15: "what you'll see" cards after the booking section, then ONE merged
+       day section (how-it-works steps + timeline) — partials/see-highlights.html, day-plan.html. */}}
+  {{ partial "see-highlights.html" $ctx }}
+  {{ partial "gallery.html"        $ctx }}
+  {{ partial "day-plan.html"       $ctx }}
+  {{ partial "getting-there.html"  $ctx }}
+  {{/* 2026-11-17 decision blocks (mitaivillage.com): caveats from low-star reviews, Getting there
+  (address, map, pickup vs drive cards), then after the comparison a duration chart and
+  "Is <Name> right for you?". All inert without their data files. */}}
+  {{ partial "listing-caveats.html" $ctx }}
+  {{ partial "cta-band.html"       $ctx }}
+  {{ partial "decision-fit.html"   $ctx }}
+  {{/* cards design: no second card row on the homepage (one shortlist per page); the listings are on /tours/ */}}
+  {{ partial "where-to-stay.html"  $ctx }}
+
+  {{/* ── Editorial homepage body (START-HERE §4 item 4 — the money-term ranking
+         lever). POSITION (buyer order 2026-11-17): after where-to-stay, before alt tours + FAQ. Gated by {{ if .Content }} so it is inert
+         until content/_index.md has a body — do NOT move it up under the hero.
+         Write the body + optional editorial* params in content/_index.md.      */}}
+  {{ if .Content }}
+  <section class="section editorial-section" id="guide" aria-labelledby="editorial-heading">
+    <div class="container container-narrow">
+      <div class="section-header fade-up">
+        {{ with .Params.editorialOverline }}<p class="section-overline">{{ . }}</p>{{ end }}
+        {{ with .Params.editorialTitle }}<h2 class="section-title" id="editorial-heading">{{ . }}</h2>{{ end }}
+        {{ with .Params.editorialSubtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+      </div>
+      <div class="prose editorial-prose fade-up">
+        {{ .Content }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ partial "alt-tours.html"      $ctx }}
+  {{ partial "faq.html"            $ctx }}
+  {{ partial "explore-hub.html"    $ctx }}
+  {{ end }}
 {{ end }}
-{{/* stay22: inline mode only (hotel-link on /where-to-stay/); the where-to-stay.html homepage section is not installed. */}}

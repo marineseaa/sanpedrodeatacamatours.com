@@ -12,7 +12,8 @@
      Renders on the homepage only; a landing page can opt in with
      `showStay: true` in front matter. Three area cards at most, three hotel
      links per card at most, no date picker and no map here -- those belong on
-     the detail page the button points at. Cards reuse .highlights-col so they
+     the detail page the button points at. CARD MODE (stay.yaml `cards:`)
+     replaces the columns with three hotel cards and a Stay22 map instead. Cards reuse .highlights-col so they
      inherit each site's own card treatment (square and flat on flat builds).
      Links go straight to Stay22 Allez URLs with rel="sponsored": they must NOT
      carry data-gyg-href, which main.js reserves for GetYourGuide and which
@@ -32,9 +33,26 @@
     <div class="section-header fade-up">
       <p class="section-overline">{{ $stay.overline | default "Where to Stay" }}</p>
       <h2 class="section-title" id="stay-heading">{{ $stay.title }}</h2>
-      {{ with $stay.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+      {{ if not (and $stay.homeText $page.IsHome) }}{{ with $stay.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}{{ end }}
     </div>
 
+    {{- /* homeText = the intro above the hotel cards on the homepage. It never replaces the cards and map
+         (Marina 2026-12-25); only a site without `cards:` shows the text alone. */ -}}
+    {{ if and $stay.homeText $page.IsHome }}
+    <p class="stay-home-text" style="margin-bottom:1.75rem">{{ $stay.homeText | markdownify }}</p>
+    {{ end }}
+    {{ if $stay.cards }}
+    {{/* CARD MODE (Marina 2026-10-25, the default for new builds): three
+         hotel cards with a dated, sourced price, then a lazily loaded Stay22
+         map. Without `cards:` in stay.yaml the older area columns render. */}}
+    {{ partial "stay-cards.html" (dict "Site" $site "Page" $page) }}
+    {{ with $stay.map }}
+    <div class="stay-map-block">
+      {{ with $stay.mapLead }}<p class="stay-map-lead">{{ . }}</p>{{ end }}
+      {{ partial "stay-map-frame.html" (dict "Site" $site "Page" $page "address" .address "zoom" .zoom "label" (.label | default .address)) }}
+    </div>
+    {{ end }}
+    {{ else if not (and $stay.homeText $page.IsHome) }}
     <div class="highlights-grid stay-grid">
       {{ range first 3 ($stay.areas | default slice) }}
       {{ $area := . }}
@@ -62,6 +80,8 @@
       </div>
       {{ end }}
     </div>
+
+    {{ end }}
 
     {{ with $stay.page }}
     <div class="highlights-cta fade-up">

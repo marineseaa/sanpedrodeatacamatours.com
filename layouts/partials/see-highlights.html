@@ -1,0 +1,39 @@
+{{/* see-highlights.html — "What you'll see on the day": photo cards for the sights the
+     featured tour is booked for. Data: data/see.yaml. Homepage only, after the booking
+     section (Marina 2026-11-15, chiangraidaytripfromchiangmai.com). Inert without the data file.
+     Content: the 3-4 sights or experiences people BOOK the featured tour for, each with the
+     owner's/listing photo, a 25-45 word self-contained description that opens with what the visitor does, the time
+     spent there and one practical fact line (fee, rule). Scaffold ships Shinjuku placeholder
+     copy on purpose: the leak audit fails the build until it is rewritten. */}}
+{{ $d := (partial "page-data.html" (dict "page" .Page "key" "see")) }}
+{{ with $d }}
+<section class="section see-section" id="what-you-see" aria-labelledby="see-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      {{ with .overline }}<p class="section-overline">{{ . }}</p>{{ end }}
+      <h2 class="section-title" id="see-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <div class="see-grid" role="list">
+      {{ $numbered := .numbered }}{{ $factLabel := .factLabel }}
+      {{ range $i, $it := .items }}
+      <article class="see-card fade-up" role="listitem">
+        {{ if .image }}
+        <div class="see-media">
+          <img src="{{ .image }}" alt="{{ .alt }}" width="800" height="500" loading="lazy" decoding="async">
+          {{ with .time }}<span class="see-time">{{ . }}</span>{{ end }}
+        </div>
+        {{ end }}
+        <div class="see-body">
+          <h3 class="see-name">{{ if $numbered }}<span class="see-num">{{ add $i 1 }}.</span> {{ end }}{{ .name }}</h3>
+          {{ with .local }}<p class="see-local">{{ . }}</p>{{ end }}
+          <p class="see-text">{{ .body }}</p>
+          {{ with .fact }}<p class="see-fact">{{ with $factLabel }}<strong class="see-fact-label">{{ . }}</strong> {{ end }}{{ . }}</p>{{ end }}
+        </div>
+      </article>
+      {{ end }}
+    </div>
+    {{ with .cta }}<div class="see-cta fade-up"><a class="btn-primary" href="#availability">{{ . }}</a></div>{{ end }}
+  </div>
+</section>
+{{ end }}

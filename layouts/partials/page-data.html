@@ -1,0 +1,7 @@
+{{- /* Page-scoped data (destination pages, 2026-12-25). A page with `dataSet: "<place>"` in its front matter reads
+     data/dest/<place>/<key>.yaml; every other page keeps the site-wide data/<key>.yaml. A destination page never falls back
+     to the site-wide file, so a missing file hides the section and cannot print the homepage's copy.
+     Call: partial "page-data.html" (dict "page" $page "key" "picks") */ -}}
+{{- $out := index hugo.Data .key -}}
+{{- with .page.Params.dataSet -}}{{- $out = index (index hugo.Data.dest . | default dict) $.key -}}{{- end -}}
+{{- return $out -}}

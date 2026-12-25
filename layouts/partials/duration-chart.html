@@ -1,0 +1,39 @@
+{{/* duration-chart.html - plain horizontal bar chart of how long each tour takes
+     (Marina 2026-11-17, mitaivillage.com). No chart library: CSS widths.
+     Data: data/duration_chart.yaml {title,subtitle,ids[],labels{id:label},footnote} + per offer in the
+     offers JSON: durationHours (number, from the listing), durationMaxHours (optional: the listing says
+     "up to" / "can run longer"), pickup: included|optional|none. Each label links to the tour's own GYG/Viator listing
+     (offer-link.html; Marina 2026-11-18: every product a block names or compares links to its listing).
+     Renders only with >= 2 bars. Ids are compared as STRINGS: an int cast crashed on Viator ids ("390307P1") on mixed-provider sites; hugo.toml durationPickupOptional relabels "optional" pickup where it is a paid add-on rather than seat-limited (halongbay-overnight-cruise.com 2026-11-18). Gate: _audit_decision_blocks.py checks hours against the offers JSON. */}}
+{{ $cfg := hugo.Data.duration_chart }}
+{{ with $cfg }}
+{{ $offers := index hugo.Data site.Params.offersDataKey }}
+{{ $rows := slice }}{{ $max := 0.0 }}
+{{ range .ids }}{{ $id := string . }}
+  {{ range $offers }}{{ if and (eq (string .id) $id) .durationHours }}
+    {{ $rows = $rows | append . }}
+    {{ $h := float (.durationMaxHours | default .durationHours) }}{{ if gt $h $max }}{{ $max = $h }}{{ end }}
+  {{ end }}{{ end }}
+{{ end }}
+{{ if ge (len $rows) 2 }}
+<div class="duration-chart fade-up" id="how-long">
+  <h3 class="duration-title">{{ .title }}</h3>
+  {{ with .subtitle }}<p class="duration-subtitle">{{ . }}</p>{{ end }}
+  <ul class="duration-list">
+    {{ range $rows }}
+    {{ $h := float .durationHours }}{{ $mx := float (.durationMaxHours | default .durationHours) }}
+    {{ $label := index $cfg.labels (string .id) | default .shortTitle }}
+    {{ $hs := strings.TrimSuffix ".0" (printf "%.1f" $h) }}
+    <li class="duration-row" data-hours="{{ $h }}" data-id="{{ .id }}">
+      <span class="duration-label">{{ partial "offer-link.html" (dict "offer" . "label" $label) }}</span>
+      <span class="duration-track" aria-hidden="true"><span class="duration-bar" style="width: {{ mul (div $h $max) 100 }}%"></span>{{ if gt $mx $h }}<span class="duration-more" style="width: {{ mul (div (sub $mx $h) $max) 100 }}%"></span>{{ end }}</span>
+      <span class="duration-value">{{ if eq $h 1.0 }}1 hour{{ else }}{{ $hs }} hours{{ end }}{{ if gt $mx $h }}, can run to {{ $mx }}{{ end }}
+        <span class="duration-pickup pickup-{{ .pickup | default "none" }}">{{ if eq .pickup "included" }}Pickup included{{ else if eq .pickup "optional" }}{{ site.Params.durationPickupOptional | default "Pickup while seats last" }}{{ else }}No pickup{{ end }}</span></span>
+    </li>
+    {{ end }}
+  </ul>
+  {{ partial "prices-checked.html" (dict "offers" $rows) }}
+  {{ with .footnote }}<p class="duration-footnote">{{ . | markdownify }}</p>{{ end }}
+</div>
+{{ end }}
+{{ end }}

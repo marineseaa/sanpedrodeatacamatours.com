@@ -1,0 +1,10 @@
+{{/* venue-schema.html (zhangjiajienationalpark.com 2026-11-23, owner brief "venue recipe"). INERT unless hugo.toml has [params.venue]; when set, structured-data.html also drops its site-as-LocalBusiness/TouristAttraction node. ONE
+     TouristAttraction node for the PARK on every page, in the static HTML. The site itself is only the
+     Organization in schema-site.html; it is never typed as the attraction or as its official site.
+     Values live in hugo.toml [params.venue]. */}}
+{{- $v := .Site.Params.venue -}}
+{{- with $v -}}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "TouristAttraction" "@id" (printf "%s#park" $.Site.BaseURL) "name" .name "alternateName" .alternatenames "description" .description "url" $.Site.BaseURL "isAccessibleForFree" (.free | default false) "touristType" "Sightseeing" "sameAs" .sameas "address" (dict "@type" "PostalAddress" "addressLocality" .locality "addressRegion" .region "addressCountry" .country) "geo" (dict "@type" "GeoCoordinates" "latitude" .lat "longitude" .lng) "containedInPlace" (dict "@type" "Place" "name" .containedin) | jsonify | safeJS }}
+</script>
+{{- end -}}

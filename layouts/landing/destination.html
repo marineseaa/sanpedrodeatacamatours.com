@@ -1,0 +1,48 @@
+{{ define "main" }}
+  {{/* Destination page (Marina 2026-12-25): one place you can visit on a day trip, with several ways to do it.
+       RULE (Marina 2026-12-25): the featured tour must LEAVE FROM THE BASE CITY. A destination without one becomes a guide to going
+       on your own, and tours that start at the destination are extras.
+       Order: hero > fact cards > Start Here > featured tour + widget > highlights and inclusions > comparison > reviews >
+       plan cards > what to see > gallery > the day > where it starts > own-way (train, bus, car) + cards of tours that start at
+       the destination > things to know > CTA > fit > article > auto widget > FAQ > hub. No accommodation section.
+       Set in front matter: layout: "destination", dataSet: "<folder>" -> data/dest/<folder>/<block>.yaml
+       (partials/page-data.html). A block with no file is left out.
+       GUIDE PAGE (no tourId in front matter): no booking block, highlights, reviews or CTA band, so the site's featured tour never
+       shows up on it; the comparison needs its own comparisonDataKey (daytripsfrombristol.com 2026-12-25). */}}
+  {{ $tour := .Scratch.Get "tour" | default dict }}
+  {{ $ctx := dict "Site" .Site "Page" . "tour" $tour }}
+  {{ partial "breadcrumb-landing.html" $ctx }}
+  {{ partial "hero.html"             $ctx }}
+  {{ partial "service-notice.html"   $ctx }}
+  {{ partial "trust-band.html"       $ctx }}
+  {{ partial "key-takeaways.html"    $ctx }}
+  {{ if .Params.tourId }}{{ partial "booking-widget.html"   $ctx }}{{ else }}{{ partial "ticket-box.html" $ctx }}{{ end }}
+  {{ if .Params.tourId }}{{ partial "highlights.html"       $ctx }}{{ end }}
+  {{ if or .Params.tourId .Params.comparisonDataKey }}{{ partial "comparison.html"       $ctx }}{{ end }}
+  {{ if .Params.tourId }}{{ partial "reviews.html"          $ctx }}{{ end }}
+  {{ partial "plan-cards.html"       $ctx }}
+  {{ partial "see-highlights.html"   $ctx }}
+  {{ partial "gallery.html"          $ctx }}
+  {{ partial "day-plan.html"         $ctx }}
+  {{ partial "getting-there.html"    $ctx }}
+  {{ partial "own-way.html"          $ctx }}
+  {{ partial "picks.html"            $ctx }}
+  {{ partial "listing-caveats.html"  $ctx }}
+  {{ if .Params.tourId }}{{ partial "cta-band.html"         $ctx }}{{ end }}
+  {{ partial "decision-fit.html"     $ctx }}
+  {{ if .Content }}
+  <section class="section editorial-section" id="guide" aria-labelledby="editorial-heading">
+    <div class="container container-narrow">
+      <div class="section-header fade-up">
+        {{ with .Params.editorialOverline }}<p class="section-overline">{{ . }}</p>{{ end }}
+        {{ with .Params.editorialTitle }}<h2 class="section-title" id="editorial-heading">{{ . }}</h2>{{ end }}
+        {{ with .Params.editorialSubtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+      </div>
+      <div class="prose editorial-prose fade-up">{{ .Content }}</div>
+    </div>
+  </section>
+  {{ end }}
+  {{ partial "alt-tours.html"        $ctx }}
+  {{ partial "faq.html"              $ctx }}
+  {{ partial "explore-hub.html"      $ctx }}
+{{ end }}

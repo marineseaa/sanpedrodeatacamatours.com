@@ -1,0 +1,93 @@
+{{/* VATICAN LAYOUT: "Which ticket or tour should you book?" straight after the hero facts (owner 2026-12-18,
+     vaticanguidedtourtickets.com). One overview paragraph, a two-question picker (every result server-rendered, the
+     form hidden without JavaScript, all answers in a table inside <details>). The tour cards follow straight after;
+     the three answer cards (`answers:`) are printed below them by answer-cards.html (owner 2026-12-18).
+     Without `finder:` it prints the cards design's plain table (items[]). Data: data/choose.yaml. Inert without it. */}}
+{{ $data := hugo.Data.choose }}
+{{ if and $data (or $data.items $data.finder) }}
+<section class="section choose-section" id="choose" aria-labelledby="choose-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2 class="section-title" id="choose-heading">{{ $data.title }}</h2>
+      {{ with $data.intro }}<p class="choose-intro">{{ . | markdownify }}</p>{{ end }}
+      {{ with $data.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    {{/* finder (owner 2026-12-18): a two-question picker. Every result is server-rendered; the form is hidden without
+         JavaScript, and the table under it always lists every answer as plain text. */}}
+    {{ with $data.finder }}
+    {{ $f := . }}{{ $offers := index hugo.Data $.Site.Params.offersDataKey }}{{ $first := index .results 0 }}
+    <div class="finder fade-up" data-finder>
+      <form class="finder-form" data-finder-form hidden>
+        {{ range $q := slice (dict "n" "see" "label" .seeLabel "opts" .see) (dict "n" "how" "label" .howLabel "opts" .how) }}
+        <fieldset class="finder-q">
+          <legend>{{ $q.label }}</legend>
+          <div class="finder-opts">
+            {{ range $q.opts }}<label class="finder-opt"><input type="radio" name="finder-{{ $q.n }}" value="{{ .key }}"{{ if eq .key (index $first $q.n) }} checked{{ end }}><span>{{ .label }}</span></label>{{ end }}
+          </div>
+        </fieldset>
+        {{ end }}
+      </form>
+      <div class="finder-results" aria-live="polite">
+        {{ range $i, $r := .results }}
+        <div class="finder-result" data-see="{{ $r.see }}" data-how="{{ $r.how }}"{{ if $i }} hidden{{ end }}>
+          <p class="finder-kicker">{{ $f.pickLabel | default "What to book" }}</p>
+          <h3 class="finder-pick">{{ $r.pick }}</h3>
+          {{ with $r.tourId }}{{ $id := . }}{{ range $offers }}{{ if eq (string .id) (string $id) }}<p class="finder-price">From <strong>{{ .formattedStartingPrice }}</strong> {{ $r.priceNote }}</p>{{ end }}{{ end }}{{ end }}
+          <p class="finder-note">{{ $r.note }}</p>
+          <a class="btn-primary finder-cta" {{ partial "go-attrs.html" (dict "href" $r.href "id" $r.tourId) }}>{{ $r.cta }}</a>
+          {{ with $r.also }}{{ $al := . }}<p class="finder-also">Also worth a look: <a {{ partial "go-attrs.html" (dict "href" .href "id" .tourId) }}>{{ .label }}</a>{{ range $offers }}{{ if eq (string .id) (string $al.tourId) }}, from {{ .formattedStartingPrice }}{{ with .priceCategory }}{{ if in . "January" }} in January{{ end }}{{ end }}{{ end }}{{ end }}</p>{{ end }}
+        </div>
+        {{ end }}
+      </div>
+    </div>
+    <details class="finder-all fade-up">
+      <summary>{{ .tableLabel }}</summary>
+      <div class="choose-frame">
+        <table class="choose-table">
+          <thead><tr><th scope="col">{{ $f.wantLabel | default "What you want" }}</th><th scope="col">{{ $f.chooseLabel | default "What to book" }}</th></tr></thead>
+          <tbody>
+          {{ range $r := .results }}
+            <tr><th scope="row">{{ range $f.see }}{{ if eq .key $r.see }}{{ .row }}{{ end }}{{ end }}, {{ range $f.how }}{{ if eq .key $r.how }}{{ .row }}{{ end }}{{ end }}</th><td><a {{ partial "go-attrs.html" (dict "href" $r.href "id" $r.tourId) }}>{{ $r.pick }}</a></td></tr>
+          {{ end }}
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <script>
+    (function () {
+      var box = document.querySelector('[data-finder]'), form = box.querySelector('[data-finder-form]');
+      var cards = [].slice.call(box.querySelectorAll('.finder-result'));
+      form.hidden = false;
+      function val(n) { var i = form.querySelector('input[name="finder-' + n + '"]:checked'); return i && i.value; }
+      function update() {
+        var see = val('see');
+        var hows = cards.filter(function (c) { return c.dataset.see === see; }).map(function (c) { return c.dataset.how; });
+        form.querySelectorAll('input[name="finder-how"]').forEach(function (i) {
+          var ok = hows.indexOf(i.value) > -1; i.disabled = !ok; i.parentNode.hidden = !ok;
+        });
+        var how = val('how');
+        if (hows.indexOf(how) < 0) { how = hows[0]; form.querySelector('input[name="finder-how"][value="' + how + '"]').checked = true; }
+        cards.forEach(function (c) { c.hidden = !(c.dataset.see === see && c.dataset.how === how); });
+      }
+      form.addEventListener('change', update); form.addEventListener('submit', function (e) { e.preventDefault(); }); update();
+    })();
+    </script>
+    {{ else }}
+    <div class="choose-frame fade-up">
+      <table class="choose-table">
+        <thead><tr><th scope="col">{{ $data.wantLabel | default "If you want" }}</th><th scope="col">{{ $data.pickLabel | default "Choose" }}</th></tr></thead>
+        <tbody>
+        {{ range $data.items }}
+          <tr>
+            <th scope="row">{{ .want }}</th>
+            <td>{{ if .href }}<a href="{{ .href }}">{{ .pick }}</a>{{ else }}{{ .pick }}{{ end }}{{ with .note }}<span class="choose-note">{{ . }}</span>{{ end }}</td>
+          </tr>
+        {{ end }}
+        </tbody>
+      </table>
+    </div>
+    {{ end }}
+    {{ with $data.checked }}<p class="picks-checked">{{ . }}</p>{{ end }}
+  </div>
+</section>
+{{ end }}

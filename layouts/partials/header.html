@@ -1,3 +1,168 @@
-<header class="site-header"><div class="container header-inner"><a class="brand" href="/">SAN PEDRO DE ATACAMA<span>DESERT TOURS & TRAVEL GUIDES</span></a>
-<button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
-<nav id="site-nav" aria-label="Main navigation"><a href="/tours/">Tours</a><a href="/stargazing-tours/">Stargazing</a><a href="/3-day-itinerary/">Itineraries</a><a href="/uyuni-tours-from-san-pedro-de-atacama/">Uyuni</a><a href="/plan-your-trip/">Plan your trip</a><a class="btn-primary" href="/#comparison">Compare tours</a></nav></div></header>
+{{ $tour  := .tour | default dict }}
+{{ $site  := .Site }}
+{{ $page  := .Page }}
+{{/* Site-wide price floor, not the featured tour's own price (HOMEPAGE-
+     CONVERSION-PATTERNS.md §6) — DEFAULT, not opt-in. A featured tour that
+     isn't the cheapest option would otherwise silently advertise a non-floor
+     "From $X" and lose budget browsers. Set sitePriceFrom in hugo.toml. */}}
+{{ $price := $site.Params.sitePriceFrom | default $tour.formattedStartingPrice | default "" }}
+{{/* A page about ONE tour (tour pages and landing spokes with their own tourId; guides load the
+     featured tour, so they keep the floor) advertises THAT tour's price, never the site floor: a
+     "From $204" header on a $223 tour page was flagged in the 2026-11-18 conversion audit
+     (franzjosefhelicopterflights.com). The homepage keeps the site-wide floor. */}}
+{{ if and (in (slice "tour" "landing") $page.Type) $page.Params.tourId $tour.formattedStartingPrice }}{{ $price = $tour.formattedStartingPrice }}{{ end }}
+
+{{/* Pages that render the same component stack as the homepage (home + landing)
+     have local #availability, #how-it-works, etc. sections — use relative
+     anchors so nav scrolls within the page instead of jumping back to /. */}}
+{{/* layout "stay" (the where-to-stay page) is a landing page WITHOUT the
+     how-it-works / gallery / reviews sections, so its nav must point home
+     (2026-10-25); it keeps the dark hero, so $hasHero below stays true. */}}
+{{ $hasLocalSections := and (or $page.IsHome (eq $page.Type "landing")) (in (slice "" "single" "destination") $page.Layout) }}{{/* Only the default landing layout carries the homepage section ids. Any custom landing layout (stay, besttime, price, property, ...) gets absolute /#anchor links, or its nav points at sections it does not have (akaroadolphinswim.com 2026-11-16: dead #how-it-works on besttime + price). */}}
+{{ $noComparison := or (eq (string $page.Params.comparisonDataKey) "none") (and (eq $page.Layout "destination") (not $page.Params.tourId) (not $page.Params.comparisonDataKey)) }}{{/* A spoke that hides its comparison (comparisonDataKey: "none") keeps "/#comparison" absolute; relativised it was a dead same-page anchor on 4 spokes (halongbay-overnight-cruise.com 2026-11-18). */}}
+{{ $anchorPrefix := cond $hasLocalSections "" "/" }}
+{{/* Section ids the default landing layout renders (same list as footer.html); any other "/#id" stays absolute on spokes (belizeatmcavetour.com 2026-12-01). */}}
+{{ $landingIds := $site.Params.landingSectionIds | default (slice "availability" "comparison" "experiences" "explore" "faq" "gallery" "highlights" "how-it-works" "reviews") }}
+{{/* Multi-destination site: only a page with its own calendar says "Check Dates"; everywhere else the button compares tours. */}}
+{{ $hub := and (eq (site.Params.homeType | default "") "destinations") (or $page.IsHome (not $hasLocalSections) (and (eq $page.Layout "destination") (not $page.Params.tourId))) (ne $page.Type "tour") }}{{/* a destination page without its own tour is a hub page too */}}{{ $pickPrefix := cond (and $hasLocalSections (not $page.IsHome)) "/" $anchorPrefix }}
+{{ $tagline := $page.Params.siteTagline | default $site.Params.siteTagline }}
+
+{{/* The transparent header + white logo/nav is designed for the homepage's dark
+     hero. Pages WITHOUT a hero (tour pages, guides, legal, 404) render the header
+     over a light body — white text merges invisibly with the background. Give
+     those pages a solid dark header from the start (codified 2026-07-11,
+     versaillespalace-tour build). */}}
+{{ $hasHero := or $page.IsHome (eq $page.Type "landing") }}
+
+<header class="site-header{{ if not $hasHero }} site-header--solid{{ end }}" id="site-header">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Main navigation">
+
+      {{/* ── Logo mark ──
+           PER-SITE: draw something the niche actually evokes, and keep
+           layouts/partials/footer.html, layouts/404.html and static/favicon.svg
+           in sync with it. The default below is a deliberately NEUTRAL compass
+           rose — it used to be a Tokyo paper lantern (chochin), which shipped
+           unchanged on clones because an SVG *shape* carries no searchable word,
+           so neither the scaffold-leak grep nor _audit_rendered.py could see it.
+           (picoarierosunrisetours.com 2026-08-16) */}}
+      <a href="/" class="logo" aria-label="{{ $site.Params.siteName }} — home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 28" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="28">
+            <circle cx="24" cy="14" r="10" stroke="var(--canal-teal)" stroke-width="1.6" fill="none"/>
+            <path d="M24 6.5 L26.6 13.4 L33.5 16 L26.6 18.6 L24 25.5 L21.4 18.6 L14.5 16 L21.4 13.4 Z"
+                  fill="var(--gold)" opacity="0.9"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-primary">{{ upper $site.Params.siteName }}</span>
+          <span class="logo-tagline">{{ $tagline }}</span>
+        </span>
+      </a>
+
+      {{/* ── Desktop Navigation — anchors are relative on home/landing, absolute elsewhere ── */}}
+      {{/* Site-level navLinks (hugo.toml [[params.navLinks]] label/href) replace the
+           same-page anchors when set: the site plan's header names CATEGORY pages
+           ("Aurora Tours | Snowmobiles | Best Time | Where to Stay"). An href written
+           "/#section" is made relative on pages that carry that section, exactly as
+           footerQuickLinks are. Without navLinks the scaffold anchors render. */}}
+      <ul class="nav-links" role="list">
+        {{ with $site.Params.navLinks }}
+        {{ range . }}
+          {{ $href := .href }}
+          {{ if and $hasLocalSections (or $page.IsHome (in $landingIds (strings.TrimPrefix "/#" $href))) (hasPrefix $href "/#") (not (and $noComparison (eq $href "/#comparison"))) }}{{ $href = strings.TrimPrefix "/" $href }}{{ end }}
+        <li><a href="{{ $href }}" class="nav-link">{{ .label }}</a></li>
+        {{ end }}
+        {{ else }}
+        <li><a href="{{ $anchorPrefix }}#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="{{ $anchorPrefix }}#gallery"      class="nav-link">Gallery</a></li>
+        <li><a href="{{ cond $noComparison "/" $anchorPrefix }}#comparison"   class="nav-link">Compare</a></li>
+        <li><a href="{{ $anchorPrefix }}#reviews"      class="nav-link">Reviews</a></li>
+        <li><a href="{{ $anchorPrefix }}#faq"          class="nav-link">FAQ</a></li>
+        {{ end }}
+      </ul>
+
+      {{/* ── Header CTA — top-of-funnel, scrolls to widget ── */}}
+      {{ $bookingURL := printf "%s#availability" $anchorPrefix }}{{ if $hub }}{{ $bookingURL = printf "%s#picks" $pickPrefix }}{{ end }}
+      {{ if eq .Page.Type "tour" }}
+        {{ $bookingURL = "#tour-booking" }}
+      {{ end }}
+      <a href="{{ $bookingURL }}"
+         class="btn-primary btn-sm nav-cta">
+        {{ if $hub }}Compare Tours{{ else }}{{ site.Params.headerCTA | default "Check Availability" }}{{ end }}
+      </a>
+
+      {{/* ── Mobile Hamburger ── */}}
+      <button class="hamburger" id="hamburger-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+    </nav>
+  </div>
+
+  {{/* ── Mobile Menu ── */}}
+  <div class="mobile-backdrop" id="mobile-backdrop" aria-hidden="true"></div>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+    <div class="mobile-menu-header">
+      <span class="logo-primary" style="color: var(--deep-canal); font-family: var(--font-display);">
+        {{ $site.Params.siteName }}
+      </span>
+      <button class="mobile-close" id="mobile-close-btn" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list" role="list">
+      {{ with $site.Params.navLinks }}
+      {{ range . }}
+        {{ $href := .href }}
+        {{ if and $hasLocalSections (or $page.IsHome (in $landingIds (strings.TrimPrefix "/#" $href))) (hasPrefix $href "/#") (not (and $noComparison (eq $href "/#comparison"))) }}{{ $href = strings.TrimPrefix "/" $href }}{{ end }}
+      <li><a href="{{ $href }}" class="mobile-nav-link">{{ .label }}</a></li>
+      {{ end }}
+      {{ else }}
+      <li><a href="{{ $anchorPrefix }}#how-it-works" class="mobile-nav-link">How It Works</a></li>
+      <li><a href="{{ $anchorPrefix }}#gallery"      class="mobile-nav-link">Gallery</a></li>
+      <li><a href="{{ cond $noComparison "/" $anchorPrefix }}#comparison"   class="mobile-nav-link">Compare Options</a></li>
+      <li><a href="{{ $anchorPrefix }}#reviews"      class="mobile-nav-link">Reviews</a></li>
+      <li><a href="{{ $anchorPrefix }}#faq"          class="mobile-nav-link">FAQ</a></li>
+      {{ end }}
+    </ul>
+    <div class="mobile-menu-footer">
+      {{ $mobileBookingURL := printf "%s#availability" $anchorPrefix }}{{ if $hub }}{{ $mobileBookingURL = printf "%s#picks" $pickPrefix }}{{ end }}
+      {{ if eq .Page.Type "tour" }}
+        {{ $mobileBookingURL = "#tour-booking" }}
+      {{ end }}
+      <a href="{{ $mobileBookingURL }}"
+         class="btn-primary w-full mobile-menu-cta">
+        {{ if $hub }}Compare Tours{{ else }}Check Availability{{ end }}{{ with $price }} · From {{ . }}{{ end }}
+      </a>
+    </div>
+  </div>
+
+</header>
+<script>
+(function(){
+  var hdr = document.getElementById('site-header');
+  if (!hdr) return;
+  var lastY = 0;
+  var threshold = 300;
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    if (y < threshold) {
+      hdr.classList.remove('header-hidden');
+    } else if (y > lastY) {
+      hdr.classList.add('header-hidden');
+    } else {
+      hdr.classList.remove('header-hidden');
+    }
+    lastY = y;
+  }, {passive:true});
+})();
+</script>

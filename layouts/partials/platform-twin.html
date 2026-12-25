@@ -1,0 +1,52 @@
+{{- /* platform-twin.html — "the same ride on the other platform".
+     dict: Site, tour. Renders only when the tour's offers entry names a `twin`
+     (the identical product sold on the other network). A compact link card, NOT
+     a second widget: the availability-widget count per page stays exactly one.
+     Prices and ratings differ between the two platforms because each quotes its
+     own rate and collects its own reviews — the copy says so rather than
+     implying one of them is wrong.
+     Called on a tour's own review page (tour/single.html), on guide pages, and
+     (Marina 2026-12-02) under the featured widget in booking-widget.html, i.e. on
+     the homepage and landing spokes too. This replaces the 2026-10-11 rule
+     (checklist EEEE) that kept it out of the featured booking section. */ -}}
+{{- $tour := .tour | default dict -}}
+{{- $site := .Site -}}
+{{- $twin := dict -}}
+{{- with $tour.twin -}}
+  {{- $tid := string . -}}
+  {{- range (index hugo.Data $site.Params.offersDataKey) -}}
+    {{- if eq (string .id) $tid -}}{{- $twin = . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $twin.url -}}
+{{- /* Name each network from the URL HOST, never from `provider`. A raw GYG scrape
+     writes the OPERATOR's name into `provider` ("Lagoon Service Bora Bora"), and
+     the old `cond (eq .provider "getyourguide") … "Viator"` labelled every such
+     listing "Viator" — a GetYourGuide link captioned as Viator. The host is
+     ground truth and is what aff-attr.html already keys on.
+     The noun is a param: the old hardcoded "Same ride" was jet-boat wording from
+     the first mixed site and shipped on a lagoon-tour site (boraboralagoontour.com
+     2026-10-01). Set twinNoun in hugo.toml ("ride", "cruise", "tour"). */ -}}
+{{- $name := cond (in . "getyourguide.com") "GetYourGuide" (cond (in . "klook.com") "Klook" "Viator") -}}
+{{- $here := cond (in ($tour.url | default "") "getyourguide.com") "GetYourGuide" (cond (in ($tour.url | default "") "klook.com") "Klook" "Viator") -}}
+{{- /* A tour may set its own twinNoun in the offers JSON ("session" for a class on a show site), osakasumoexperience.com 2026-12-19. */ -}}
+{{- $noun := $tour.twinNoun | default ($site.Params.twinNoun | default "tour") -}}
+{{- if eq $name "GetYourGuide" -}}
+{{- /* Marina 2026-12-02: the other listing is on GetYourGuide, so show its availability widget
+     (same order as before: the main booking surface first, this below it), not a link card. */ -}}
+<div class="platform-twin-widget fade-up" data-twin-provider="getyourguide" style="margin-top:24px">
+  <p class="platform-twin-label">Same {{ $noun }}, also on GetYourGuide</p>
+  {{ partial "availability-surface.html" (dict "Site" $site "tour" (merge $twin (dict "provider" "getyourguide"))) }}
+</div>
+{{- else -}}
+{{- /* Viator twin = the boraboralagoontour.com booking card (Marina 2026-12-03, kawasancanyoneeringtours.com:
+     "make the viator card have the same layout as on boraboralagoontour.com"). Same partial as a Viator
+     featured tour: photo (bookingImage > galleryImages[0] > images[0]) left / on top on phones, title,
+     rating + duration + free cancellation + operator, Includes line, From price, "Check Viator Availability".
+     Replaces the 2026-09-28 text link card and its 2026-12-03 photo variant. No note under it. */ -}}
+<div class="platform-twin-widget platform-twin-card fade-up" data-twin-provider="{{ lower $name }}" style="margin-top:24px">
+  <p class="platform-twin-label">Same {{ $noun }}, also on {{ $name }}</p>
+  {{ partial "booking-card.html" (dict "Site" $site "tour" (merge $twin (dict "provider" (cond (eq $name "Klook") "klook" "viator")))) }}
+</div>
+{{- end -}}
+{{- end -}}

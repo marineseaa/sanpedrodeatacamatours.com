@@ -1,0 +1,152 @@
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+
+{{/* hideTourTrust: a page whose hero does not sell the tour (the where-to-stay
+     page) drops the tour's rating / duration / cancellation tiles and may add
+     one of its own via trustExtraMetric / trustExtraLabel (2026-10-25). */}}
+{{ $tourTiles   := not $page.Params.hideTourTrust }}
+{{ $rating      := cond $tourTiles ($tour.rating      | default 0) 0 }}
+{{ $reviewCount := $tour.reviewCount | default 0 }}
+{{/* trustDuration: a short form for the strip ("About 6.5 h") so it stays on ONE row (Marina 2026-11-18,
+     abeltasmankayaktour.com: "skip some of the text so it fits in one row"). */}}
+{{ $duration0 := $page.Params.trustDuration | default $site.Params.trustDuration | default "" }}
+{{ $duration    := cond $tourTiles ($duration0 | default ($tour.duration | default "")) "" }}
+{{ $freeCancellation := cond $tourTiles ($tour.freeCancellation | default false) false }}
+{{ $extraMetric := $page.Params.trustExtraMetric | default "" }}
+{{ $extraLabel  := $page.Params.trustExtraLabel  | default "" }}
+
+{{/* Niche-specific tiles (page → site override).
+     WARNING: defaults are niche-NEUTRAL on purpose. They used to be the food-tour
+     copy "15 Dishes" / "4 Eateries" / "English Guide" / "Local Expert", which
+     shipped VERBATIM on every clone whose builder didn't happen to know these
+     param names — note they are trustDishesMetric, trustDishesLabel,
+     trustGuideMetric, trustGuideLabel, NOT trustTile1Value and friends. Because
+     none of those strings contains a geo token, the standard scaffold-leak grep
+     never caught it. Set all four params per site; if you forget, the page now
+     degrades to something generically true instead of advertising Japanese food
+     on a hiking site. (picoarierosunrisetours.com 2026-08-16; same class of bug
+     as the booking-widget "drinks, snacks and live guide" leak, rule #52.) */}}
+{{ $dishesMetric := $page.Params.trustDishesMetric | default $site.Params.trustDishesMetric | default "Top Rated" }}
+{{ $dishesLabel  := $page.Params.trustDishesLabel  | default $site.Params.trustDishesLabel  | default "Guest reviews" }}
+{{ $guideMetric  := $page.Params.trustGuideMetric  | default $site.Params.trustGuideMetric  | default "Instant" }}
+{{ $guideLabel   := $page.Params.trustGuideLabel   | default $site.Params.trustGuideLabel   | default "Confirmation" }}
+
+{{/* Live TILE (hero-live-info "tile" variant, abeltasmankayaktour.com 2026-11-18): when the owner picks only one or
+     two live readings, they go in this band as its first tile instead of the full conditions strip.
+     Homepage only; set conditionsTile = "<place key>" in hugo.toml; data/conditions_snapshot.json from
+     scripts/update_conditions.py (component: ~/.claude/skills/hero-live-info/component/tile/).
+     The rating tile yields to it (the rating is in the booking section and the reviews), so the band
+     stays on one row at desktop. Wording: "forecast", never "safe". */}}
+{{ $condKey := cond $page.IsHome ($site.Params.conditionsTile | default "") ($page.Params.conditionsTile | default "") }}{{/* a destination page names its own place in front matter (2026-12-25) */}}
+{{ $cs := dict }}{{ $cplace := dict }}{{ with $condKey }}{{ with hugo.Data.conditions_snapshot }}{{ $cs = index .places $condKey | default dict }}{{ end }}{{ with hugo.Data.conditions }}{{ range .places }}{{ if eq .key $condKey }}{{ $cplace = . }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{/* trustCards (Marina 2026-12-06, viennapalacetour.com: "suggest more useful pieces of info for cards below hero
+     section"): an explicit list of fact cards that replaces the generic tiles ("Top Rated", "Instant",
+     "Duration"). Homepage: site.Params.trustCards; any page: front matter trustCards. Each card:
+       label (small, uppercase), value (large), detail (one line, optional),
+       countdownTo "YYYY-MM-DD" (optional): value becomes a live count of days left, last day included;
+         value "{n}" placeholder (default "{n}"), valueOne for the last day ("Last tour tonight"); cutoff "HH:MM" (today no longer counts after it);
+         tz "Europe/Vienna" (browser recount) and tzOffset "1h" (build-time count). The card disappears
+         when the count reaches 0, at build and in the browser.
+     The live tile (conditionsTile) stays first. Only facts a visitor acts on: no "Top Rated" unless the
+     rating earns it, no "Instant" unless the listing says so. */}}
+{{ $cards := $page.Params.trustCards | default (cond $page.IsHome ($site.Params.trustCards | default slice) slice) }}
+{{/* No icons in this strip, on any design (Marina 2026-11-19: "remove symbols from this strip, apply skill wide"). Text only: metric + label. */}}
+<section class="trust-band" aria-label="Trust signals">
+  <div class="container">
+    <ul class="trust-grid" role="list">
+      {{ with $cs.hourly }}{{ $n := $cs.now | default dict }}
+      <li class="trust-item cond-item" id="conditions">
+        <div class="trust-text">
+          <span class="trust-metric" data-cond="wind">{{ $n.wind | default "– km/h" }}</span>
+          <span class="trust-label" title="Forecast for {{ $cplace.name }} as of {{ $cs.takenAtLocal }} ({{ $cs.tzAbbr | default "local time" }}). Data from MET Norway (CC BY 4.0).">{{ $cplace.tileLabel | default (printf "Wind forecast, %s" $cplace.name) }}</span>
+          <span class="trust-label cond-sub" data-cond="windSub">{{ $n.windSub | default "Forecast" }}</span>
+        </div>
+        <script type="application/json" id="cond-config">{{ $ccfg := dict "hourly" $cs.hourly "mode" ($cplace.mode | default "wind") }}{{ if eq $cplace.mode "today" }}{{ $ccfg = dict "mode" "today" "daily" $cs.daily "tz" ($cplace.tz | default "UTC") "dayEnd" (index (hugo.Data.conditions.day_hours | default (slice 9 16)) 1) }}{{ end }}{{ $ccfg | jsonify | safeJS }}</script>
+        {{ with resources.Get "js/conditions.js" }}{{ $js := . | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" defer></script>{{ end }}
+      </li>
+      {{ end }}
+
+      {{ if $cards }}{{ $hasCountdown := false }}
+      {{ range $cards }}{{ $c := . }}{{ $val := $c.value | default "" }}{{ $show := true }}
+        {{ with $c.countdownTo }}{{ $hasCountdown = true }}
+          {{ $now := now.UTC.Add (time.ParseDuration ($c.tzOffset | default "0h")) }}
+          {{ $today := time.AsTime ($now.Format "2006-01-02") }}
+          {{ $n := add (int (math.Round (div (($c.countdownTo | time.AsTime).Sub $today).Hours 24))) 1 }}
+          {{ if and $c.cutoff (ge ($now.Format "15:04") $c.cutoff) }}{{ $n = sub $n 1 }}{{ end }}
+          {{ if le $n 0 }}{{ $show = false }}{{ end }}
+          {{ $val = replace ($c.value | default "{n}") "{n}" (string $n) }}{{ if and (eq $n 1) $c.valueOne }}{{ $val = $c.valueOne }}{{ end }}
+        {{ end }}
+        {{ if $show }}
+      <li class="trust-item fact-card fade-up"{{ with $c.countdownTo }} data-countdown="{{ . }}" data-fmt="{{ $c.value | default "{n}" }}"{{ with $c.valueOne }} data-fmt-one="{{ . }}"{{ end }} data-tz="{{ $c.tz | default "UTC" }}"{{ with $c.cutoff }} data-cutoff="{{ . }}"{{ end }}{{ end }}>
+        <div class="trust-text">
+          <span class="trust-metric" data-fc-value>{{ $val }}</span>
+          <span class="trust-label">{{ $c.label }}</span>
+          {{ with $c.detail }}<span class="trust-label trust-detail">{{ . }}</span>{{ end }}
+        </div>
+      </li>
+        {{ end }}
+      {{ end }}
+      {{ if $hasCountdown }}
+      <script>(function(){document.querySelectorAll('[data-countdown]').forEach(function(li){try{var g={};new Intl.DateTimeFormat('en-CA',{timeZone:li.dataset.tz||'UTC',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){g[x.type]=x.value});var e=li.dataset.countdown.split('-');var n=Math.round((Date.UTC(+e[0],e[1]-1,+e[2])-Date.UTC(+g.year,g.month-1,+g.day))/864e5)+1;if(li.dataset.cutoff&&(g.hour+':'+g.minute)>=li.dataset.cutoff)n--;if(n<=0){li.remove();return}li.querySelector('[data-fc-value]').textContent=(n===1&&li.dataset.fmtOne)?li.dataset.fmtOne:(li.dataset.fmt||'{n}').replace('{n}',n.toLocaleString('en-US'))}catch(err){}})})();</script>
+      {{ end }}
+      {{ else }}
+      {{ if and $rating (not $cs.hourly) }}
+      <li class="trust-item fade-up">
+        <div class="trust-text">
+          <span class="trust-metric">{{ printf "%.1f" $rating }} / 5</span>
+          <span class="trust-label">{{ if $reviewCount }}{{ partial "review-count.html" $reviewCount }} Reviews{{ else }}Top Rated{{ end }}</span>
+        </div>
+      </li>
+      {{ end }}
+
+      {{ if $duration }}
+      <li class="trust-item fade-up">
+        <div class="trust-text">
+          <span class="trust-metric">{{ $duration }}</span>
+          <span class="trust-label">Duration</span>
+        </div>
+      </li>
+      {{ end }}
+
+      {{/* Niche tile 1 — generic "award" glyph. Swap for something the niche
+           actually evokes (a summit, a boat, a ticket) when you set the params
+           above; a cutlery icon used to live here and leaked onto every clone. */}}
+      <li class="trust-item fade-up">
+        <div class="trust-text">
+          <span class="trust-metric">{{ $dishesMetric }}</span>
+          <span class="trust-label">{{ $dishesLabel }}</span>
+        </div>
+      </li>
+
+      {{/* Niche tile 2 — swap the glyph to match whatever you put in
+           trustGuideMetric/trustGuideLabel above. */}}
+      <li class="trust-item fade-up">
+        <div class="trust-text">
+          <span class="trust-metric">{{ $guideMetric }}</span>
+          <span class="trust-label">{{ $guideLabel }}</span>
+        </div>
+      </li>
+
+      {{ if and $extraMetric $extraLabel }}
+      <li class="trust-item fade-up">
+        <div class="trust-text">
+          <span class="trust-metric">{{ $extraMetric }}</span>
+          <span class="trust-label">{{ $extraLabel }}</span>
+        </div>
+      </li>
+      {{ end }}
+
+      {{ if $freeCancellation }}
+      <li class="trust-item fade-up">
+        <div class="trust-text">
+          <span class="trust-metric">Free</span>
+          <span class="trust-label">Cancellation</span>
+        </div>
+      </li>
+      {{ end }}
+
+      {{ end }}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,69 @@
+{{/* Getting there (chained-entity venue recipe, step 2.4 + 2.7). Every fact is
+     static HTML from data/venue.yaml + data/getting_there.yaml; the Leaflet map is an
+     enhancement only, and its pin label is ALSO printed as text so view-source carries it. */}}
+{{ $gtPage := .Page }}{{ with (partial "page-data.html" (dict "page" $gtPage "key" "venue")) }}{{ $v := . }}{{ $g := (partial "page-data.html" (dict "page" $gtPage "key" "getting_there")) | default dict }}
+<section class="section getting-there-section" id="getting-there" aria-labelledby="getting-there-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-overline">{{ $g.overline | default "Getting There" }}</p>
+      <h2 class="section-title" id="getting-there-heading">{{ $g.title | default (printf "Where Is %s?" $v.name) }}</h2>
+      {{ with $g.subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    {{/* Map FIRST, full width; address, cards and directions below it (Marina 2026-11-17). */}}
+    <figure class="getting-there-map-wrap">
+      <div id="venue-map" class="getting-there-map" role="img"
+           aria-label="Map with a pin on {{ $v.mapLabel }}, {{ $v.fullAddress }}"
+           data-lat="{{ $v.lat }}" data-lng="{{ $v.lng }}" data-label="{{ $v.mapLabel }}"></div>
+      <figcaption class="getting-there-caption">Pin: <strong>{{ $v.mapLabel }}</strong>, {{ $v.streetAddress }}. Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</figcaption>
+    </figure>
+    <div class="getting-there-grid">
+      <div class="getting-there-info">
+        <div class="getting-there-place">
+        <address class="getting-there-address">
+          <strong>{{ $v.name }}</strong><br>
+          {{ $v.streetAddress }}, {{ $v.suburb }}<br>
+          {{/* trim: an empty postalCode left "Bávaro , Dominican Republic" (2026-12-21 homepage review) */}}{{ trim (cond $v.postcodeFirst (printf "%v %v" $v.postalCode $v.locality) (printf "%v %v" $v.locality $v.postalCode)) " " }}, {{ $v.countryName }}
+        </address>
+        <p class="getting-there-actions">
+          <a class="btn-outline" href="{{ $v.googleMaps }}" target="_blank" rel="noopener">Open in Google Maps</a>
+        </p>
+        </div>
+        {{/* Pickup vs self-drive chooser (Marina 2026-11-17): two cards, each with who it suits.
+             Only on tours where pickup is OPTIONAL; data: $g.arrival[{title,bestFor,points[]}]. */}}
+        {{ with $g.arrival }}
+        <div class="arrival-grid">
+          {{ range . }}
+          <div class="arrival-card">
+            <h3 class="arrival-title">{{ .title }}</h3>
+            {{ with .bestFor }}<p class="arrival-best"><span>Best if</span> {{ . | markdownify }}</p>{{ end }}
+            <ul class="arrival-points">{{ range .points }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+          </div>
+          {{ end }}
+        </div>
+        {{ end }}
+        {{ with $g.items }}
+        <dl class="getting-there-list">
+          {{ range . }}<dt>{{ .label }}</dt><dd>{{ .text | markdownify }}</dd>{{ end }}
+        </dl>
+        {{ end }}
+        {{ with $g.note }}<p class="getting-there-note">{{ . | markdownify }}</p>{{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script>
+window.addEventListener('load', function () {
+  var el = document.getElementById('venue-map');
+  if (!el || typeof L === 'undefined') return;
+  var lat = parseFloat(el.dataset.lat), lng = parseFloat(el.dataset.lng);
+  var map = L.map(el, { scrollWheelZoom: false }).setView([lat, lng], 14);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19, attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+  L.marker([lat, lng], { title: el.dataset.label }).addTo(map)
+    .bindTooltip(el.dataset.label, { permanent: true, direction: 'top', offset: [-15, -12] });
+});
+</script>
+{{ end }}

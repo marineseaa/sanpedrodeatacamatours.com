@@ -1,0 +1,36 @@
+{{/* meeting-map.html: small map under a tour page's Meeting Point text (2026-11-18 conversion audit).
+     Data: data/meeting_points.yaml (tour id -> place; exact: false = township pin, caption says the
+     exact base is on the voucher). The text above stays the source of truth; the map is an
+     enhancement (Leaflet from unpkg + OSM tiles, both allowed by netlify.toml's CSP), and the pin
+     label is also printed as text. Same markup and CSS as getting-there.html. */}}
+{{- $mp := hugo.Data.meeting_points -}}
+{{- with $mp -}}{{- with index $mp.tours (string $.id) -}}{{- $p := index $mp.places . -}}
+{{- with $p -}}
+<figure class="getting-there-map-wrap meeting-map-wrap">
+  <div class="getting-there-map meeting-map" role="img"
+       aria-label="Map with a pin on {{ .label }}{{ if .exact }}, {{ .address }}{{ end }}"
+       data-lat="{{ .lat }}" data-lng="{{ .lng }}" data-label="{{ .label }}" data-zoom="{{ cond .exact 16 14 }}"></div>
+  <figcaption class="getting-there-caption">
+    {{- if .exact -}}Pin: <strong>{{ .label }}</strong>, {{ .address }}.
+    {{- else -}}Pin: <strong>{{ .label }}</strong>. The listing gives the exact base on your voucher.{{- end }}
+    <a href="https://www.google.com/maps/search/?api=1&amp;query={{ .lat }},{{ .lng }}" target="_blank" rel="noopener">Open in Google Maps</a>.
+    Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</figcaption>
+</figure>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script>
+window.addEventListener('load', function () {
+  if (!window.L) return;
+  document.querySelectorAll('.meeting-map').forEach(function (el) {
+    var lat = parseFloat(el.dataset.lat), lng = parseFloat(el.dataset.lng);
+    var map = L.map(el, { scrollWheelZoom: false }).setView([lat, lng], parseInt(el.dataset.zoom, 10) || 15);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+    L.marker([lat, lng], { title: el.dataset.label }).addTo(map)
+      .bindTooltip(el.dataset.label, { permanent: true, direction: 'top', offset: [-15, -12] });
+  });
+});
+</script>
+{{- end -}}
+{{- end -}}{{- end -}}

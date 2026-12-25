@@ -1,0 +1,9 @@
+<nav class="breadcrumb breadcrumb--landing" aria-label="Breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb-list">
+      <li><a href="/">Home</a></li>
+      {{ if ne .Page.Layout "stay" }}<li><a href="/tours/">{{ .Site.Params.toursBreadcrumbLabel | default "Tours" }}</a></li>{{ end }}
+      <li aria-current="page">{{ .Page.Params.h1 | default .Page.Title }}</li>
+    </ol>
+  </div>
+</nav>

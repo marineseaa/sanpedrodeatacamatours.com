@@ -1,1 +1,131 @@
-<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="/">SAN PEDRO DE ATACAMA<span>CHOOSE YOUR DESERT ADVENTURE</span></a><p>Independent guides to choosing your Atacama tours and fitting them into your trip.</p><p class="disclosure">{{ site.Params.affiliateDisclosure }} We do not operate the tours or the hotels.</p></div><div><h2 class="footer-col-title">Explore the desert</h2><ul><li><a href="/piedras-rojas-tours/">Piedras Rojas & lagoons</a></li><li><a href="/el-tatio-geysers-tours/">El Tatio geysers</a></li><li><a href="/moon-valley-tours/">Valle de la Luna</a></li><li><a href="/stargazing-tours/">Stargazing</a></li><li><a href="/multi-day-tours/">Multi-day packages</a></li><li><a href="/san-pedro-de-atacama-tours-cost/">Tour prices & entry fees</a></li></ul></div><div><h2 class="footer-col-title">Plan your visit</h2><ul><li><a href="/3-day-itinerary/">Three-day itinerary</a></li><li><a href="/best-time-to-visit/">Best time to visit</a></li><li><a href="/altitude/">Altitude guide</a></li><li><a href="/calama-airport-to-san-pedro-de-atacama/">Calama airport transfers</a></li><li><a href="/where-to-stay/">Where to stay</a></li></ul></div><div><h2 class="footer-col-title">About this guide</h2><ul><li><a href="/about/">How we choose tours</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms & disclosure</a></li></ul></div></div><div class="container footer-bottom">© {{ now.Year }} San Pedro de Atacama Tours · Chile · Independent travel planning · Contact: <a href="mailto:info@sanpedrodeatacamatours.com">info@sanpedrodeatacamatours.com</a></div></footer>
+{{ $tour := .tour | default dict }}
+{{ $site := .Site }}
+{{ $page := .Page }}
+
+{{/* Pages with local sections (home + landing) get relative anchors;
+     other page types keep absolute /# anchors that jump to the homepage. */}}
+{{ $hasLocalSections := and (or $page.IsHome (eq $page.Type "landing")) (in (slice "" "single" "destination") $page.Layout) }}{{/* Only the default landing layout carries the homepage section ids. Any custom landing layout (stay, besttime, price, property, ...) gets absolute /#anchor links, or its nav points at sections it does not have (akaroadolphinswim.com 2026-11-16: dead #how-it-works on besttime + price). */}}
+{{ $noComparison := or (eq (string $page.Params.comparisonDataKey) "none") (and (eq $page.Layout "destination") (not $page.Params.tourId) (not $page.Params.comparisonDataKey)) }}{{/* A spoke that hides its comparison (comparisonDataKey: "none") keeps "/#comparison" absolute; relativised it was a dead same-page anchor on 4 spokes (halongbay-overnight-cruise.com 2026-11-18). */}}
+{{ $anchorPrefix := cond $hasLocalSections "" "/" }}
+{{/* Section ids the default landing layout (layouts/landing/single.html) renders. Keep in step with that file. */}}
+{{ $landingIds := $site.Params.landingSectionIds | default (slice "availability" "comparison" "experiences" "explore" "faq" "gallery" "highlights" "how-it-works" "reviews") }}
+
+{{/* Primary tour for footer address — read from offers JSON via offersDataKey */}}
+{{ $primaryID := $site.Params.primaryTourID | default $site.Params.featuredTourID | string }}
+{{ $primaryTour := dict }}
+{{ $allTours := index hugo.Data $site.Params.offersDataKey }}
+{{ range $allTours }}
+  {{ if eq (string .id) $primaryID }}
+    {{ $primaryTour = . }}
+  {{ end }}
+{{ end }}
+
+{{/* Contact address: landing pages show their own tour's meeting point (the
+     page promotes a specific provider/tour, not the sitewide primary).
+     Other page types keep the primary-tour address as a stable business
+     address. Page-level $contactAddress front matter wins over both. */}}
+{{/* Resolution order: page front matter -> SITE param -> the tour meeting point.
+     The site-param step is load-bearing. GYG's meetingPoints[].name is an OPTION
+     LABEL ("Ticket Only without Drinks or Dinner", "Original Session - First Row")
+     or the literal UI string "Open in Google Maps" -- almost never a postal
+     address -- and the scrapers copy it into meetingPointAddress verbatim. Without
+     a site-level override there was no way to suppress that junk except by editing
+     the offers JSON, so it shipped as <address> on every page.
+     (edinburghlochnessglencoehighlands 2026-05-12 -> recurred buenosairestangoshows
+     2026-08-25; scaffold-baked on the recurrence.) */}}
+{{/* PUBLISHER address only (owner 2026-12-12, neworleansjazzdinnercruise.com SEO audit): the footer's
+     Contact block is the SITE's contact, so it never falls back to the tour's meeting point. That fallback
+     printed the operator's wharf (400 Toulouse St) as if it were our office. Meeting points belong in the
+     getting-there / map sections. Set contactAddress only for a real publisher address. */}}
+{{ $contactAddress := $page.Params.contactAddress | default $site.Params.contactAddress | default "" }}
+
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      {{/* ── Brand column ── */}}
+      <div class="footer-col footer-brand">
+        <a href="/" class="footer-logo" aria-label="{{ $site.Params.siteName }} — home">
+          <span class="footer-logo-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 28" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="16">
+              {{/* Keep in sync with the header logo mark + static/favicon.svg. */}}
+              <circle cx="24" cy="14" r="9" stroke="var(--canal-teal)" stroke-width="1.4" fill="none"/>
+              <path d="M24 7 L26.3 13.7 L33 16 L26.3 18.3 L24 25 L21.7 18.3 L15 16 L21.7 13.7 Z"
+                    fill="var(--gold)" opacity="0.9"/>
+            </svg>
+          </span>
+          <span class="footer-logo-text">{{ upper $site.Params.siteName }}</span>
+        </a>
+        <p class="footer-brand-desc">{{ $site.Params.footerDescription }}</p>
+      </div>
+
+      {{/* ── Quick links ── */}}
+      <div class="footer-col">
+        <h3 class="footer-col-title">Quick Links</h3>
+        <ul class="footer-links" role="list">
+          {{ range $site.Params.footerQuickLinks }}
+            {{ $href := .href }}
+            {{/* Rewrite "/#section" → "#section" on pages that have those sections inline */}}
+            {{/* Landing spokes render only the sections in $landingIds. A "/#id" for any other id (what-you-see,
+                 getting-there, ...: homepage-only partials) stays absolute; relativised it was a dead same-page
+                 anchor on every spoke (belizeatmcavetour.com 2026-12-01). */}}
+            {{ $anchorId := strings.TrimPrefix "/#" $href }}
+            {{ $localOK := or $page.IsHome (in $landingIds $anchorId) }}
+            {{ if and $hasLocalSections $localOK (hasPrefix $href "/#") (not (and $noComparison (eq $href "/#comparison"))) }}
+              {{ $href = strings.TrimPrefix "/" $href }}
+            {{ end }}
+            <li><a href="{{ $href }}" class="footer-link">{{ .label }}</a></li>
+          {{ end }}
+        </ul>
+      </div>
+
+      {{/* ── Contact ── */}}
+      <div class="footer-col">
+        <h3 class="footer-col-title">Contact</h3>
+        <ul class="footer-links" role="list">
+          <li>
+            <a href="mailto:{{ $site.Params.contactEmail }}" class="footer-link">
+              {{ $site.Params.contactEmail }}
+            </a>
+          </li>
+          <li>
+            {{ $hub := and (eq (site.Params.homeType | default "") "destinations") (or $page.IsHome (not $hasLocalSections) (and (eq $page.Layout "destination") (not $page.Params.tourId))) }}<a href="{{ if $hub }}{{ if not $page.IsHome }}/{{ end }}#picks{{ else }}{{ $anchorPrefix }}#availability{{ end }}" class="footer-link">
+              {{ cond $hub "Compare Tours" "Check Availability" }}
+            </a>
+          </li>
+          {{ with $contactAddress }}
+          <li>
+            <address class="footer-address">
+              {{ . }}
+            </address>
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+
+    </div>{{/* .footer-grid */}}
+  </div>
+
+  {{ partial "footer-seo-links.html" (dict "Site" $site "Page" $page) }}
+
+  <div class="footer-bottom">
+    <div class="container">
+      {{/* Affiliate disclosure sitewide, not only in /pages/terms/ — FTC
+           guidance asks for clear and conspicuous disclosure
+           (HOMEPAGE-CONVERSION-PATTERNS.md §6) — DEFAULT, not opt-in.
+           Set affiliateDisclosure in hugo.toml. */}}
+      {{ with $site.Params.affiliateDisclosure }}
+      <p class="footer-disclosure">{{ . }}</p>
+      {{ end }}
+      <p class="footer-copy">
+        &copy; {{ now.Year }} {{ $site.Params.siteName }}. All rights reserved.
+      </p>
+      <nav class="footer-legal" aria-label="Legal links">
+        {{ range $site.Params.footerLegalLinks }}
+        <a href="{{ .href }}" class="footer-legal-link">{{ .label }}</a>
+        {{ end }}
+      </nav>
+    </div>
+  </div>
+
+</footer>

@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{ $site := .Site }}
+{{/* Featured tour for the widgets at the foot of this hub (see the note there). */}}
+{{ $featured := dict }}
+{{ range (index hugo.Data $site.Params.offersDataKey) }}
+  {{ if eq (string .id) (string $site.Params.featuredTourID) }}{{ $featured = . }}{{ end }}
+{{ end }}
+
+<section class="section guides-listing clears-header">
+  <div class="container container-narrow">
+
+    <div class="section-header">
+      <h1 class="section-title">{{ .Title }}</h1>
+      <p class="section-subtitle">{{ .Description | default $site.Params.guidesListDescription | default "Planning tips, comparisons, and everything you need to know before you book." }}</p>
+    </div>
+
+    <div class="guides-grid">
+      {{ range .Pages }}
+      <a href="{{ .RelPermalink }}" class="guide-card">
+        <h2 class="guide-card-title">{{ .Params.h1 | default .Title }}</h2>
+        <p class="guide-card-desc">{{ .Description }}</p>
+        <span class="guide-card-link">Read guide &rarr;</span>
+      </a>
+      {{ end }}
+    </div>
+
+    {{/* ── Availability widget AFTER the guide cards (owner 2026-12-12, neworleansjazzdinnercruise.com SEO
+         audit): a guide index works as a guide index first; the date picker follows the list. ── */}}
+    <div class="container-narrow" style="margin-top: var(--space-12);">
+      {{ partial "booking-widget.html" (dict "Site" $site "Page" . "tour" $featured) }}
+    </div>
+
+    <div class="cta-band-inner" style="margin-top: var(--space-16); text-align: center;">
+      <p class="cta-body">{{ $site.Params.guidesListCTABody | default "Looking to book? <a href=\"/\" class=\"btn-primary\">See the featured tour &rarr;</a>" | safeHTML }}</p>
+    </div>
+
+  </div>
+</section>
+
+{{/* ── Auto widget — the LAST thing on the hub, many sections below the
+     availability widget near the top. The two are never adjacent, and
+     neither sits inside the reading flow. (Marina 2026-08-26 — this used
+     to render both partials back to back at the foot, which put a date
+     picker and a browse carousel in one undifferentiated block.) ── */}}
+{{ partial "alt-tours.html"      (dict "Site" $site "Page" . "tour" $featured) }}
+{{ end }}

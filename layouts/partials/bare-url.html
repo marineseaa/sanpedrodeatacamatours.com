@@ -1,0 +1,7 @@
+{{- /* bare-url.html: a booking URL without its query string, except Klook, whose ?aid=<AID> IS the
+     affiliate link (Klook's own format: "add ?aid=xxxx at the end of the Klook link"; asahiyamazootour.com
+     2026-12-20). GYG / Viator keep the bare URL in static HTML; main.js decorates them at runtime.
+     Usage: {{ $u := partial "bare-url.html" ($tour.url | default "") }} */ -}}
+{{- $u := . | default "" -}}
+{{- $out := cond (in $u "klook.com") $u (index (split $u "?") 0) -}}
+{{- return $out -}}

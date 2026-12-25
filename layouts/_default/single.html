@@ -1,9 +1,16 @@
 {{ define "main" }}
-{{ if .Params.utility }}<article class="container narrow utility"><h1>{{ .Title }}</h1><div class="prose">{{ .Content }}</div></article>{{ else }}
-{{ partial "hero-site.html" . }}<div class="container breadcrumbs"><a href="/">Home</a> / <a href="/plan-your-trip/">Atacama guides</a> / {{ .Params.exploreLabel | default .LinkTitle }}</div>
-<section class="page-intro"><div class="container narrow">{{ .Params.intro | markdownify }}</div></section>
-{{ partial "booking-site.html" . }}
-<div class="container article-layout"><aside class="article-toc guide-toc"><p class="section-overline">IN THIS GUIDE</p>{{ if reflect.IsSlice .Params.toc }}<nav id="TableOfContents"><ul>{{ range .Params.toc }}<li><a href="#{{ .id }}">{{ .label }}</a></li>{{ end }}</ul></nav>{{ else }}{{ .TableOfContents }}{{ end }}<a href="/#explore">All Atacama guides →</a></aside><article class="prose editorial-prose" id="guide">{{ .Content }}</article></div>
-{{ partial "product-gallery.html" . }}{{ partial "reviews-site.html" . }}{{ partial "faq-site.html" . }}
-<section class="section related-section"><div class="container"><p class="section-overline">BUILD YOUR TRIP</p><h2>Where to go next</h2><div class="related-links">{{ range .Params.related }}{{ with $.Site.GetPage . }}<a href="{{ .RelPermalink }}">{{ .Params.exploreLabel | default .LinkTitle }} →</a>{{ end }}{{ end }}</div></div></section>{{ end }}
+<article class="page-single">
+  {{/* .clears-header, NOT an inline padding-top. main.css pins that class to the
+     END of the file because .section padding-block is redefined in later @media
+     blocks -- but an INLINE style beats a stylesheet rule at any source order, so
+     a hand-typed padding here silently defeats the fix. --space-20 is 80px against
+     a ~66px fixed header, close enough to clip by a pixel at one width only.
+     (ammandeadseatours.com 2026-09-05 -- checklist ZZ.) */}}
+  <div class="container container-narrow clears-header" style="padding-bottom: var(--space-20);">
+    <h1 class="page-title">{{ .Title }}</h1>
+    <div class="page-content prose">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
 {{ end }}

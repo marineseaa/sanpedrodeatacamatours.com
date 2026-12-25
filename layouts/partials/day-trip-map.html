@@ -1,0 +1,34 @@
+{{/* Homepage map of day trips (Marina 2026-12-25). No map library, no outside request: an inline coastline (day-trip-map-land.html)
+     with HTML pins placed from lat/lon, plus the same places as a list with drive times. Data: data/day_trip_map.yaml. */}}
+{{ with (partial "page-data.html" (dict "page" .Page "key" "day_trip_map")) }}
+{{ $live := slice }}{{ range site.RegularPages }}{{ $live = $live | append .RelPermalink }}{{ end }}
+{{ $b := .box }}{{ $w := sub $b.east $b.west }}{{ $h := sub $b.north $b.south }}{{ $d := . }}
+<section class="section trip-map-section" id="map" aria-labelledby="trip-map-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2 class="section-title" id="trip-map-heading">{{ .title }}</h2>
+      {{ with .subtitle }}<p class="section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+    <div class="trip-map-grid">
+      {{/* the list beside it is the same set of links, so the pins stay out of the tab order and the screen-reader tree */}}
+      <div class="trip-map" aria-hidden="true">
+        <svg viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><path d="{{ partial "day-trip-map-land.html" . }}"/>{{ range .rings }}<circle cx="{{ printf "%.1f" (mul 1000 (div (sub $d.start.lon $b.west) $w)) }}" cy="{{ printf "%.1f" (mul 1000 (div (sub $b.north $d.start.lat) $h)) }}" r="{{ printf "%.1f" (mul 1000 (div .km (mul $h 111.2))) }}"/>{{ end }}</svg>
+        {{ range .rings }}{{ $a := div (mul .bearing 3.14159265) 180.0 }}{{ $k := div .km (mul $h 111.2) }}<span class="trip-ring" style="left:{{ printf "%.2f" (mul 100 (add (div (sub $d.start.lon $b.west) $w) (mul $k (math.Sin $a)))) }}%;top:{{ printf "%.2f" (mul 100 (sub (div (sub $b.north $d.start.lat) $h) (mul $k (math.Cos $a)))) }}%">{{ .label }}</span>{{ end }}
+        {{ range .regions }}<span class="trip-region{{ if .sea }} trip-region--sea{{ end }}" aria-hidden="true" style="left:{{ printf "%.2f" (mul 100 (div (sub .lon $b.west) $w)) }}%;top:{{ printf "%.2f" (mul 100 (div (sub $b.north .lat) $h)) }}%">{{ .name }}</span>{{ end }}
+        {{ with .start }}<span class="trip-pin trip-pin--{{ .side | default "left" }} trip-pin--start" style="left:{{ printf "%.2f" (mul 100 (div (sub .lon $b.west) $w)) }}%;top:{{ printf "%.2f" (mul 100 (div (sub $b.north .lat) $h)) }}%"><span class="trip-dot"></span><span class="trip-name">{{ .name }}</span></span>{{ end }}
+        {{ range .items }}{{ $href := "" }}{{ range .links }}{{ if and (not $href) (in $live (index (split . "#") 0)) }}{{ $href = . }}{{ end }}{{ end }}
+        <a tabindex="-1" class="trip-pin trip-pin--{{ .side }}{{ if .easy }} trip-pin--easy{{ end }}" href="{{ $href }}" style="left:{{ printf "%.2f" (mul 100 (div (sub .lon $b.west) $w)) }}%;top:{{ printf "%.2f" (mul 100 (div (sub $b.north .lat) $h)) }}%"><span class="trip-dot"></span><span class="trip-name">{{ .mapName | default .name }}</span></a>
+        {{- end }}
+      </div>
+      <div class="trip-list-wrap">
+        <p class="trip-key"><span><i class="trip-dot trip-dot--easy" aria-hidden="true"></i>{{ .easyLabel }}</span><span><i class="trip-dot" aria-hidden="true"></i>{{ .tourLabel }}</span><span class="trip-key-time">{{ .timeLabel }}</span></p>
+        <ul class="trip-list" role="list">
+          {{ range .items }}{{ $href := "" }}{{ range .links }}{{ if and (not $href) (in $live (index (split . "#") 0)) }}{{ $href = . }}{{ end }}{{ end }}
+          <li><a href="{{ $href }}"><i class="trip-dot{{ if .easy }} trip-dot--easy{{ end }}" aria-hidden="true"></i><span class="trip-list-name">{{ .name }}<span class="sr-only">, {{ if .easy }}{{ lower $d.easyLabel }}{{ else }}{{ lower $d.tourLabel }}{{ end }}</span></span><span class="trip-time">{{ .drive }}</span></a></li>
+          {{- end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
