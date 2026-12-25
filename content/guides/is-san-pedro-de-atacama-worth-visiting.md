@@ -34,7 +34,7 @@ We suggest [three full days](/3-day-itinerary/) for a selective first visit or [
 
 ## What might disappoint you?
 
-Do not expect the tour price to include every reserve ticket, every meal or a hotel return. Several featured products have meaningful extra costs. Read the comparison rather than treating a low starting price as the full day’s budget.
+Do not expect the tour price to include every reserve ticket, every meal or a hotel return. Several tours have extra costs. Read the comparison rather than treating a low starting price as the full day’s budget.
 
 Do not expect photographs to prove present access. [Baltinache](/baltinache-tours/) currently has a floating suspension despite older images and reviews showing bathing. Astronomy photographs also use techniques that differ from the naked-eye view. A souvenir night portrait is not a guarantee that every faint object will be visible.
 

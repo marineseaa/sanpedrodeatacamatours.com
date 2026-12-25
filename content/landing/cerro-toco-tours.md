@@ -24,6 +24,7 @@ heroOverline: 5,604 m (18,386 ft), east of town
 heroSubtitle: Cerro Toco is one of the simplest ways to stand on a summit above 5,500 m. A 4x4 takes you most of the way, and you walk the last part on a stony path. You still need several days at altitude first. This [guided climb](tour:983965) includes a mountain guide and safety gear.
 heroImage: /images/gyg/983965-g4.webp
 heroAlt: Climbers with poles on a snowy slope of Cerro Toco
+reviewsTitle: Is Climbing Cerro Toco Worth It? What Guest Reviews Reveal
 heroCTAPrimary: Check Availability
 heroCTASecondary: See If You Are Ready
 heroCTASecondaryHref: '#acclimatize'

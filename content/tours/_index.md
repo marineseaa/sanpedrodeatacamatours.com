@@ -4,7 +4,7 @@ h1: 'Best San Pedro de Atacama Tours: Complete Comparison'
 description: Compare every main San Pedro de Atacama tour on altitude, start time, entry tickets and 2026 closures, plus the best order to book them.
 url: /tours/
 date: '2026-10-09'
-lastmod: '2026-10-09'
+lastmod: '2026-12-25'
 faqDataKey: faq_tours
 heroImage: /images/atacama-red-stones.webp
 heroAlt: Red rock beside a highland salt lagoon in the Atacama
@@ -44,16 +44,16 @@ Entry fees are for foreign adults and are usually not included in the tour price
 | [Valle de la Luna](/moon-valley-tours/) (sunset) | About 4 h | 15:00–16:00 | About 2,500 m | CLP 10,800, online | Easy | Day 1, everyone |
 | [Laguna Cejar and Piedra](/laguna-cejar-tours/) + Ojos del Salar + Tebinquiche | About 5 h | 13:30–14:00 | About 2,400 m | CLP 15,000 online for a timed slot; Tebinquiche is a separate cash fee | Easy | Floating and sunset, day 1–2 |
 | [Baltinache hidden lagoons](/baltinache-tours/) | 4.5–5 h | 07:00–08:00 or 14:00–14:30 | About 2,400 m | Cash; reduced while bathing is suspended | Easy | Quieter lagoons (floating suspended) |
-| Rainbow Valley + Yerbas Buenas petroglyphs | 5–6 h | 07:00–08:00 | About 3,200–3,500 m | Two small cash fees | Easy | Mid-altitude acclimatization, rock art |
+| [Rainbow Valley](/rainbow-valley-tours/) + Yerbas Buenas petroglyphs | 5–6 h | 07:00–08:00 | About 3,200–3,500 m | Two small cash fees | Easy | Mid-altitude acclimatization, rock art |
 | [Puritama hot springs](/puritama-hot-springs-tours/) | About 4–4.5 h | 08:00 or 13:00 | About 3,500 m | Bought online from the official site | Easy | A rest after El Tatio |
 | Laguna Chaxa (flamingos) | Part of the lagoons day, or a half day | Morning or sunset | About 2,300 m | Online, from the Toconao community | Easy | Birds and photography |
 | [Altiplanic Lagoons + Piedras Rojas + Chaxa](/piedras-rojas-tours/) | 9–11 h | 06:00–07:30 | About 4,000–4,200 m | Online only at socairechile.cl, plus Chaxa | Moderate (altitude, about 1 h walk) | The best scenery day |
 | [El Tatio geysers](/el-tatio-geysers-tours/) + Vado Putana + Machuca | About 6 h | 04:30–05:10 pickup | Above 4,300 m | CLP 15,000 from age 8, per the El Tatio fee page | Moderate (cold, altitude) | Sunrise, the bucket-list one |
 | Salar de Tara + Monjes de la Pacana | 7–10 h | About 07:00–08:00 | About 4,300 m on site; passes over 4,800 m | Check with the operator | Hard (altitude) | Repeat visitors, photographers |
-| Valle de la Muerte sandboarding | About 3.5 h | Morning or afternoon | About 2,500–2,600 m | Gate fee, card | Moderate, active | Adrenaline, teenagers |
+| [Mars Valley sandboarding](/mars-valley-sandboarding/) | About 3.5 h | Morning or afternoon | About 2,500–2,600 m | Gate fee, card | Moderate, active | Adrenaline, teenagers |
 | Pukará de Quitor + Aldea de Tulor | 1–3 h each | Any | About 2,400–2,500 m | Small fee at each site | Easy | History, by bike |
 | Bike rides (Valle de la Muerte, Catarpe, Garganta del Diablo) | 2–5 h | Morning | About 2,500 m | Site fees as above | Easy to moderate | Budget, independent |
-| Cerro Toco climb | About 7 h | 07:00–08:00 | 5,604 m | — | Hard | Fit, well-acclimatised hikers |
+| [Cerro Toco climb](/cerro-toco-tours/) | About 7 h | 07:00–08:00 | 5,604 m | — | Hard | Fit, well-acclimatized hikers |
 | Láscar volcano climb | About 11 h | 05:00 | About 5,592 m | Access fee | Very hard | Experienced trekkers |
 | ALMA observatory visit | About 4.5 h | 08:00 or 14:00 (open days) | About 2,900 m | Free | Easy | Science fans, when open |
 | [Stargazing](/stargazing-tours/) | 2–3 h | After dark | About 2,400 m | Usually none | Easy | Every visitor |
@@ -72,7 +72,7 @@ A few numbers to plan around:
 - **Best scenery in one day: the Altiplanic Lagoons and Piedras Rojas.** Flamingos at Chaxa, deep-blue lakes under volcanoes and red rock beside a turquoise salt flat. The {{< gyg-link tour="190853" >}}Piedras Rojas, Altiplanic Lagoons & Salar Full-Day Tour (4.8/5 from 910+ reviews){{< /gyg-link >}} is our main pick; the {{< gyg-link tour="632997" >}}Triple tour: Red stones, highland lagoons and Chaxa Lagoon (4.8/5 from 370+ reviews){{< /gyg-link >}} suits you if Chaxa matters most. Check that breakfast or lunch in Socaire is included.
 - **Best if you only do one tour: El Tatio at sunrise.** The 4:30 a.m. alarm is brutal and it can be −10 °C, but steam columns lighting up as the sun clears the Andes is the moment many visitors remember most. Our pick is the {{< gyg-link tour="345946" >}}Tatio Geysers at Sunrise tour with breakfast (4.7/5 from 1,200+ reviews){{< /gyg-link >}}. Torn between this and the red rocks? Read [El Tatio vs Piedras Rojas](/el-tatio-vs-piedras-rojas/).
 - **Best first afternoon: Valle de la Luna.** It is low, short and close to town, so it suits arrival day. The {{< gyg-link tour="466455" >}}Valle de la Luna Shared Sightseeing Tour (4.6/5 from 450+ reviews){{< /gyg-link >}} is the simpler option; the {{< gyg-link tour="471706" >}}Valle de la Luna guided tour (4.5/5 from 460+ reviews){{< /gyg-link >}} lists entry, snacks and a cocktail. The classic sunset viewpoint, Mirador de Ckari, is closed, so ask where your guide watches sunset now. Our guide to [half-day tours](/san-pedro-de-atacama-half-day-tours/) compares it with the other short trips.
-- **Best for families: Cejar and Piedra floating with Ojos del Salar.** It is low, the afternoons are warm and the day ends at sunset with snacks. Laguna Piedra is not suitable for children under 6, and children up to 12 pay CLP 5,000. The best-reviewed listing we found is the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}; the GetYourGuide {{< gyg-link tour="614772" >}}Cejar Lagoon Tour with flotation and cocktail{{< /gyg-link >}} has only 6 reviews so far.
+- **Best for families: Cejar and Piedra floating with Ojos del Salar.** It is low, the afternoons are warm and the day ends at sunset with snacks. Laguna Piedra is not suitable for children under 6, and children up to 12 pay CLP 5,000. The best-reviewed listing we found is the {{< viator-link path="San-Pedro-de-Atacama/San-Pedro-de-Atacama-Cejar-Lagoon/d5499-422580P12" >}}Laguna Cejar floating tour on Viator (5.0/5 from 80 reviews){{< /viator-link >}}; the {{< gyg-link tour="472203" >}}Cejar, Tebinquinche and Ojos del Salar tour{{< /gyg-link >}} (4.4/5 from 90+ reviews) includes the entry fees.
 - **Best for adventure: Cerro Toco (5,604 m).** It is the most accessible summit above 5,000 m near town: you start at 5,000 to 5,200 m and walk about 2 hours to the top. Do it only at the end of your trip, and read the [Cerro Toco guide](/cerro-toco-tours/) first.
 - **Best budget day: a rented bike.** Ride to Valle de la Muerte, Pukará de Quitor and the Catarpe valley yourself, or join the {{< viator-link path="San-Pedro-de-Atacama/4-Hours-riding-a-bicycle-in-San-Pedro-de-Atacama/d5499-409609P1" >}}Devil's Throat bike tour on Viator (5.0/5 from 110+ reviews){{< /viator-link >}}. Cyclists can also enter Valle de la Luna, but only in the morning bike slot.
 - **Best private option:** a private 4x4 with a bilingual guide on the lagoons or Salar de Tara route, so you control the timing and avoid the convoy. All-inclusive lodges such as Nayara Alto Atacama bundle private excursions; see [where to stay](/where-to-stay/).
@@ -126,7 +126,7 @@ You see red, green, white and yellow mineral hills, dry canyons and hundreds of 
 
 ### Puritama hot springs
 
-Natural pools in a green canyon linked by boardwalks, 28 km north of town and run by Explora. The official site lists two entry blocks, 09:30–13:30 and 14:30–18:00, every day, with a child rate under 12 and free entry under 3. Book the entry on [termasdepuritama.cl](https://termasdepuritama.cl/en/shop/) and carry the ticket offline, as there is no signal. The only GetYourGuide listing, the {{< gyg-link tour="832294" >}}Puritama Hot Springs thermal bath transfer{{< /gyg-link >}}, has a single review so far. See the [Puritama guide](/puritama-hot-springs-tours/).
+Natural pools in a green canyon linked by boardwalks, 28 km north of town and run by Explora. The official site lists two entry blocks, 09:30–13:30 and 14:30–18:00, every day, with a child rate under 12 and free entry under 3. Book the entry on [termasdepuritama.cl](https://termasdepuritama.cl/en/shop/) and carry the ticket offline, as there is no signal. The {{< gyg-link tour="643747" >}}Puritama transfer{{< /gyg-link >}} we link has only a few reviews so far. See the [Puritama guide](/puritama-hot-springs-tours/).
 
 ### Laguna Chaxa
 
@@ -144,9 +144,9 @@ More than 80 geysers and fumaroles above 4,300 m, at their steamiest around sunr
 
 The route passes balanced ignimbrite "monk" pillars, the Quisquiro and Tara salt flats, and wetlands near the Chile–Argentina–Bolivia border, at about 4,300 m with passes over 4,800 m, so do it last. Agencies in town sell it; the online listings we found have only a handful of reviews, and one premium operator listed it as closed until further notice. CONAF and the Lickanantay community of Toconao closed the Salar de Tara itself to visitors in June 2018, and [Mongabay reported in 2023](https://es.mongabay.com/2023/05/salar-de-tara-industria-del-litio-chile/) that it was still closed, so ask exactly which stops a route reaches. Self-drivers report poor signposting; take a guide.
 
-### Valle de la Muerte sandboarding
+### Mars Valley (Valle de la Muerte) sandboarding
 
-Dunes 2 km from town, with practice runs of about 40 m and descents of up to 200 m. The gate fee is paid by card, and Taito Aventura reports that the valley closes every Monday. Children can usually join from about 8. You walk back up after every run, which is hard work at 2,500 m. Book with an agency in town; we found no online listing to recommend.
+Dunes 2 km from town, with practice runs of about 40 m and descents of up to 200 m. Entry is extra. The {{< gyg-link tour="831442" >}}sandboarding tour with a lesson{{< /gyg-link >}} (4.9/5 from 150+ reviews) takes guests from age 10. You walk back up after every run, which is hard work at 2,500 m. Our [Mars Valley guide](/mars-valley-sandboarding/) has the hours and the way there on foot.
 
 ### Pukará de Quitor, Aldea de Tulor and Garganta del Diablo {#pukara-de-quitor-aldea-de-tulor-and-garganta-del-diablo}
 

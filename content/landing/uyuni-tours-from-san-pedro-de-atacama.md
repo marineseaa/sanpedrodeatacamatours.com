@@ -57,6 +57,7 @@ editorialSubtitle: The route, the border, safety, cash and other ways to go.
 comparisonDataKey: comparison_uyuni
 comparisonAriaLabel: Comparison of two Uyuni tours from San Pedro de Atacama
 heroImageAlt: Giant cacti above the Uyuni salt flat at sunrise
+reviewsTitle: Is the Four-Day Uyuni Tour Worth It? What Guest Reviews Reveal
 ---
 
 The road to Uyuni crosses one of the highest and emptiest parts of the Andes. You see colored lagoons, hot springs and steaming mud before you reach the salt. This guide covers the route, the altitude, the border and the cash you need.

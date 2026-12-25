@@ -53,7 +53,7 @@ Eat dinner centrally after returning and prepare for the next morning before bed
 
 ## Day 4: El Tatio, then stop scheduling
 
-[El Tatio](/el-tatio-geysers-tours/) requires the earliest start and goes above 4,300 meters. Confirm your pickup address, entry payment and eligibility before the night preceding it. The current featured listing has specific age and health restrictions.
+[El Tatio](/el-tatio-geysers-tours/) requires the earliest start and goes above 4,300 meters. Confirm your pickup address, entry payment and eligibility before the night preceding it. The tour has age and health limits.
 
 After returning, plan lunch and rest. A spare afternoon is useful for packing, a missed lower-desert activity if conditions allow, or simply enjoying the town. Avoid relying on a fixed return minute for a same-day flight; arrange your [airport transfer](/calama-airport-to-san-pedro-de-atacama/) with the provider and airline timing in mind.
 

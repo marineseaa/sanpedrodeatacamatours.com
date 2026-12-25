@@ -96,7 +96,7 @@ A group of four or more can also split a private transfer, which often brings th
 
 The included allowance is one suitcase and one carry-on per person. Oversize luggage is not allowed in the listing. If you carry a bike, large equipment bag or more luggage, ask before booking; spare space is not guaranteed.
 
-The current product is not marked as wheelchair accessible. Discuss vehicle access, seating and assistance before reserving if those affect your party. Ask about child seats and the correct passenger categories instead of assuming a shared vehicle provides them automatically.
+The transfer isn't adapted for wheelchairs. Discuss vehicle access, seating and assistance before reserving if those affect your party. Ask about child seats and the correct passenger categories instead of assuming a shared vehicle provides them automatically.
 
 ## Plan your first and last touring days
 

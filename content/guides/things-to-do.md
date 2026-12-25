@@ -50,7 +50,7 @@ Around San Pedro you can also compare the flamingos of **Laguna Chaxa**, the **B
 | 6 | Laguna Chaxa (flamingos) | Usually part of a lagoon tour | About 1 h on site | Community entry, paid separately | About 2,300 m | Birders, photographers | [Piedras Rojas tours](/piedras-rojas-tours/) |
 | 7 | Puritama hot springs | Transfer, tour or DIY | Half day | Entry booked on the official site, plus transport | About 3,500 m | Rest day, couples | [Puritama guide](/puritama-hot-springs-tours/) |
 | 8 | Rainbow Valley + Yerbas Buenas petroglyphs | Tour | 5–6 h | Two small cash fees | About 3,200–3,500 m | Early in the trip, culture | [Tour comparison](/tours/) |
-| 9 | Sandboarding in Valle de la Muerte | Tour | 3–4 h | Community entry plus the operator's price | About 2,500 m | Adventure, groups | No listing we can recommend |
+| 9 | [Sandboarding in Mars Valley](/mars-valley-sandboarding/) | Tour | 3–4 h | Community entry plus the operator's price | About 2,500 m | Adventure, groups | {{< gyg-link tour="831442" >}}Sandboarding tour with a lesson{{< /gyg-link >}} |
 | 10 | Biking: Garganta del Diablo, Catarpe | DIY rental or tour | 2–4 h | Bike rental plus a small entry fee | About 2,500 m | Budget, active | [Tour comparison](/tours/) |
 | 11 | Pukará de Quitor + Aldea de Tulor | DIY or tour | 2–5 h | Small cash entry fee at each site | About 2,500 m | History, rest day | [Tour comparison](/tours/) |
 | 12 | Toconao + Ayllu high-altitude wine | Tour, car or stop on a lagoon tour | Half day | Tasting price set by the cooperative | About 2,500 m | Food and wine, culture | — |

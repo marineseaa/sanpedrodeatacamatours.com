@@ -1,17 +1,15 @@
 items:
-- question: Is entry included in the featured tour?
-  answer: No. The current listing excludes hot-springs admission. Confirm the ticket slot and payment procedure separately.
+- question: Is entry included in the transfer?
+  answer: No. Buy the ticket for the pools yourself, for the same session as your ride.
 - question: How long do I get in the pools?
-  answer: The 4.5-hour listing duration includes transport. Ask the provider for the expected bathing time for your departure.
-- question: Are towels supplied?
-  answer: Towels are excluded in the selected listing, so bring your own.
+  answer: It depends on your session and the time of the van. Ask the company when it leaves Puritama before you pay.
+- question: Can I rent a towel?
+  answer: Don't count on it. Bring your own towel, sandals and warm clothes for afterward.
 - question: Is Puritama the same as Purilibre?
-  answer: No. Similar names can refer to different river or walking experiences. Check the exact destination and route.
-- question: Is it wheelchair accessible?
-  answer: We have not verified step-free access for this product. Ask about the vehicle, paths, steps and individual pool access.
-- question: Does the transfer include hotel pickup?
-  answer: The current product lists hotel pickup and drop-off in San Pedro. Confirm that your specific address is covered.
-- question: Is food included?
-  answer: No. The current listing excludes food and drinks.
-- question: Can I substitute this for El Tatio?
-  answer: 'Yes as an itinerary choice, but it is a different experience: thermal soaking rather than a sunrise visit to a high geothermal field.'
+  answer: No. Purilibre is a different place on the river. Check the name before you book.
+- question: Is Puritama wheelchair accessible?
+  answer: We found no clear information. The path is steep and there are steps between the pools, so ask the site directly.
+- question: Does the transfer pick up at hotels?
+  answer: Yes, in San Pedro. If you are staying outside the center, send your address first.
+- question: Can I visit Puritama instead of El Tatio?
+  answer: Yes, if you want to relax. Puritama has warm pools, while El Tatio has steaming geysers at sunrise and no swimming.

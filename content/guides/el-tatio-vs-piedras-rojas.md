@@ -41,7 +41,7 @@ You are choosing between a few hours around sunrise at one geothermal field and 
 | Main drawback | Very early pickup, severe cold and a fairly short visit at the field | A long day with many hours in the vehicle; some itineraries feel rushed |
 | Choose it when… | You value the geothermal spectacle over the number of stops | You want the widest range of Atacama landscapes in one trip |
 
-*These are planning figures from the featured listings, not guaranteed schedules. Check the itinerary of the exact product you book.*
+*Times can change, so check the schedule of the tour you book.*
 
 ## Other Atacama trips to pair with either day
 
@@ -73,7 +73,7 @@ The field lies in the Andes north of San Pedro, above 4,300 meters, reached on a
 
 **Why some are disappointed:** The drive begins hours before sunrise, the main visit can feel short for the effort, and the jets are often smaller than photos of famous geysers elsewhere suggest.
 
-For tour formats and the featured listings, see our [El Tatio Geysers tour guide](/el-tatio-geysers-tours/).
+To compare tours, see our [El Tatio Geysers tour guide](/el-tatio-geysers-tours/).
 
 ### Piedras Rojas: a full day of Andean landscapes
 

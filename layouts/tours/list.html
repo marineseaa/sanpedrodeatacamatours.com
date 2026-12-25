@@ -159,6 +159,9 @@
     </div>
     {{- else }}{{ partial "picks.html" (dict "Site" $site "Page" $ "tour" dict) }}{{ end }}
 
+    {{/* the page's own article (San Pedro 2026-12-25: the kit template dropped it) */}}
+    {{ with .Content }}<div class="prose editorial-prose tours-guide" style="max-width:820px;margin-top:var(--space-12)">{{ . }}</div>{{ end }}
+
     {{ with .Params.comparisonDataKey }}{{ partial "comparison.html" (dict "Site" $site "Page" $ "tour" dict) }}{{ end }}
 
     {{/* NO widget partial on the tours hub — deliberate, same rule as the tour
@@ -176,4 +179,5 @@
 
   </div>
 </section>
+{{ with .Params.faqDataKey }}{{ partial "faq.html" (dict "Site" $site "Page" $ "tour" dict) }}{{ end }}
 {{ end }}

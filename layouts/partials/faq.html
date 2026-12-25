@@ -29,7 +29,7 @@
              aria-labelledby="faq-q-{{ $i }}"
              hidden>
           <div class="faq-answer-inner">
-            <p>{{ $item.answer | safeHTML }}</p>
+            <p>{{ $item.answer | markdownify }}</p>
           </div>
         </div>
       </div>

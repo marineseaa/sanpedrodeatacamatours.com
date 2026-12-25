@@ -2,7 +2,7 @@ items:
 - question: Which airport serves San Pedro?
   answer: Calama’s El Loa Airport, code CJC. San Pedro has no airport for scheduled flights, only an airstrip for private aircraft, so you finish the journey by road.
 - question: How long is the transfer?
-  answer: The featured listing advertises about 1.5 hours of travel. Allow additional time for baggage, meeting the driver and shared-service stops.
+  answer: About 1.5 hours by road. Add time for your bags and for stops at other hotels.
 - question: Is the lowest price for a private car?
   answer: No. It is a listing-wide starting price. Select the private option and party size to see the actual quote.
 - question: Where do I meet the driver?
@@ -10,7 +10,7 @@ items:
 - question: How early is departure pickup?
   answer: The supplier says usually at least three hours before the flight. Confirm your exact pickup and follow your airline’s check-in guidance.
 - question: How much luggage is included?
-  answer: One suitcase and one carry-on per person in the current listing. Oversize luggage is excluded.
+  answer: One suitcase and one carry-on per person. Oversized bags aren't allowed.
 - question: Is a return trip included?
   answer: Only if you reserve the appropriate return service. Check the direction and number of journeys on your booking.
 - question: What if my flight changes?
