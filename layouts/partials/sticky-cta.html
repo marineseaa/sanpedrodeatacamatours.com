@@ -1,6 +1,10 @@
 {{ $tour := .tour | default dict }}
 {{ $site := .Site }}
 {{ $page := .Page }}
+{{/* A guide's bar shows the price of the guide's own tour, the one its calendar books. */}}
+{{ if and (eq $page.Type "guides") $page.Params.featuredTourId }}
+  {{ range (index hugo.Data $site.Params.offersDataKey) }}{{ if eq (string .id) (string $page.Params.featuredTourId) }}{{ $tour = . }}{{ end }}{{ end }}
+{{ end }}
 {{ $price := $tour.formattedStartingPrice | default "" }}
 {{ $per   := $tour.priceCategory | default "per person" }}
 

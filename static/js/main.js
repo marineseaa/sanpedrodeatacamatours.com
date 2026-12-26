@@ -161,6 +161,7 @@ function initFAQ() {
   // Remove the 'hidden' attribute so CSS animation works,
   // but collapse via max-height: 0 in CSS.
   $$('.faq-answer').forEach(answer => {
+    answer.style.maxHeight = '0';
     answer.removeAttribute('hidden');
   });
 
