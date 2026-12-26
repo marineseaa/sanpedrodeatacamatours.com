@@ -1,10 +1,10 @@
 ---
 title: Best San Pedro de Atacama Stargazing Tours
 h1: Best San Pedro de Atacama Stargazing Tours
-description: Compare San Pedro de Atacama stargazing tours on telescopes, group size, moon policy and pickup, with the best months, what to wear and FAQs.
+description: Compare San Pedro de Atacama stargazing tours on telescopes, group size, moon policy and pickup, and see which months and moon weeks show the Milky Way best.
 url: /stargazing-tours/
 date: '2026-10-09'
-lastmod: '2026-12-25'
+lastmod: '2026-12-26'
 faqDataKey: faq_stargazing_tours
 type: landing
 layout: destination
@@ -33,7 +33,7 @@ trustCards:
   detail: Per person, with no entry fee
 - label: Best nights
   value: Around new moon
-  detail: The next one is January 7, 2027
+  detail: January 7, February 6 and March 8, 2027
 - label: Cancellation
   value: Free
   detail: Cancel up to 24 hours in advance for a full refund
@@ -85,7 +85,7 @@ The Atacameño (Likan Antai) sky tradition also reads the dark dust lanes of the
 
 | Observatory | What it is | Can you visit? |
 |---|---|---|
-| ALMA (Chajnantor, about 5,000 m; support facility at about 2,900 m) | 66-antenna radio array, about 35–50 km from San Pedro | Free daytime visits to the Operations Support Facility only, never the 5,000 m plateau. ESO lists regular weekend visits as not currently possible, and Chile's tourism board calls them suspended. ALMA has run occasional special open days, including in October 2026; check its website. |
+| ALMA (Chajnantor, about 5,000 m; support facility at about 2,900 m) | 66-antenna radio array, about 35–50 km from San Pedro | Free daytime visits to the Operations Support Facility only, never the 5,000 m plateau. ALMA says its [public visits](https://www.almaobservatory.org/en/visits/) are currently suspended. It sometimes holds an open day, so check its website. |
 | Paranal / VLT (2,635 m) | ESO's flagship optical observatory | Free Saturday tours at 10:00 and 14:00, booked online. You need your own transport, about 2 hours from Antofagasta and a long day from San Pedro. Reservations open in seasonal blocks. |
 | ELT (Cerro Armazones) | The 39 m Extremely Large Telescope, under construction | Not open. ESO plans telescope first light for March 2029 and scientific first light for December 2030. |
 
@@ -119,7 +119,7 @@ Prices change often and differ between an operator's own website and resellers, 
 | **Bajo la Noche de Atacama** (guide Rodrigo Zúñiga) | CLP 35,000 on its own website; {{< viator-link path="San-Pedro-de-Atacama/Private-Astronomical-Tour-Under-the-Atacama-Night/d5499-396238P1" >}}Astronomical Tour "Under the Night Sky", from US$61, 4.9/5 from 330+ reviews on Viator{{< /viator-link >}} | 2–16 | Electronic telescopes, laser sky tour, astrophoto portrait, wine and snacks by a campfire; Cúcuter site about 8 km south | Runs up to 70% lunar illumination; occasional "Astrolunar" tour | [Own website](https://www.bajolanochedeatacama.com/book-online) or Viator. Refund or new date if canceled for cloud |
 | **The Roofless Experience** (guide Jhonatan Campano) | {{< viator-link path="San-Pedro-de-Atacama/Astronomical-tour-in-San-Pedro-de-Atacama-in-a-small-group/d5499-230399P6" >}}The Roofless Experience: Premium stargazing, from US$65, 4.9/5 from 570+ reviews on Viator{{< /viator-link >}} | Up to 12 | Two 14-inch telescopes, professional Milky Way portrait, wine and snacks | Runs; reviewers advise a moonless date | Viator; some departures English-only with a 9 p.m. start |
 | **Astrotour Chile** | {{< viator-link path="San-Pedro-de-Atacama/ASTROTOUR-ASTRONOMIC-TOUR/d5499-195395P1" >}}Astrotour Chile: Astronomical Tour and Astrophoto, from US$48, 4.5/5 from 180+ reviews on Viator{{< /viator-link >}} | Up to 14 | Own observatory 6 km south; astrophoto portrait; snacks and drinks; blankets; a bathroom; Spanish, English, French and Portuguese | Runs at full moon (no astrophoto then) | [Own website](https://astrotourchile.com/listing/tour-astronomico/) or Viator. Under-4s not allowed |
-| **Llama Stargazing** | See the tour card above | Up to 16 | Wine or pisco sour, astrophotos, snacks, blankets; no bathroom. The operator says its guide has an astronomy PhD | Discounted "Full Moon Week" tour focused on the Moon | {{< gyg-link tour="542449" >}}Llama Stargazing Experience on GetYourGuide (4.7/5 from 890+ reviews){{< /gyg-link >}}; meet at Ignacio Carrera Pinto 530 |
+| **Llama Stargazing** | See the tour card above | Not stated; ask before you book | Wine or pisco sour, astrophotos, snacks, blankets; no bathroom | Runs; on bright nights it shows the Moon and planets instead | {{< gyg-link tour="542449" >}}Llama Stargazing Experience on GetYourGuide (4.7/5 from 890+ reviews){{< /gyg-link >}}; meet at Ignacio Carrera Pinto 530 |
 | **Ahlarkapin Observatory**, run by Atacameño locals | By quote | Groups of 4–14 (third-party listing) | Andean and scientific astronomy, projector talk, aperitif | "Discovering Mother Moon" and full-moon night walks | [Ahlarkapin](https://alarkapin.cl/en/) by email or WhatsApp, or through agencies |
 | **Explora Atacama** and **Nayara Alto Atacama** | Included in the stay | Lodge guests | Onsite observatories; Nayara's "Ckepi" observatory has a 16-inch telescope (per Lonely Planet) in the Catarpe Valley, darker than town | Varies | Lodge guests only |
 
@@ -129,7 +129,7 @@ Prices change often and differ between an operator's own website and resellers, 
 - **Best small-group all-rounder: Bajo la Noche de Atacama.** At CLP 35,000 on its own site it is good value. It says plainly that it stops at 70% moon illumination, offers a refund or new date for cloud, and includes astrophoto portraits and a campfire. Its founder appeared as the local astronomer in a National Geographic piece on Chilean stargazing. Book through {{< viator-link path="San-Pedro-de-Atacama/Private-Astronomical-Tour-Under-the-Atacama-Night/d5499-396238P1" >}}Viator (4.9/5 from 330+ reviews){{< /viator-link >}} or its own website.
 - **Best for photos and atmosphere: The Roofless Experience.** A 12-person cap, professional Milky Way portraits, wine and a consistently high rating make it the couple's pick, at a higher price: {{< viator-link path="San-Pedro-de-Atacama/Astronomical-tour-in-San-Pedro-de-Atacama-in-a-small-group/d5499-230399P6" >}}from US$65 on Viator (4.9/5 from 570+ reviews){{< /viator-link >}}.
 - **Best for comfort and families: Astrotour Chile.** It has a bathroom on site, which is rare, plus blankets, four languages, a 14-person cap and a clear child policy: {{< viator-link path="San-Pedro-de-Atacama/ASTROTOUR-ASTRONOMIC-TOUR/d5499-195395P1" >}}from US$48 on Viator (4.5/5 from 180+ reviews){{< /viator-link >}}.
-- **Best lower-cost group session: Llama Stargazing.** The {{< gyg-link tour="542449" >}}Llama Stargazing Experience{{< /gyg-link >}} has 810+ reviews at 4.7/5. If moonlit dates are your only option, its discounted Full Moon Week tour is a reasonable way to go.
+- **Best lower-cost group session: Llama Stargazing.** The {{< gyg-link tour="542449" >}}Llama Stargazing Experience{{< /gyg-link >}} has 890+ reviews at 4.7/5. It also runs on moonlit dates, when it shows the Moon and planets instead of faint stars.
 - **Best cultural sessions:** the {{< gyg-link tour="209091" >}}Andean Astronomy tour with wine{{< /gyg-link >}}, or [Ahlarkapin](https://alarkapin.cl/en/), an observatory run by Atacameño people that combines Andean and scientific astronomy; ask it for a quote.
 - **Best luxury:** stargazing from your own lodge's observatory at Explora Atacama or Nayara Alto Atacama, with no transfer.
 - **Best for serious amateur astronomers:** SPACE's "bucket list" session or telescope rental, with hours at the 1.15 m telescope and a night in its lodge.
@@ -149,21 +149,46 @@ Prices change often and differ between an operator's own website and resellers, 
 
 A dark sky helps reveal faint celestial objects, while a bright Moon can be a worthwhile telescope target in its own right. "Clear sky" and "dark sky" are different things. Ask the company what it shows guests on moonlit nights before you book.
 
-SPACE, a separate local astronomy specialist, does not run tours on the 7 nights around the full moon. That is SPACE's own policy, and other operators still run on those nights. Bajo la Noche stops at 70% illumination, and others run "moon tours" focused on the Moon and planets. Our [best-time guide](/best-time-to-visit/) includes a date checker to help you ask the right question; it does not replace a weather forecast or operator confirmation.
+SPACE does not run tours on the 7 nights around the full moon, but other operators do. Bajo la Noche stops at 70% illumination, and others run "moon tours" focused on the Moon and planets. Our [best-time guide](/best-time-to-visit/) includes a date checker to help you ask the right question; it does not replace a weather forecast or operator confirmation.
 
-As a rule of thumb, aim for the week either side of new moon. If you have to go near full moon, choose an early session before moonrise in the waning phase. In January 2027, the darkest nights are around the new moon on January 7, and the full moon is on January 22.
+As a rule of thumb, aim for the week either side of new moon. If you have to go near full moon, go a few days after it and choose an early session, before the Moon rises.
 
-## Best months for stargazing
+## When can you see the Milky Way's bright center? {#milky-way}
 
-| Months | Sky conditions | Night temperature in San Pedro | Verdict |
+For an evening tour, choose June to September. That is when the Milky Way's bright center, its widest and most detailed part, is high while tours are running. From November to January it isn't up at a useful hour, and evening tours show a fainter stretch of the Milky Way with the Magellanic Clouds and the Southern Cross.
+
+The times below are for the middle of each month in San Pedro. They show when the sky is fully dark and the center is at least a third of the way up. We worked them out for 2027, and they shift by only a few minutes from year to year.
+
+| Month | Bright center well up in a dark sky | On an evening tour | Cloud and cold |
 |---|---|---|---|
-| December–January | Often clear, though the Altiplanic winter (December–March) can bring cloud; late sunsets, so tours start around 21:00 (see our [summer stargazing guide](/atacama-stargazing-summer/)) | Mildest of the year, still cool after dark | Good, in peak tourist season |
-| **February–March** | **The rest of the Altiplanic winter: afternoon storms and cloud, and the highest cancellation risk** | Mild, still cool after dark | Riskiest; keep spare nights |
-| April–May | Drying out and clear; the Milky Way core rises earlier | Cool, and colder each week | Excellent |
-| **June–August** | **Driest and clearest; galactic core high in the early evening** | **The coldest; it can drop below freezing** | **Best skies, coldest nights** |
-| September–November | Clear; the core sinks west after dusk | Cold, easing towards summer | Very good |
+| January | Not at a useful hour | No | Altiplanic winter can bring cloud; mild nights |
+| February | 5:08 to 6:02 a.m. | No, only before dawn | Highest risk of cloud and canceled tours |
+| March | 3:18 to 6:18 a.m. | No, only before dawn | Cloud risk easing |
+| April | 12:16 to 5:30 a.m. | No, after midnight | Drying out and clear; cool |
+| May | 10:18 p.m. to 5:40 a.m. | Only on a late session | Clear; colder each week |
+| **June** | **8:16 p.m. to 5:10 a.m.** | **Yes, best on the second session** | **Dry and clear; can drop below freezing** |
+| **July** | **7:24 p.m. to 3:12 a.m.** | **Yes, on any session** | **Dry and clear; can drop below freezing** |
+| **August** | **7:34 p.m. to 1:10 a.m.** | **Yes, on any session** | **Dry and clear; can drop below freezing** |
+| September | 8:42 p.m. to 12:08 a.m. | Yes, on an early session | Clear; still cold |
+| October | 8:54 to 10:10 p.m. | Only at the start, low in the west by the end | Clear; milder |
+| November | Not at a useful hour | No, it sets soon after dark | Clear; milder |
+| December | Not at a useful hour | No | Often clear until the Altiplanic winter begins; mild |
 
-The moon phase matters more than the month: a full moon washes out the Milky Way and faint objects in any season.
+Traveling in summer? There is still plenty to see, and our [guide to stargazing from December to March](/atacama-stargazing-summer/) covers it.
+
+### The darkest weeks of 2027 for the Milky Way
+
+A bright Moon hides the Milky Way even in the best month. On these nights the Moon is down for most of the hours when the center is up:
+
+| Nights | New moon | Start looking from about |
+|---|---|---|
+| May 4 to 10 | May 6 | 11:00 p.m. |
+| June 2 to 6 | June 4 | 9:00 p.m. |
+| June 28 to July 4 | July 3 | 7:30 p.m. |
+| July 27 to August 2 | August 2 | 7:30 p.m. |
+| August 24 to September 1 | August 31 | 7:40 p.m. |
+
+From late June, the nights before the new moon are better than the nights after it. Before the new moon, the Moon rises late, after your tour. A few days after, a crescent Moon is already up when the evening session starts. For other months, the US Naval Observatory lists [every moon phase of the year](https://aa.usno.navy.mil/data/MoonPhases).
 
 ## What happens during the session
 
@@ -218,7 +243,9 @@ See the full [packing list](/what-to-pack/) for the rest of the trip.
 - **Phone:** use night or astro mode on a tripod and expect 10–30 second captures. Many tours include a professional portrait, which is easier than doing it yourself.
 - **Camera starting settings:** a wide lens (14–24 mm) at f/2.8 or wider, ISO 3200–6400, a 15–20 second exposure and manual focus on a bright star.
 - **Through the telescope:** many guides will hold your phone to the eyepiece for Moon shots. Astrotour does not offer astrophotography at full moon.
-- **Avoid the full moon** for Milky Way photos.
+- **Focus:** switch off autofocus, zoom in on a bright star on the screen and turn the ring until the star is as small as possible. Check it again after the first photo.
+- **Foreground:** a hill, a cactus or a person standing still gives the sky some scale. Ask your guide before you use any light.
+- **Avoid the full moon** for Milky Way photos, and pick a date from the [Milky Way months above](#milky-way).
 
 
 ## Combining stargazing with other tours
@@ -230,7 +257,7 @@ See the full [packing list](/what-to-pack/) for the rest of the trip.
   - Day 2: the [Altiplanic Lagoons and Piedras Rojas](/piedras-rojas-tours/), then an early night
   - Day 3: El Tatio, then rest
   - Night 3 or 4: a [Valle de la Luna](/moon-valley-tours/) sunset, then a backup stargazing night or a private session
-- **ALMA:** when the free support-facility visits run, they are on weekend mornings. Book through ALMA directly; no agency can sell you ALMA access.
+- **ALMA:** public visits are suspended for now. When they run, you book with ALMA directly; no agency can sell you access.
 
 The [three-day itinerary](/3-day-itinerary/) and the [full tour comparison](/tours/) show where a night tour fits around the day trips.
 

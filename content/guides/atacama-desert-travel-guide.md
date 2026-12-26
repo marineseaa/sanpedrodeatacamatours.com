@@ -257,7 +257,7 @@ The full list is on our [what to pack](/what-to-pack/) page.
 
 | If you want to… | Read this |
 |---|---|
-| See the Milky Way properly | [Atacama stargazing tours](/stargazing-tours/) |
+| See the Milky Way properly | [Atacama stargazing tours and best months](/stargazing-tours/#milky-way) |
 | Choose between day trips | [Best San Pedro tours compared](/tours/) |
 | See the sunrise geysers | [El Tatio geyser tours](/el-tatio-geysers-tours/) |
 | Pick your month | [Best time to visit](/best-time-to-visit/) |

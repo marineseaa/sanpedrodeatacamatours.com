@@ -120,7 +120,7 @@ A good guide gives your eyes time to adjust, shows you around the southern sky a
 
 ### Can you see the Milky Way in December, January or February?
 
-Yes, but not its famous bright center on an evening tour. The summer evening Milky Way is the fainter stretch that runs past Orion and down towards the Southern Cross. The center is too close to the Sun to see in December. It returns low in the sky before dawn in the second half of January, and by February it is well up in the last two hours before dawn.
+Yes, but not its famous bright center on an evening tour. That needs a trip between June and September: see [the months and moon weeks for the Milky Way](/stargazing-tours/#milky-way). The summer evening Milky Way is the fainter stretch that runs past Orion and down towards the Southern Cross. The center is too close to the Sun to see in December. It returns low in the sky before dawn in the second half of January, and by February it is well up in the last two hours before dawn.
 
 <figure class="editorial-figure"><img src="/images/gallery/542449-4.webp" srcset="/images/gallery/542449-4-600w.webp 600w, /images/gallery/542449-4.webp 1200w" sizes="(max-width: 800px) 100vw, 760px" width="1200" height="800" loading="lazy" decoding="async" alt="Long-exposure photo of the bright center of the Milky Way above dark trees"><figcaption>The bright center of the Milky Way in a long-exposure photo. Summer evening tours don't show this part of the sky.</figcaption></figure>
 

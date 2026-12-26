@@ -125,7 +125,7 @@ Rain in town is the total depth for the whole month, not a daily figure, and in 
 
 ## Stargazing and the Moon
 
-The night sky changes more with the Moon than with the month. A bright Moon washes out faint stars and the Milky Way even on a cloudless night, and it rises about 50 minutes later each day, so the darkest evenings are the few around the new moon. The date checker above shows how much of the Moon is lit on your date and when it rises and sets.
+The night sky changes more with the Moon than with the month. A bright Moon washes out faint stars and the Milky Way even on a cloudless night, and it rises about 50 minutes later each day, so the darkest evenings are the few around the new moon. For the bright center of the Milky Way, the month matters too: see [when it is up, month by month](/stargazing-tours/#milky-way). The date checker above shows how much of the Moon is lit on your date and when it rises and sets.
 
 Astronomy tours usually last two to three hours, mostly standing outdoors at telescopes. SPACE [does not run tours on the 7 nights around the full moon](https://www.spaceobs.com/en/Services/Star-Tours) and starts at about 7 p.m. in winter and 9 p.m. in summer. The [Llama stargazing session](/tours/llama-stargazing-experience/) offers either stargazing or a Moon-and-planets format, so ask which one runs on your night. Cloud is the other check: operators cancel when the sky is overcast, which is more likely during the summer storm season, so book stargazing for an early night of your stay and keep a later one free.
 

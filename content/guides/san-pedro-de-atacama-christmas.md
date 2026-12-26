@@ -83,7 +83,7 @@ On a short holiday visit, pick two or three trips you care most about. Here's ho
 | [Puritama hot springs](/puritama-hot-springs-tours/) | Warm pools in a canyon, a slower outing | Limited capacity and timed slots; check holiday entry | A rest day between long trips | {{< gyg-link tour="643747" >}}Puritama transfer from San Pedro (4.9/5 from 8 reviews){{< /gyg-link >}} |
 | [Stargazing](/stargazing-tours/) | Telescopes, an astronomy guide and very dark skies on moonless nights | Full Moon over Christmas 2026; some operators close | Astronomy fans who can choose their dates | {{< gyg-link tour="542449" >}}San Pedro de Atacama: Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} |
 
-Inclusions and entry fees differ from tour to tour, so check what the option you pick covers before you choose a date. The Puritama listing has only one review so far, so read its inclusions closely.
+Inclusions and entry fees differ from tour to tour, so check what the option you pick covers before you choose a date. The Puritama listing has only two reviews so far, so read its inclusions closely.
 
 ### Valle de la Luna first
 

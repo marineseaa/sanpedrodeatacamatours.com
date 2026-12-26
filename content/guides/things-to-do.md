@@ -75,7 +75,7 @@ Tour prices are per person in US dollars from the listings linked on this page; 
 
 ### 2. Stargazing and astrophotography
 
-**Why go:** high altitude, very dry air and little light pollution make this one of the world's great places to see the night sky. Through a telescope you can see the core of the Milky Way, the Magellanic Clouds and Saturn's rings.
+**Why go:** high altitude, very dry air and little light pollution make this one of the world's great places to see the night sky. From June to September the [bright center of the Milky Way](/stargazing-tours/#milky-way) is high in the evening. The Magellanic Clouds are a summer highlight, and a telescope shows Saturn's rings when the planet is up.
 
 - **Duration:** about 2.5 h, starting after dark.
 - **Price:** the {{< gyg-link tour="542449" >}}San Pedro de Atacama Stargazing Experience (4.7/5 from 890+ reviews){{< /gyg-link >}} starts at about US$33. The {{< gyg-link tour="209091" >}}Stargazing and Andean Astronomy with Wine (4.7/5 from 840+ reviews){{< /gyg-link >}} costs a little more, from about US$36, and adds an Andean reading of the sky. Both combine a guided explanation, telescope use and a souvenir photo; neither is an ALMA research-observatory visit.
